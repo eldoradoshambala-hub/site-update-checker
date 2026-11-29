@@ -1,12 +1,12 @@
 {
   "version": 1,
-  "updated_at": "2026-11-28T11:13:09+00:00",
+  "updated_at": "2026-11-29T11:18:42+00:00",
   "sites": {
     "cjnavi": {
       "seeded": true,
       "first_checked": "2026-08-03T02:52:10+00:00",
-      "last_checked": "2026-11-28T11:13:07+00:00",
-      "last_update": "2026-11-28T11:13:07+00:00",
+      "last_checked": "2026-11-29T11:18:41+00:00",
+      "last_update": "2026-11-29T11:18:41+00:00",
       "last_status": "ok",
       "last_error": null,
       "consecutive_errors": 0,
@@ -1426,9 +1426,29 @@
         "https://www.cjnavi.co.jp/event/20261128eto-aquamarine-fukushima/": {
           "title": "イベント いわき市「アクアマリンふくしま」で、干支にちなんだシダ植物の世界を楽… 令和9年干支展～未～ あなたの羊歯（シダ）ない世界 2026年12月5日（土）～2027年1月31日（日）",
           "first_seen": "2026-11-28T11:13:07+00:00"
+        },
+        "https://www.cjnavi.co.jp/gourmet/20261129fukushima-ramen12/": {
+          "title": "グルメ 伝統ある喜多方ラーメンを未来へ！素材の競演が奏でる重層的なうま味に味… 第12回「ラーメン うめ八」",
+          "first_seen": "2026-11-29T11:18:41+00:00"
+        },
+        "https://www.cjnavi.co.jp/event/20261129kohata-hatamatsuri/": {
+          "title": "イベント 色とりどりの幡を大空にひるがえしながら縦走する、二本松市の初冬の風物詩 木幡の幡祭り 2026年12月6日（日）",
+          "first_seen": "2026-11-29T11:18:41+00:00"
         }
       },
       "recent": [
+        {
+          "title": "グルメ 伝統ある喜多方ラーメンを未来へ！素材の競演が奏でる重層的なうま味に味… 第12回「ラーメン うめ八」",
+          "url": "https://www.cjnavi.co.jp/gourmet/20261129fukushima-ramen12/",
+          "first_seen": "2026-11-29T11:18:41+00:00",
+          "image": "https://www.cjnavi.co.jp/assets/uploads/2026/11/97864b9c389e3a2dbd54cc042f4808a3-350x263.jpg"
+        },
+        {
+          "title": "イベント 色とりどりの幡を大空にひるがえしながら縦走する、二本松市の初冬の風物詩 木幡の幡祭り 2026年12月6日（日）",
+          "url": "https://www.cjnavi.co.jp/event/20261129kohata-hatamatsuri/",
+          "first_seen": "2026-11-29T11:18:41+00:00",
+          "image": "https://www.cjnavi.co.jp/assets/uploads/2026/11/482c0db78882c4e3534ce7c9594d3ce8-350x263.jpg"
+        },
         {
           "title": "おでかけ 福島駅前のにぎわい創出へ！福島市本町に複合施設「ふくしまひらいビル」… ふくしまひらいビル",
           "url": "https://www.cjnavi.co.jp/trip/20261128newopen-hirai-building/",
@@ -1716,26 +1736,14 @@
           "url": "https://www.cjnavi.co.jp/event/20261114nihonmatsu-terafes/",
           "first_seen": "2026-11-15T10:14:33+00:00",
           "image": "https://www.cjnavi.co.jp/assets/uploads/2026/11/f0d525d4ca4930f1e5d00b412284eac1-350x263.jpg"
-        },
-        {
-          "title": "イベント 会津若松市で講談師・神田伊織の単独公演を開催 伝統芸能を聴く会 あいばっせ 第1回「神田伊織 講談会」 2026年11月21日（土）",
-          "url": "https://www.cjnavi.co.jp/event/20261114kanda-iori/",
-          "first_seen": "2026-11-15T10:14:33+00:00",
-          "image": "https://www.cjnavi.co.jp/assets/uploads/2026/11/eeeaf95c2a1653ab05a80286c0143986-350x263.jpg"
-        },
-        {
-          "title": "イベント 猪苗代町「はじまりの美術館」で、日常の中の“きになる”を表現した作品の… 第10回 福島県障がい者芸術作品展「きになる⇆ひょうげん2026」 2026年11月21日（土）～2027年1月17日（日）",
-          "url": "https://www.cjnavi.co.jp/event/20261114kininaru-hyougen/",
-          "first_seen": "2026-11-15T10:14:33+00:00",
-          "image": "https://www.cjnavi.co.jp/assets/uploads/2026/11/b6015f0abf23716ff05e3294c1e71cfa-350x263.jpg"
         }
       ]
     },
     "ledge-ai": {
       "seeded": true,
       "first_checked": "2026-08-03T02:52:10+00:00",
-      "last_checked": "2026-11-28T11:13:07+00:00",
-      "last_update": "2026-11-28T11:13:07+00:00",
+      "last_checked": "2026-11-29T11:18:41+00:00",
+      "last_update": "2026-11-29T11:18:41+00:00",
       "last_status": "ok",
       "last_error": null,
       "consecutive_errors": 0,
@@ -3643,9 +3651,39 @@
         "https://ledge.ai/articles/artificial_analysis_aa_robotics_sim": {
           "title": "Artificial Analysis、仮想の人型ロボットを言語モデル9種で操作する評価を公開 倉庫移動は全試行成功、食洗機に皿を入れられたのは90回中5回のサムネイル画像",
           "first_seen": "2026-11-28T11:13:07+00:00"
+        },
+        "https://ledge.ai/articles/kyoto_university_ai_counseling_guidance": {
+          "title": "京都大学、AIへの悩み相談に注意喚起 誤り・迎合・依存のリスクを整理し、「自分で考える」ためのプロンプト例も提示のサムネイル画像",
+          "first_seen": "2026-11-29T11:18:41+00:00"
+        },
+        "https://ledge.ai/articles/microsoft_idle_gpu_ai_training_patent": {
+          "title": "Microsoft、ゲーミングPCなどの空きGPUでAIを学習させる米国特許を取得 計算量に応じた報酬案ものサムネイル画像",
+          "first_seen": "2026-11-29T11:18:41+00:00"
+        },
+        "https://ledge.ai/articles/spacex_starmind_fcc_approval": {
+          "title": "軌道上データセンター衛星群、米国で初認可 FCCがSpaceXの「Starmind」最大100万基の配備を認めるのサムネイル画像",
+          "first_seen": "2026-11-29T11:18:41+00:00"
         }
       },
       "recent": [
+        {
+          "title": "京都大学、AIへの悩み相談に注意喚起 誤り・迎合・依存のリスクを整理し、「自分で考える」ためのプロンプト例も提示のサムネイル画像",
+          "url": "https://ledge.ai/articles/kyoto_university_ai_counseling_guidance",
+          "first_seen": "2026-11-29T11:18:41+00:00",
+          "image": "https://storage.googleapis.com/ledge-ai-prd-public-bucket/media/22af27f7_0aa7_4d9d_b772_f4d6deba46c8_48183dc5ff/22af27f7_0aa7_4d9d_b772_f4d6deba46c8_48183dc5ff.jpg"
+        },
+        {
+          "title": "Microsoft、ゲーミングPCなどの空きGPUでAIを学習させる米国特許を取得 計算量に応じた報酬案ものサムネイル画像",
+          "url": "https://ledge.ai/articles/microsoft_idle_gpu_ai_training_patent",
+          "first_seen": "2026-11-29T11:18:41+00:00",
+          "image": "https://storage.googleapis.com/ledge-ai-prd-public-bucket/media/46d353bd_36e5_4a07_bd0a_fe012b40f7d4_d5b618d5b3/46d353bd_36e5_4a07_bd0a_fe012b40f7d4_d5b618d5b3.jpg"
+        },
+        {
+          "title": "軌道上データセンター衛星群、米国で初認可 FCCがSpaceXの「Starmind」最大100万基の配備を認めるのサムネイル画像",
+          "url": "https://ledge.ai/articles/spacex_starmind_fcc_approval",
+          "first_seen": "2026-11-29T11:18:41+00:00",
+          "image": "https://storage.googleapis.com/ledge-ai-prd-public-bucket/media/spacex_ipo_presentaion_d3c1afd41d/spacex_ipo_presentaion_d3c1afd41d.jpg"
+        },
         {
           "title": "スタンフォード大の研究者、GPT-6 Astra活用で一般相対性理論と量子力学の統合に挑む新たな量子重力理論の枠組みを提案のサムネイル画像",
           "url": "https://ledge.ai/articles/gpt_6_astra_quantum_gravity",
@@ -3927,24 +3965,6 @@
           "url": "https://ledge.ai/articles/amazon_alexa_for_shopping_japan",
           "first_seen": "2026-11-16T10:27:41+00:00",
           "image": "https://storage.googleapis.com/ledge-ai-prd-public-bucket/media/shop_amazon_with_alexa_b908915c0d/shop_amazon_with_alexa_b908915c0d.jpg"
-        },
-        {
-          "title": "Google DeepMind、DNA変異の影響を細胞の種類や状態ごとに予測するAI「AlphaGenome 2」を発表のサムネイル画像",
-          "url": "https://ledge.ai/articles/google_deepmind_alphagenome_2",
-          "first_seen": "2026-11-15T10:14:33+00:00",
-          "image": "https://storage.googleapis.com/ledge-ai-prd-public-bucket/media/unnamed_6_baf132258f/unnamed_6_baf132258f.webp"
-        },
-        {
-          "title": "ユナイテッド航空、許可のない外部AIによる航空券の予約代行を禁止へ 旅行会社・予約サイト経由も対象のサムネイル画像",
-          "url": "https://ledge.ai/articles/united_airlines_ai_agent_booking_restrictions",
-          "first_seen": "2026-11-15T10:14:33+00:00",
-          "image": "https://storage.googleapis.com/ledge-ai-prd-public-bucket/media/7879_3_c49686ef5e/7879_3_c49686ef5e.jpg"
-        },
-        {
-          "title": "Runway、動画で学んだ物体の動きをロボット制御に生かすAIモデル「Praxis-1」を公開 ウェイトとコードは商用利用可能のサムネイル画像",
-          "url": "https://ledge.ai/articles/runway_praxis_1",
-          "first_seen": "2026-11-15T10:14:33+00:00",
-          "image": "https://storage.googleapis.com/ledge-ai-prd-public-bucket/media/6_So2mg_AAAAGSURBVAMADI_Vb7_Ou5_J3_EAAAAASUVORK_5_CYII_e2f49b2a85/6_So2mg_AAAAGSURBVAMADI_Vb7_Ou5_J3_EAAAAASUVORK_5_CYII_e2f49b2a85.jpg"
         }
       ]
     }
