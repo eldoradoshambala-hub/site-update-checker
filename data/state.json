@@ -1,12 +1,12 @@
 {
   "version": 1,
-  "updated_at": "2026-11-29T11:18:42+00:00",
+  "updated_at": "2026-11-30T12:44:44+00:00",
   "sites": {
     "cjnavi": {
       "seeded": true,
       "first_checked": "2026-08-03T02:52:10+00:00",
-      "last_checked": "2026-11-29T11:18:41+00:00",
-      "last_update": "2026-11-29T11:18:41+00:00",
+      "last_checked": "2026-11-30T12:44:42+00:00",
+      "last_update": "2026-11-30T12:44:42+00:00",
       "last_status": "ok",
       "last_error": null,
       "consecutive_errors": 0,
@@ -1434,9 +1434,19 @@
         "https://www.cjnavi.co.jp/event/20261129kohata-hatamatsuri/": {
           "title": "イベント 色とりどりの幡を大空にひるがえしながら縦走する、二本松市の初冬の風物詩 木幡の幡祭り 2026年12月6日（日）",
           "first_seen": "2026-11-29T11:18:41+00:00"
+        },
+        "https://www.cjnavi.co.jp/gourmet/20261130newopen-fukumusubi/": {
+          "title": "グルメ 土鍋炊きごはんで握る、心ほどけるおむすび。福島市南沢又に『福むすび』… 福むすび",
+          "first_seen": "2026-11-30T12:44:42+00:00"
         }
       },
       "recent": [
+        {
+          "title": "グルメ 土鍋炊きごはんで握る、心ほどけるおむすび。福島市南沢又に『福むすび』… 福むすび",
+          "url": "https://www.cjnavi.co.jp/gourmet/20261130newopen-fukumusubi/",
+          "first_seen": "2026-11-30T12:44:42+00:00",
+          "image": "https://www.cjnavi.co.jp/assets/uploads/2026/11/531522da3b9884be080b9b9d956eefe8-350x263.jpg"
+        },
         {
           "title": "グルメ 伝統ある喜多方ラーメンを未来へ！素材の競演が奏でる重層的なうま味に味… 第12回「ラーメン うめ八」",
           "url": "https://www.cjnavi.co.jp/gourmet/20261129fukushima-ramen12/",
@@ -1730,20 +1740,14 @@
           "url": "https://www.cjnavi.co.jp/event/20261115zanpan-tour/",
           "first_seen": "2026-11-15T10:14:33+00:00",
           "image": "https://www.cjnavi.co.jp/assets/uploads/2026/11/20261115zanpan-350x263.jpg"
-        },
-        {
-          "title": "イベント 今年で11回目の『寺フェス』を二本松市「龍泉寺」で開催！ 二本松寺フェス 2026年11月21日（土）",
-          "url": "https://www.cjnavi.co.jp/event/20261114nihonmatsu-terafes/",
-          "first_seen": "2026-11-15T10:14:33+00:00",
-          "image": "https://www.cjnavi.co.jp/assets/uploads/2026/11/f0d525d4ca4930f1e5d00b412284eac1-350x263.jpg"
         }
       ]
     },
     "ledge-ai": {
       "seeded": true,
       "first_checked": "2026-08-03T02:52:10+00:00",
-      "last_checked": "2026-11-29T11:18:41+00:00",
-      "last_update": "2026-11-29T11:18:41+00:00",
+      "last_checked": "2026-11-30T12:44:42+00:00",
+      "last_update": "2026-11-30T12:44:42+00:00",
       "last_status": "ok",
       "last_error": null,
       "consecutive_errors": 0,
@@ -3663,9 +3667,49 @@
         "https://ledge.ai/articles/spacex_starmind_fcc_approval": {
           "title": "軌道上データセンター衛星群、米国で初認可 FCCがSpaceXの「Starmind」最大100万基の配備を認めるのサムネイル画像",
           "first_seen": "2026-11-29T11:18:41+00:00"
+        },
+        "https://ledge.ai/articles/anthropic_claude_duet_japan_preview": {
+          "title": "Anthropic「Claude Duet」の研究プレビューを日本に拡大 メールや予定を確認するAIエージェントを招待制で提供のサムネイル画像",
+          "first_seen": "2026-11-30T12:44:42+00:00"
+        },
+        "https://ledge.ai/articles/sb_oai_japan_intrusion_assessment": {
+          "title": "SB OAI Japan、OpenAIの技術で公開Web・API・VPNの「侵入可否診断」を提供 診断開始から10営業日以内に結果と対策案のサムネイル画像",
+          "first_seen": "2026-11-30T12:44:42+00:00"
+        },
+        "https://ledge.ai/articles/openclaw_shellbench": {
+          "title": "OpenClaw Foundation、日常作業100課題でAIエージェントを評価する「ShellBench」公開 首位モデルの3回連続合格は48.8%のサムネイル画像",
+          "first_seen": "2026-11-30T12:44:42+00:00"
+        },
+        "https://ledge.ai/articles/openai_openworks_small_business": {
+          "title": "OpenAI、米国の小規模事業者に無料のAI導入支援「OpenWorks」 地域のパートナーに月額最大8,000ドルのサムネイル画像",
+          "first_seen": "2026-11-30T12:44:42+00:00"
         }
       },
       "recent": [
+        {
+          "title": "Anthropic「Claude Duet」の研究プレビューを日本に拡大 メールや予定を確認するAIエージェントを招待制で提供のサムネイル画像",
+          "url": "https://ledge.ai/articles/anthropic_claude_duet_japan_preview",
+          "first_seen": "2026-11-30T12:44:42+00:00",
+          "image": "https://storage.googleapis.com/ledge-ai-prd-public-bucket/media/claude_duet_65d37ffa3f/claude_duet_65d37ffa3f.jpg"
+        },
+        {
+          "title": "SB OAI Japan、OpenAIの技術で公開Web・API・VPNの「侵入可否診断」を提供 診断開始から10営業日以内に結果と対策案のサムネイル画像",
+          "url": "https://ledge.ai/articles/sb_oai_japan_intrusion_assessment",
+          "first_seen": "2026-11-30T12:44:42+00:00",
+          "image": "https://storage.googleapis.com/ledge-ai-prd-public-bucket/media/hero_paas_a124192018/hero_paas_a124192018.webp"
+        },
+        {
+          "title": "OpenClaw Foundation、日常作業100課題でAIエージェントを評価する「ShellBench」公開 首位モデルの3回連続合格は48.8%のサムネイル画像",
+          "url": "https://ledge.ai/articles/openclaw_shellbench",
+          "first_seen": "2026-11-30T12:44:42+00:00",
+          "image": "https://storage.googleapis.com/ledge-ai-prd-public-bucket/media/09afd88de44bc79b1054ef47_768_feb7beb601/09afd88de44bc79b1054ef47_768_feb7beb601.webp"
+        },
+        {
+          "title": "OpenAI、米国の小規模事業者に無料のAI導入支援「OpenWorks」 地域のパートナーに月額最大8,000ドルのサムネイル画像",
+          "url": "https://ledge.ai/articles/openai_openworks_small_business",
+          "first_seen": "2026-11-30T12:44:42+00:00",
+          "image": "https://storage.googleapis.com/ledge-ai-prd-public-bucket/media/openworks_social_48f469ca96/openworks_social_48f469ca96.png"
+        },
         {
           "title": "京都大学、AIへの悩み相談に注意喚起 誤り・迎合・依存のリスクを整理し、「自分で考える」ためのプロンプト例も提示のサムネイル画像",
           "url": "https://ledge.ai/articles/kyoto_university_ai_counseling_guidance",
@@ -3941,30 +3985,6 @@
           "url": "https://ledge.ai/articles/ledgeai26to27_pre",
           "first_seen": "2026-11-16T10:27:41+00:00",
           "image": "https://storage.googleapis.com/ledge-ai-prd-public-bucket/media/Ledge_ai_26_to_27_6fb4aa2baf/Ledge_ai_26_to_27_6fb4aa2baf.png"
-        },
-        {
-          "title": "ビジネス 2026 / 11 / 16 [MON] NVIDIAフアン前CEOの復帰を求める署名が16万筆超 独立調査中の復帰と取締役会の説明を要求",
-          "url": "https://ledge.ai/articles/nvidia_jensen_huang_reinstatement_petition",
-          "first_seen": "2026-11-16T10:27:41+00:00",
-          "image": "https://storage.googleapis.com/ledge-ai-prd-public-bucket/media/jensenback_dea5da7a4b/jensenback_dea5da7a4b.jpg"
-        },
-        {
-          "title": "カナダのAI企業Cohere、日本法人を設立へ 生成AIへの入力と応答を国内で処理する「Model Vault」も提供方針のサムネイル画像",
-          "url": "https://ledge.ai/articles/cohere_japan_expansion_model_vault",
-          "first_seen": "2026-11-16T10:27:41+00:00",
-          "image": "https://storage.googleapis.com/ledge-ai-prd-public-bucket/media/a8b0dbc0_3dd8_41c1_a7fa_8be33a9c7933_5242d24b64/a8b0dbc0_3dd8_41c1_a7fa_8be33a9c7933_5242d24b64.jpg"
-        },
-        {
-          "title": "Amazon傘下のRing、家の中を飛ぶ防犯ドローンを発表 センサー作動で現場へ、事業者向け巡回ロボットも米国で展開のサムネイル画像",
-          "url": "https://ledge.ai/articles/ring_robotics_drone_cam_rover_cam",
-          "first_seen": "2026-11-16T10:27:41+00:00",
-          "image": "https://storage.googleapis.com/ledge-ai-prd-public-bucket/media/drone_hero_amazon_news_lt_11092026_4857821d72/drone_hero_amazon_news_lt_11092026_4857821d72.jpg"
-        },
-        {
-          "title": "Amazon、買い物AI「Rufus」を日本でも「Alexa for Shopping」に 商品比較や最長90日の価格履歴を無料で利用のサムネイル画像",
-          "url": "https://ledge.ai/articles/amazon_alexa_for_shopping_japan",
-          "first_seen": "2026-11-16T10:27:41+00:00",
-          "image": "https://storage.googleapis.com/ledge-ai-prd-public-bucket/media/shop_amazon_with_alexa_b908915c0d/shop_amazon_with_alexa_b908915c0d.jpg"
         }
       ]
     }
