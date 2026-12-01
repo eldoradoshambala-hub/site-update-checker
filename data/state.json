@@ -1,12 +1,12 @@
 {
   "version": 1,
-  "updated_at": "2026-11-30T12:44:44+00:00",
+  "updated_at": "2026-12-01T20:13:36+00:00",
   "sites": {
     "cjnavi": {
       "seeded": true,
       "first_checked": "2026-08-03T02:52:10+00:00",
-      "last_checked": "2026-11-30T12:44:42+00:00",
-      "last_update": "2026-11-30T12:44:42+00:00",
+      "last_checked": "2026-12-01T20:13:34+00:00",
+      "last_update": "2026-12-01T20:13:34+00:00",
       "last_status": "ok",
       "last_error": null,
       "consecutive_errors": 0,
@@ -1438,9 +1438,39 @@
         "https://www.cjnavi.co.jp/gourmet/20261130newopen-fukumusubi/": {
           "title": "グルメ 土鍋炊きごはんで握る、心ほどけるおむすび。福島市南沢又に『福むすび』… 福むすび",
           "first_seen": "2026-11-30T12:44:42+00:00"
+        },
+        "https://www.cjnavi.co.jp/trip/20261201newopen-itsudemo-sauna/": {
+          "title": "おでかけ 福島市飯坂町に『いつでもサウナ』がオープン！元・銀行が“毎日通いたくな… いつでもサウナ",
+          "first_seen": "2026-12-01T20:13:34+00:00"
+        },
+        "https://www.cjnavi.co.jp/event/20261201fukushima-nourinkikakuka/": {
+          "title": "イベント 「福島県農林水産部」の公式YouTubeを見てクイズに正解すると、抽選で福島… このコーナーでは『福島県ふるさと特派員』から届いた、福島県内59市町村のホットな話題を紹...",
+          "first_seen": "2026-12-01T20:13:34+00:00"
+        },
+        "https://www.cjnavi.co.jp/life/20261201monmoryouhin/": {
+          "title": "ライフ お歳暮・冬ギフトにおすすめの『モンモ良品』お取り寄せグルメ6選 地元編集者が厳選する良品を集めた福島県産品の通販サイト「Monmo良品」。日頃お世話になって...",
+          "first_seen": "2026-12-01T20:13:34+00:00"
         }
       },
       "recent": [
+        {
+          "title": "おでかけ 福島市飯坂町に『いつでもサウナ』がオープン！元・銀行が“毎日通いたくな… いつでもサウナ",
+          "url": "https://www.cjnavi.co.jp/trip/20261201newopen-itsudemo-sauna/",
+          "first_seen": "2026-12-01T20:13:34+00:00",
+          "image": "https://www.cjnavi.co.jp/assets/uploads/2026/12/c7e1470c217b3fc96f1fcc1e3fae3a6f-350x263.jpg"
+        },
+        {
+          "title": "イベント 「福島県農林水産部」の公式YouTubeを見てクイズに正解すると、抽選で福島… このコーナーでは『福島県ふるさと特派員』から届いた、福島県内59市町村のホットな話題を紹...",
+          "url": "https://www.cjnavi.co.jp/event/20261201fukushima-nourinkikakuka/",
+          "first_seen": "2026-12-01T20:13:34+00:00",
+          "image": "https://www.cjnavi.co.jp/assets/uploads/2026/12/c956f5369cfa849439fae0c53ce68b60-350x263.jpg"
+        },
+        {
+          "title": "ライフ お歳暮・冬ギフトにおすすめの『モンモ良品』お取り寄せグルメ6選 地元編集者が厳選する良品を集めた福島県産品の通販サイト「Monmo良品」。日頃お世話になって...",
+          "url": "https://www.cjnavi.co.jp/life/20261201monmoryouhin/",
+          "first_seen": "2026-12-01T20:13:34+00:00",
+          "image": "https://www.cjnavi.co.jp/assets/uploads/2022/10/d5ae8b5eb103475146909987cda47b91-350x263.jpg"
+        },
         {
           "title": "グルメ 土鍋炊きごはんで握る、心ほどけるおむすび。福島市南沢又に『福むすび』… 福むすび",
           "url": "https://www.cjnavi.co.jp/gourmet/20261130newopen-fukumusubi/",
@@ -1722,32 +1752,14 @@
           "url": "https://www.cjnavi.co.jp/event/20261116christmas-market-shikinosato/",
           "first_seen": "2026-11-16T10:27:41+00:00",
           "image": "https://www.cjnavi.co.jp/assets/uploads/2026/11/11760989f0e266cbe90c0f0ad472e519-350x263.jpg"
-        },
-        {
-          "title": "イベント 白河市「きつねうち温泉」で料理作りのワークショップを開催 きつねうち温泉 ワークショップ 2026年11月23日（祝）",
-          "url": "https://www.cjnavi.co.jp/event/20261116kitsuneuchi-onsen/",
-          "first_seen": "2026-11-16T10:27:41+00:00",
-          "image": "https://www.cjnavi.co.jp/assets/uploads/2026/11/a2970db57321870893ad974aeb698e78-350x263.jpg"
-        },
-        {
-          "title": "グルメ 【福島県】地元で愛される！いわき市の行くべき町中華3選 地域の人々に愛される町中華。今回は、ボリューム満点でコスパ抜群な定食やセットを味わえる...",
-          "url": "https://www.cjnavi.co.jp/gourmet/20261116iwakicity-cyuka/",
-          "first_seen": "2026-11-16T10:27:41+00:00",
-          "image": "https://www.cjnavi.co.jp/assets/uploads/2026/11/36a5e3ca45595fa067f604d02852dc05-350x263.jpg"
-        },
-        {
-          "title": "イベント 郡山市出身のロックバンド・zanpanがツアーで地元に凱旋 zanpanリリースツアー「ぐねぐね伏線回収 TOUR 2026」 2026年11月22日（日）",
-          "url": "https://www.cjnavi.co.jp/event/20261115zanpan-tour/",
-          "first_seen": "2026-11-15T10:14:33+00:00",
-          "image": "https://www.cjnavi.co.jp/assets/uploads/2026/11/20261115zanpan-350x263.jpg"
         }
       ]
     },
     "ledge-ai": {
       "seeded": true,
       "first_checked": "2026-08-03T02:52:10+00:00",
-      "last_checked": "2026-11-30T12:44:42+00:00",
-      "last_update": "2026-11-30T12:44:42+00:00",
+      "last_checked": "2026-12-01T20:13:34+00:00",
+      "last_update": "2026-12-01T20:13:34+00:00",
       "last_status": "ok",
       "last_error": null,
       "consecutive_errors": 0,
@@ -3683,9 +3695,39 @@
         "https://ledge.ai/articles/openai_openworks_small_business": {
           "title": "OpenAI、米国の小規模事業者に無料のAI導入支援「OpenWorks」 地域のパートナーに月額最大8,000ドルのサムネイル画像",
           "first_seen": "2026-11-30T12:44:42+00:00"
+        },
+        "https://ledge.ai/articles/deepl_aure_v2_voice_translation": {
+          "title": "DeepL、音声翻訳AI「Aure v2」を日本語など6言語で提供 翻訳開始までの遅延は社内試験で半減のサムネイル画像",
+          "first_seen": "2026-12-01T20:13:34+00:00"
+        },
+        "https://ledge.ai/articles/japan_defense_ai_vision": {
+          "title": "防衛省、AI活用の新方針「Defense AI Vision」を公表 AIに任せる範囲を定め、最終判断と責任は人間が担うのサムネイル画像",
+          "first_seen": "2026-12-01T20:13:34+00:00"
+        },
+        "https://ledge.ai/articles/anthropic_working_with_ai": {
+          "title": "Anthropic、米国58社のAI導入を調査 約3分の2が採用を抑制、人の役割を見直す事例ものサムネイル画像",
+          "first_seen": "2026-12-01T20:13:34+00:00"
         }
       },
       "recent": [
+        {
+          "title": "DeepL、音声翻訳AI「Aure v2」を日本語など6言語で提供 翻訳開始までの遅延は社内試験で半減のサムネイル画像",
+          "url": "https://ledge.ai/articles/deepl_aure_v2_voice_translation",
+          "first_seen": "2026-12-01T20:13:34+00:00",
+          "image": "https://storage.googleapis.com/ledge-ai-prd-public-bucket/media/deepl_aure_v2_title_c2ea11d0e3/deepl_aure_v2_title_c2ea11d0e3.jpg"
+        },
+        {
+          "title": "防衛省、AI活用の新方針「Defense AI Vision」を公表 AIに任せる範囲を定め、最終判断と責任は人間が担うのサムネイル画像",
+          "url": "https://ledge.ai/articles/japan_defense_ai_vision",
+          "first_seen": "2026-12-01T20:13:34+00:00",
+          "image": "https://storage.googleapis.com/ledge-ai-prd-public-bucket/media/boueidaijin_5cd54d9247/boueidaijin_5cd54d9247.jpg"
+        },
+        {
+          "title": "Anthropic、米国58社のAI導入を調査 約3分の2が採用を抑制、人の役割を見直す事例ものサムネイル画像",
+          "url": "https://ledge.ai/articles/anthropic_working_with_ai",
+          "first_seen": "2026-12-01T20:13:34+00:00",
+          "image": "https://storage.googleapis.com/ledge-ai-prd-public-bucket/media/18573939fbd864c74ee2d1de211c5fd2cea763fb_883218bebb/18573939fbd864c74ee2d1de211c5fd2cea763fb_883218bebb.webp"
+        },
         {
           "title": "Anthropic「Claude Duet」の研究プレビューを日本に拡大 メールや予定を確認するAIエージェントを招待制で提供のサムネイル画像",
           "url": "https://ledge.ai/articles/anthropic_claude_duet_japan_preview",
@@ -3967,24 +4009,6 @@
           "url": "https://ledge.ai/articles/openai_chatgpt_wallet",
           "first_seen": "2026-11-17T11:23:39+00:00",
           "image": "https://storage.googleapis.com/ledge-ai-prd-public-bucket/media/noname_side_a648f87b82/noname_side_a648f87b82.jpg"
-        },
-        {
-          "title": "AIが当たり前になる社会で、企業は何で選ばれるか――KDDI SUMMIT 2026で示したAI実装の道筋のサムネイル画像",
-          "url": "https://ledge.ai/articles/kddi_summit_2026",
-          "first_seen": "2026-11-17T11:23:39+00:00",
-          "image": "https://storage.googleapis.com/ledge-ai-prd-public-bucket/media/IMG_8298_908c5b63a4/IMG_8298_908c5b63a4.jpg"
-        },
-        {
-          "title": "GoogleとSamsung、見ている物をGeminiに聞けるスマートグラス「Intelligent Eyewear」を12月10日発売 米国では2ブランド、395ドルからのサムネイル画像",
-          "url": "https://ledge.ai/articles/google_samsung_gemini_smart_glasses_launch",
-          "first_seen": "2026-11-17T11:23:39+00:00",
-          "image": "https://storage.googleapis.com/ledge-ai-prd-public-bucket/media/Blog1_Banner_width_1200_format_webp_b7f03a3c5f/Blog1_Banner_width_1200_format_webp_b7f03a3c5f.webp"
-        },
-        {
-          "title": "ビジネス 2026 / 11 / 16 [MON] 「人類はAIを使いこなせるか？」Ledge.ai年末年始特集「26to27」の無料事前登録を開始",
-          "url": "https://ledge.ai/articles/ledgeai26to27_pre",
-          "first_seen": "2026-11-16T10:27:41+00:00",
-          "image": "https://storage.googleapis.com/ledge-ai-prd-public-bucket/media/Ledge_ai_26_to_27_6fb4aa2baf/Ledge_ai_26_to_27_6fb4aa2baf.png"
         }
       ]
     }
