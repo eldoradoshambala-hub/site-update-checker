@@ -1,12 +1,12 @@
 {
   "version": 1,
-  "updated_at": "2026-12-01T20:13:36+00:00",
+  "updated_at": "2026-12-03T01:24:05+00:00",
   "sites": {
     "cjnavi": {
       "seeded": true,
       "first_checked": "2026-08-03T02:52:10+00:00",
-      "last_checked": "2026-12-01T20:13:34+00:00",
-      "last_update": "2026-12-01T20:13:34+00:00",
+      "last_checked": "2026-12-03T01:24:04+00:00",
+      "last_update": "2026-12-03T01:24:04+00:00",
       "last_status": "ok",
       "last_error": null,
       "consecutive_errors": 0,
@@ -1450,9 +1450,29 @@
         "https://www.cjnavi.co.jp/life/20261201monmoryouhin/": {
           "title": "ライフ お歳暮・冬ギフトにおすすめの『モンモ良品』お取り寄せグルメ6選 地元編集者が厳選する良品を集めた福島県産品の通販サイト「Monmo良品」。日頃お世話になって...",
           "first_seen": "2026-12-01T20:13:34+00:00"
+        },
+        "https://www.cjnavi.co.jp/gourmet/20261202newopen-noma/": {
+          "title": "グルメ 川俣町に居酒屋『呑閒』がオープン。焼酎とおでんを囲むくつろぎの時間を 呑閒 noma（ノマ）",
+          "first_seen": "2026-12-03T01:24:04+00:00"
+        },
+        "https://www.cjnavi.co.jp/event/20261128duo-concert/": {
+          "title": "イベント 福島市「ふくしん夢の音楽堂（福島市音楽堂）」でヴァイオリニストとピア… 高木早紀＆弘中佑子デュオコンサート Vol.6 福島公演 2026年12月5日（土）",
+          "first_seen": "2026-12-03T01:24:04+00:00"
         }
       },
       "recent": [
+        {
+          "title": "グルメ 川俣町に居酒屋『呑閒』がオープン。焼酎とおでんを囲むくつろぎの時間を 呑閒 noma（ノマ）",
+          "url": "https://www.cjnavi.co.jp/gourmet/20261202newopen-noma/",
+          "first_seen": "2026-12-03T01:24:04+00:00",
+          "image": "https://www.cjnavi.co.jp/assets/uploads/2026/12/f4ad958352c22456fed0832110a3a688-350x263.jpg"
+        },
+        {
+          "title": "イベント 福島市「ふくしん夢の音楽堂（福島市音楽堂）」でヴァイオリニストとピア… 高木早紀＆弘中佑子デュオコンサート Vol.6 福島公演 2026年12月5日（土）",
+          "url": "https://www.cjnavi.co.jp/event/20261128duo-concert/",
+          "first_seen": "2026-12-03T01:24:04+00:00",
+          "image": "https://www.cjnavi.co.jp/assets/uploads/2026/12/7f130457935f1599ca1106f302d68369-350x263.jpg"
+        },
         {
           "title": "おでかけ 福島市飯坂町に『いつでもサウナ』がオープン！元・銀行が“毎日通いたくな… いつでもサウナ",
           "url": "https://www.cjnavi.co.jp/trip/20261201newopen-itsudemo-sauna/",
@@ -1740,26 +1760,14 @@
           "url": "https://www.cjnavi.co.jp/event/20261118yanagawa-museum/",
           "first_seen": "2026-11-18T10:56:20+00:00",
           "image": "https://www.cjnavi.co.jp/assets/uploads/2026/11/5128d2aba237e8be44a9b56cd42d377b-350x231.jpg"
-        },
-        {
-          "title": "グルメ 【福島県】地元で愛される！会津若松市・会津美里町の行くべき町中華3選 地域の人々に愛される町中華。今回は、ボリューム満点でコスパ抜群な定食やセットを味わえる...",
-          "url": "https://www.cjnavi.co.jp/gourmet/20261118iwakicity-cyuka/",
-          "first_seen": "2026-11-18T10:56:20+00:00",
-          "image": "https://www.cjnavi.co.jp/assets/uploads/2026/11/aabb0601a6c7bcf2dfacb62ac80b2db7-350x263.jpg"
-        },
-        {
-          "title": "イベント AD 冬の「四季の里」で、手作り雑貨やグルメを楽しむクリスマスマーケット開催 Christmas Market in 四季の里 2026年12月12日（土）・13日（日）",
-          "url": "https://www.cjnavi.co.jp/event/20261116christmas-market-shikinosato/",
-          "first_seen": "2026-11-16T10:27:41+00:00",
-          "image": "https://www.cjnavi.co.jp/assets/uploads/2026/11/11760989f0e266cbe90c0f0ad472e519-350x263.jpg"
         }
       ]
     },
     "ledge-ai": {
       "seeded": true,
       "first_checked": "2026-08-03T02:52:10+00:00",
-      "last_checked": "2026-12-01T20:13:34+00:00",
-      "last_update": "2026-12-01T20:13:34+00:00",
+      "last_checked": "2026-12-03T01:24:04+00:00",
+      "last_update": "2026-12-03T01:24:04+00:00",
       "last_status": "ok",
       "last_error": null,
       "consecutive_errors": 0,
@@ -3707,9 +3715,79 @@
         "https://ledge.ai/articles/anthropic_working_with_ai": {
           "title": "Anthropic、米国58社のAI導入を調査 約3分の2が採用を抑制、人の役割を見直す事例ものサムネイル画像",
           "first_seen": "2026-12-01T20:13:34+00:00"
+        },
+        "https://ledge.ai/articles/anthropic_claude_rsa_rumor": {
+          "title": "「AIがRSA暗号を破った」との臆測、裏づけなし Anthropicの研究で耐量子暗号に新たな検証課題のサムネイル画像",
+          "first_seen": "2026-12-03T01:24:04+00:00"
+        },
+        "https://ledge.ai/articles/openai_google_ai_math_papers": {
+          "title": "学術＆研究 2026 / 12 / 2 [WED] AIが数学の証明案を次々と生成 OpenAIは行列乗算で「指数は9/4」と主張、Google ResearchはGemini 4で論文6本を公開",
+          "first_seen": "2026-12-03T01:24:04+00:00"
+        },
+        "https://ledge.ai/articles/neuralink_link_pivotal_trial_fda_approval": {
+          "title": "ビジネス 2026 / 12 / 2 [WED] Neuralink、脳埋め込み型インターフェースの検証的試験「LINK」にFDA承認 ALS患者のデジタル機器操作を評価",
+          "first_seen": "2026-12-03T01:24:04+00:00"
+        },
+        "https://ledge.ai/articles/nvidia_gpu_location_verification": {
+          "title": "NVIDIA、AI半導体の輸出管理を強化 米国外のAI特化型クラウド事業者にGPUの所在確認ツールを義務付けのサムネイル画像",
+          "first_seen": "2026-12-03T01:24:04+00:00"
+        },
+        "https://ledge.ai/articles/cognizant_japan_interview": {
+          "title": "企業のAI導入はどこへ向かうか――コグニザントが見る世界の実践と、日本企業の可能性のサムネイル画像",
+          "first_seen": "2026-12-03T01:24:04+00:00"
+        },
+        "https://ledge.ai/articles/anthropic_openai_ai_development_limits": {
+          "title": "Anthropicは次期AIの事前学習を6週間以上延期 OpenAIは超知能の能力上限と共通安全基準を提案のサムネイル画像",
+          "first_seen": "2026-12-03T01:24:04+00:00"
+        },
+        "https://ledge.ai/articles/instructor_designed_ai_learning_trial": {
+          "title": "教員が授業に合わせて設計したAIで試験成績が向上 19大学・延べ7200人の無作為化試験のサムネイル画像",
+          "first_seen": "2026-12-03T01:24:04+00:00"
         }
       },
       "recent": [
+        {
+          "title": "「AIがRSA暗号を破った」との臆測、裏づけなし Anthropicの研究で耐量子暗号に新たな検証課題のサムネイル画像",
+          "url": "https://ledge.ai/articles/anthropic_claude_rsa_rumor",
+          "first_seen": "2026-12-03T01:24:04+00:00",
+          "image": "https://storage.googleapis.com/ledge-ai-prd-public-bucket/media/anthropic_claude_rsa_rumor_1280x720_511582edf4/anthropic_claude_rsa_rumor_1280x720_511582edf4.jpg"
+        },
+        {
+          "title": "学術＆研究 2026 / 12 / 2 [WED] AIが数学の証明案を次々と生成 OpenAIは行列乗算で「指数は9/4」と主張、Google ResearchはGemini 4で論文6本を公開",
+          "url": "https://ledge.ai/articles/openai_google_ai_math_papers",
+          "first_seen": "2026-12-03T01:24:04+00:00",
+          "image": "https://storage.googleapis.com/ledge-ai-prd-public-bucket/media/dbeb186a_05e0_4dd6_aa68_da719dc32714_0701056dfa/dbeb186a_05e0_4dd6_aa68_da719dc32714_0701056dfa.jpg"
+        },
+        {
+          "title": "ビジネス 2026 / 12 / 2 [WED] Neuralink、脳埋め込み型インターフェースの検証的試験「LINK」にFDA承認 ALS患者のデジタル機器操作を評価",
+          "url": "https://ledge.ai/articles/neuralink_link_pivotal_trial_fda_approval",
+          "first_seen": "2026-12-03T01:24:04+00:00",
+          "image": "https://storage.googleapis.com/ledge-ai-prd-public-bucket/media/videoframe_27082_fd0be5180b/videoframe_27082_fd0be5180b.jpg"
+        },
+        {
+          "title": "NVIDIA、AI半導体の輸出管理を強化 米国外のAI特化型クラウド事業者にGPUの所在確認ツールを義務付けのサムネイル画像",
+          "url": "https://ledge.ai/articles/nvidia_gpu_location_verification",
+          "first_seen": "2026-12-03T01:24:04+00:00",
+          "image": "https://storage.googleapis.com/ledge-ai-prd-public-bucket/media/hdr_nv_logo_536b62b7c7/hdr_nv_logo_536b62b7c7.jpg"
+        },
+        {
+          "title": "企業のAI導入はどこへ向かうか――コグニザントが見る世界の実践と、日本企業の可能性のサムネイル画像",
+          "url": "https://ledge.ai/articles/cognizant_japan_interview",
+          "first_seen": "2026-12-03T01:24:04+00:00",
+          "image": "https://storage.googleapis.com/ledge-ai-prd-public-bucket/media/IMG_2562_7b41e074d9/IMG_2562_7b41e074d9.png"
+        },
+        {
+          "title": "Anthropicは次期AIの事前学習を6週間以上延期 OpenAIは超知能の能力上限と共通安全基準を提案のサムネイル画像",
+          "url": "https://ledge.ai/articles/anthropic_openai_ai_development_limits",
+          "first_seen": "2026-12-03T01:24:04+00:00",
+          "image": "https://storage.googleapis.com/ledge-ai-prd-public-bucket/media/96356b6e_8980_4616_a114_1014f079b2e1_17f497b9d8/96356b6e_8980_4616_a114_1014f079b2e1_17f497b9d8.jpg"
+        },
+        {
+          "title": "教員が授業に合わせて設計したAIで試験成績が向上 19大学・延べ7200人の無作為化試験のサムネイル画像",
+          "url": "https://ledge.ai/articles/instructor_designed_ai_learning_trial",
+          "first_seen": "2026-12-03T01:24:04+00:00",
+          "image": "https://storage.googleapis.com/ledge-ai-prd-public-bucket/media/4d5f5729_6591_427f_bc05_ba7873e4d453_d0339b5ae2/4d5f5729_6591_427f_bc05_ba7873e4d453_d0339b5ae2.jpg"
+        },
         {
           "title": "DeepL、音声翻訳AI「Aure v2」を日本語など6言語で提供 翻訳開始までの遅延は社内試験で半減のサムネイル画像",
           "url": "https://ledge.ai/articles/deepl_aure_v2_voice_translation",
@@ -3967,48 +4045,6 @@
           "url": "https://ledge.ai/articles/japan_reskilling_consortium_closure_google_ai_certificate",
           "first_seen": "2026-11-19T10:58:43+00:00",
           "image": "https://storage.googleapis.com/ledge-ai-prd-public-bucket/media/HXN_Zu_Eb_AAAK_Oe_V_1df976c58c/HXN_Zu_Eb_AAAK_Oe_V_1df976c58c.jpg"
-        },
-        {
-          "title": "NVIDIA、ロボット用世界行動モデル「GR00T 2」発表 人間の動画から技能を学習、選定50タスクで実演5回後の平均成功率95％のサムネイル画像",
-          "url": "https://ledge.ai/articles/nvidia_gr00t_2_world_action_model",
-          "first_seen": "2026-11-19T10:58:43+00:00",
-          "image": "https://storage.googleapis.com/ledge-ai-prd-public-bucket/media/videoframe_8000_cf49b07df1/videoframe_8000_cf49b07df1.jpg"
-        },
-        {
-          "title": "OpenAI、GPT-6.2 Astra・Solを発表 専門業務や科学研究の性能向上、AstraのAPI入力・出力単価を20％引き下げのサムネイル画像",
-          "url": "https://ledge.ai/articles/openai_gpt_6_2_astra_sol",
-          "first_seen": "2026-11-18T10:56:20+00:00",
-          "image": "https://storage.googleapis.com/ledge-ai-prd-public-bucket/media/astra_gpt_6_2_sol_d3f5a3d6b3/astra_gpt_6_2_sol_d3f5a3d6b3.jpg"
-        },
-        {
-          "title": "ビジネス 2026 / 11 / 18 [WED] ゲーム業界の生成AI、業務で「使う」40％、「業界に悪影響」55％ GDC調査で見えた用途の差",
-          "url": "https://ledge.ai/articles/gdc_game_industry_generative_ai_survey_2026",
-          "first_seen": "2026-11-18T10:56:20+00:00",
-          "image": "https://storage.googleapis.com/ledge-ai-prd-public-bucket/media/Chat_GPT_2026_11_17_19_45_20_4c80faf75d/Chat_GPT_2026_11_17_19_45_20_4c80faf75d.jpg"
-        },
-        {
-          "title": "データセンターの排熱でバナメイエビを養殖へ NTTドコモビジネスなど4社が実証、2027年度に飼育のサムネイル画像",
-          "url": "https://ledge.ai/articles/data_center_waste_heat_shrimp_farming",
-          "first_seen": "2026-11-18T10:56:20+00:00",
-          "image": "https://storage.googleapis.com/ledge-ai-prd-public-bucket/media/press_shrimp_c7a64ffdeb/press_shrimp_c7a64ffdeb.jpg"
-        },
-        {
-          "title": "AIに障害対応の95%を任せたら、人は残りの難しい5%に対応できるか SigNozの論考が問う「自動化の皮肉」のサムネイル画像",
-          "url": "https://ledge.ai/articles/ai_incident_response_deskilling",
-          "first_seen": "2026-11-18T10:56:20+00:00",
-          "image": "https://storage.googleapis.com/ledge-ai-prd-public-bucket/media/530d847f_26cb_4ddd_a6de_875cbbaf8fab_6233x4167_f606ffaa33/530d847f_26cb_4ddd_a6de_875cbbaf8fab_6233x4167_f606ffaa33.jpg"
-        },
-        {
-          "title": "Anthropic、Claude 4モデルの選び方を解説 迷ったら「Opus 5.5」、大量処理は「Haiku 5.5」のサムネイル画像",
-          "url": "https://ledge.ai/articles/anthropic_claude_model_selection_guide",
-          "first_seen": "2026-11-17T11:23:39+00:00",
-          "image": "https://storage.googleapis.com/ledge-ai-prd-public-bucket/media/Which_Claude_model_should_you_build_with_131e7e4a8a/Which_Claude_model_should_you_build_with_131e7e4a8a.jpg"
-        },
-        {
-          "title": "OpenAI「ChatGPT Wallet」、AIエージェントにも販売店にもカード情報を渡さず決済 購入ごとに本人が生体認証で承認のサムネイル画像",
-          "url": "https://ledge.ai/articles/openai_chatgpt_wallet",
-          "first_seen": "2026-11-17T11:23:39+00:00",
-          "image": "https://storage.googleapis.com/ledge-ai-prd-public-bucket/media/noname_side_a648f87b82/noname_side_a648f87b82.jpg"
         }
       ]
     }
