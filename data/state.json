@@ -1,12 +1,12 @@
 {
   "version": 1,
-  "updated_at": "2026-12-05T11:23:20+00:00",
+  "updated_at": "2026-12-06T11:15:03+00:00",
   "sites": {
     "cjnavi": {
       "seeded": true,
       "first_checked": "2026-08-03T02:52:10+00:00",
-      "last_checked": "2026-12-05T11:23:19+00:00",
-      "last_update": "2026-12-05T11:23:19+00:00",
+      "last_checked": "2026-12-06T11:15:01+00:00",
+      "last_update": "2026-12-06T11:15:01+00:00",
       "last_status": "ok",
       "last_error": null,
       "consecutive_errors": 0,
@@ -1490,9 +1490,19 @@
         "https://www.cjnavi.co.jp/event/20261205sports-firebonds/": {
           "title": "イベント 【福島ファイヤーボンズ】2026-27シーズン開催！『福島ファイヤーボンズ』… 【福島ファイヤーボンズホーム戦】2026年12月 2026年12月12日（土）・13日（日）・26日（土）・27日（日）",
           "first_seen": "2026-12-05T11:23:19+00:00"
+        },
+        "https://www.cjnavi.co.jp/gourmet/20261206fukushima-teisyokubu111/": {
+          "title": "グルメ 須賀川市民のニーズを満たす本物の味。豚肉と野菜と幸せを頬張る 第111回「チャイナ台所（キッチン）楽」",
+          "first_seen": "2026-12-06T11:15:01+00:00"
         }
       },
       "recent": [
+        {
+          "title": "グルメ 須賀川市民のニーズを満たす本物の味。豚肉と野菜と幸せを頬張る 第111回「チャイナ台所（キッチン）楽」",
+          "url": "https://www.cjnavi.co.jp/gourmet/20261206fukushima-teisyokubu111/",
+          "first_seen": "2026-12-06T11:15:01+00:00",
+          "image": "https://www.cjnavi.co.jp/assets/uploads/2026/12/5cc9610dce3987d99d9d34235c066004-350x263.jpg"
+        },
         {
           "title": "イベント 郡山市「ビッグパレットふくしま」に100ブース以上集まる大規模マルシェ Fan Fan Festival そらのまちマルシェ 2026年12月12日（土）・13日（日）",
           "url": "https://www.cjnavi.co.jp/event/20261205soranomachi-marche/",
@@ -1786,20 +1796,14 @@
           "url": "https://www.cjnavi.co.jp/life/20261125cj-monmo-clinic-winter/",
           "first_seen": "2026-11-23T11:35:32+00:00",
           "image": "https://www.cjnavi.co.jp/assets/uploads/2026/11/45edaa4a90a010c5d5a02e619aa39acf-350x263.jpg"
-        },
-        {
-          "title": "スペシャル 『CJ Monmo』2026年12月号を読んで、読者プレゼントに応募しよう！ 福島県のタウン情報誌『CJ Monmo』2026年12月号を読んで以下のアンケートに答えると、抽選で...",
-          "url": "https://www.cjnavi.co.jp/special/20261125readers-gifts/",
-          "first_seen": "2026-11-23T11:35:32+00:00",
-          "image": "https://www.cjnavi.co.jp/assets/uploads/2026/11/597e24dce078779545f2bd65a249afa1-350x233.jpg"
         }
       ]
     },
     "ledge-ai": {
       "seeded": true,
       "first_checked": "2026-08-03T02:52:10+00:00",
-      "last_checked": "2026-12-05T11:23:19+00:00",
-      "last_update": "2026-12-05T11:23:19+00:00",
+      "last_checked": "2026-12-06T11:15:01+00:00",
+      "last_update": "2026-12-06T11:15:01+00:00",
       "last_status": "ok",
       "last_error": null,
       "consecutive_errors": 0,
@@ -3815,9 +3819,39 @@
         "https://ledge.ai/articles/aws_quick_docs_sheets_slides": {
           "title": "AWS Quickに文書・表計算・スライド作成ツール 人とAIエージェントが同じファイルで共同編集のサムネイル画像",
           "first_seen": "2026-12-05T11:23:19+00:00"
+        },
+        "https://ledge.ai/articles/ai_employee_manager_oversight": {
+          "title": "「AI社員」の文書確認に「ホットポテト効果」か AIを組織図に載せる職場で、同僚にも確認を求める管理職が増加 米ボストン大・BCGの実験のサムネイル画像",
+          "first_seen": "2026-12-06T11:15:01+00:00"
+        },
+        "https://ledge.ai/articles/character_ai_asset_sale_chat_privacy": {
+          "title": "破産手続き中のCharacter.AIの落札先が決定 米司法長官42人が売却案に異議、運営会社は18歳未満のアカウントと関連データを移転対象外にのサムネイル画像",
+          "first_seen": "2026-12-06T11:15:01+00:00"
+        },
+        "https://ledge.ai/articles/nikkei_hoshi_shinichi_award_ends": {
+          "title": "日経「星新一賞」が第14回で終了、役割を一定程度果たした 2013年の創設時から「人間以外（AI等）の作品も応募できる」としていたのサムネイル画像",
+          "first_seen": "2026-12-06T11:15:01+00:00"
         }
       },
       "recent": [
+        {
+          "title": "「AI社員」の文書確認に「ホットポテト効果」か AIを組織図に載せる職場で、同僚にも確認を求める管理職が増加 米ボストン大・BCGの実験のサムネイル画像",
+          "url": "https://ledge.ai/articles/ai_employee_manager_oversight",
+          "first_seen": "2026-12-06T11:15:01+00:00",
+          "image": "https://storage.googleapis.com/ledge-ai-prd-public-bucket/media/ead576f1_5dbe_4833_bb80_cda81d39ff4c_6155ee7b7b/ead576f1_5dbe_4833_bb80_cda81d39ff4c_6155ee7b7b.jpg"
+        },
+        {
+          "title": "破産手続き中のCharacter.AIの落札先が決定 米司法長官42人が売却案に異議、運営会社は18歳未満のアカウントと関連データを移転対象外にのサムネイル画像",
+          "url": "https://ledge.ai/articles/character_ai_asset_sale_chat_privacy",
+          "first_seen": "2026-12-06T11:15:01+00:00",
+          "image": "https://storage.googleapis.com/ledge-ai-prd-public-bucket/media/3f64bd4f_d9df_42b7_b913_3abbc1cd6a95_2f36d4ffa5/3f64bd4f_d9df_42b7_b913_3abbc1cd6a95_2f36d4ffa5.jpg"
+        },
+        {
+          "title": "日経「星新一賞」が第14回で終了、役割を一定程度果たした 2013年の創設時から「人間以外（AI等）の作品も応募できる」としていたのサムネイル画像",
+          "url": "https://ledge.ai/articles/nikkei_hoshi_shinichi_award_ends",
+          "first_seen": "2026-12-06T11:15:01+00:00",
+          "image": "https://storage.googleapis.com/ledge-ai-prd-public-bucket/media/main_bg_v14_da6a29764f/main_bg_v14_da6a29764f.jpg"
+        },
         {
           "title": "Google DeepMind、細胞の薬剤応答を予測する「CellGemma」を公開 甲状腺がん細胞でCAR-Tの作用を高める候補を特定のサムネイル画像",
           "url": "https://ledge.ai/articles/google_deepmind_cellgemma",
@@ -4099,24 +4133,6 @@
           "url": "https://ledge.ai/articles/suno_visuals_music_video",
           "first_seen": "2026-11-23T11:35:32+00:00",
           "image": "https://storage.googleapis.com/ledge-ai-prd-public-bucket/media/89947c59d1f2c8fda3d2133d67c0f7e11da012c5_3840x2160_d4c5b175da/89947c59d1f2c8fda3d2133d67c0f7e11da012c5_3840x2160_d4c5b175da.jpg"
-        },
-        {
-          "title": "Googleの脅威分析組織GTIG、脆弱性の発見・悪用をAIで完全自動化する攻撃者を初確認のサムネイル画像",
-          "url": "https://ledge.ai/articles/google_gtig_ai_attack_automation",
-          "first_seen": "2026-11-23T11:35:32+00:00",
-          "image": "https://storage.googleapis.com/ledge-ai-prd-public-bucket/media/Figure_1_Multi_agent_LLM_offensive_framewo_max_2000x2000_71ffd2fe3e/Figure_1_Multi_agent_LLM_offensive_framewo_max_2000x2000_71ffd2fe3e.jpg"
-        },
-        {
-          "title": "Anthropicの数学者、Claudeと167年来の難問「リーマン予想」の証明を発見したと主張のサムネイル画像",
-          "url": "https://ledge.ai/articles/anthropic_claude_riemann_hypothesis_proof_claim",
-          "first_seen": "2026-11-22T10:35:02+00:00",
-          "image": "https://storage.googleapis.com/ledge-ai-prd-public-bucket/media/7e85fc90_85a3_4941_86b5_bc297dcff5ea_32901b6cfd/7e85fc90_85a3_4941_86b5_bc297dcff5ea_32901b6cfd.png"
-        },
-        {
-          "title": "学術＆研究 2026 / 11 / 22 [SUN] OpenAI、人間なら2〜4時間の研究タスクでAI単独の成功率46％に 研究自動化の進展を報告",
-          "url": "https://ledge.ai/articles/openai_ai_research_acceleration",
-          "first_seen": "2026-11-22T10:35:02+00:00",
-          "image": "https://storage.googleapis.com/ledge-ai-prd-public-bucket/media/fc679a1e_9088_4560_8b4b_dbe2d0694190_25e498e137/fc679a1e_9088_4560_8b4b_dbe2d0694190_25e498e137.jpg"
         }
       ]
     }
