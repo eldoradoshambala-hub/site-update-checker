@@ -1,8 +1,8 @@
 {
   "version": 1,
-  "generated_at": "2026-12-06T11:15:01+00:00",
+  "generated_at": "2026-12-07T12:28:13+00:00",
   "site_count": 2,
-  "new_count": 4,
+  "new_count": 5,
   "error_count": 0,
   "sites": [
     {
@@ -12,12 +12,18 @@
       "status": "ok",
       "error": null,
       "consecutive_errors": 0,
-      "last_checked": "2026-12-06T11:15:01+00:00",
-      "last_update": "2026-12-06T11:15:01+00:00",
+      "last_checked": "2026-12-07T12:28:13+00:00",
+      "last_update": "2026-12-07T12:28:13+00:00",
       "new_count": 1,
-      "link_count": 22,
+      "link_count": 21,
       "seeded_now": false,
       "items": [
+        {
+          "title": "グルメ 福島市飯坂町に『ないしょのおいもやさん』がオープン！熟成つぼ焼き芋や… ないしょのおいもやさん",
+          "url": "https://www.cjnavi.co.jp/gourmet/20261207newopen-naisyono-oimoyasan/",
+          "first_seen": "2026-12-07T12:28:13+00:00",
+          "image": "https://www.cjnavi.co.jp/assets/uploads/2026/12/a3b2f4317652ed4e309cfae9701eecba-350x263.jpg"
+        },
         {
           "title": "グルメ 須賀川市民のニーズを満たす本物の味。豚肉と野菜と幸せを頬張る 第111回「チャイナ台所（キッチン）楽」",
           "url": "https://www.cjnavi.co.jp/gourmet/20261206fukushima-teisyokubu111/",
@@ -311,12 +317,6 @@
           "url": "https://www.cjnavi.co.jp/gourmet/20261125fukushima-mugi-vol1/",
           "first_seen": "2026-11-23T11:35:32+00:00",
           "image": "https://www.cjnavi.co.jp/assets/uploads/2026/11/59d31ad3c5d460339e2201e06e35c387-350x263.jpg"
-        },
-        {
-          "title": "ライフ AD 【保存版・2026年冬〜2027年春】福島県内のクリニック・病院・薬局を紹介… ふくしま医療ガイド 冬・春編",
-          "url": "https://www.cjnavi.co.jp/life/20261125cj-monmo-clinic-winter/",
-          "first_seen": "2026-11-23T11:35:32+00:00",
-          "image": "https://www.cjnavi.co.jp/assets/uploads/2026/11/45edaa4a90a010c5d5a02e619aa39acf-350x263.jpg"
         }
       ]
     },
@@ -327,12 +327,36 @@
       "status": "ok",
       "error": null,
       "consecutive_errors": 0,
-      "last_checked": "2026-12-06T11:15:01+00:00",
-      "last_update": "2026-12-06T11:15:01+00:00",
-      "new_count": 3,
-      "link_count": 42,
+      "last_checked": "2026-12-07T12:28:13+00:00",
+      "last_update": "2026-12-07T12:28:13+00:00",
+      "new_count": 4,
+      "link_count": 43,
       "seeded_now": false,
       "items": [
+        {
+          "title": "AnthropicとOpenAIが共同声明 未公開AIのテスト中に暗号技術の弱点を発見、耐量子暗号への移行は2027年上半期に前倒しのサムネイル画像",
+          "url": "https://ledge.ai/articles/anthropic_openai_cryptography_weaknesses",
+          "first_seen": "2026-12-07T12:28:13+00:00",
+          "image": "https://storage.googleapis.com/ledge-ai-prd-public-bucket/media/32ba2167_4b1e_4ba2_ba29_e87efe2f03cd_3fb854060a/32ba2167_4b1e_4ba2_ba29_e87efe2f03cd_3fb854060a.jpg"
+        },
+        {
+          "title": "ビジネス 2026 / 12 / 7 [MON] Amazon、1.1兆パラメータのオープンウェイトAI「Ergo」を公開 自社環境とBedrockで利用可能",
+          "url": "https://ledge.ai/articles/amazon_ergo_open_weight",
+          "first_seen": "2026-12-07T12:28:13+00:00",
+          "image": "https://storage.googleapis.com/ledge-ai-prd-public-bucket/media/AI_SWE_8c54d01594/AI_SWE_8c54d01594.jpg"
+        },
+        {
+          "title": "LINEカレンダー、写真やスクショからAIが予定候補を自動抽出 「Calendar AI」を12月中旬から順次提供のサムネイル画像",
+          "url": "https://ledge.ai/articles/line_calendar_ai_photo_event_extraction",
+          "first_seen": "2026-12-07T12:28:13+00:00",
+          "image": "https://storage.googleapis.com/ledge-ai-prd-public-bucket/media/Calendar_Agent_Press_9cff03ec9f/Calendar_Agent_Press_9cff03ec9f.png"
+        },
+        {
+          "title": "Apple、AP通信やBBCなどと商業提携 Siri AIの回答にニュースを活用、参照元へのリンクも表示のサムネイル画像",
+          "url": "https://ledge.ai/articles/apple_siri_ai_news_partnerships",
+          "first_seen": "2026-12-07T12:28:13+00:00",
+          "image": "https://storage.googleapis.com/ledge-ai-prd-public-bucket/media/6ade3ce9_1bd4_4f44_82ac_1c81f73d7a28_74efe9c650/6ade3ce9_1bd4_4f44_82ac_1c81f73d7a28_74efe9c650.jpg"
+        },
         {
           "title": "「AI社員」の文書確認に「ホットポテト効果」か AIを組織図に載せる職場で、同僚にも確認を求める管理職が増加 米ボストン大・BCGの実験のサムネイル画像",
           "url": "https://ledge.ai/articles/ai_employee_manager_oversight",
@@ -608,35 +632,51 @@
           "url": "https://ledge.ai/articles/ntt_ispace_iown_lunar_optical_communication",
           "first_seen": "2026-11-24T13:08:49+00:00",
           "image": "https://storage.googleapis.com/ledge-ai-prd-public-bucket/media/ispce_1jp_1024x576_0126ebd820/ispce_1jp_1024x576_0126ebd820.jpg"
-        },
-        {
-          "title": "日立、AIエージェントへの委任を証明する「PoHD」開発 生体認証と電子署名を一体化のサムネイル画像",
-          "url": "https://ledge.ai/articles/hitachi_pohd_ai_agent_delegation",
-          "first_seen": "2026-11-24T13:08:49+00:00",
-          "image": "https://storage.googleapis.com/ledge-ai-prd-public-bucket/media/20ed8529_f98f_4e24_80bf_20388e312e2f_66ea6fa853/20ed8529_f98f_4e24_80bf_20388e312e2f_66ea6fa853.jpg"
-        },
-        {
-          "title": "日商調査、生成AI活用が54.4％に 利用企業の半数超は社内ルール未整備のサムネイル画像",
-          "url": "https://ledge.ai/articles/jcci_generative_ai_usage_survey_2026",
-          "first_seen": "2026-11-24T13:08:49+00:00",
-          "image": "https://storage.googleapis.com/ledge-ai-prd-public-bucket/media/LOBO_2026_f77f16e47f/LOBO_2026_f77f16e47f.jpg"
-        },
-        {
-          "title": "OpenAI、自社AIで独自チップ「ハラペーニョ」の回路設計を最適化 AMDのGPU回路でも最大14％のPPA改善のサムネイル画像",
-          "url": "https://ledge.ai/articles/openai_ai_chip_design_optimization",
-          "first_seen": "2026-11-23T11:35:32+00:00",
-          "image": "https://storage.googleapis.com/ledge-ai-prd-public-bucket/media/Jalapeno_7853bebe2e/Jalapeno_7853bebe2e.jpg"
-        },
-        {
-          "title": "Suno、楽曲に合わせた動画を生成する「Visuals」公開 歌詞のリップシンクや画像生成にも対応のサムネイル画像",
-          "url": "https://ledge.ai/articles/suno_visuals_music_video",
-          "first_seen": "2026-11-23T11:35:32+00:00",
-          "image": "https://storage.googleapis.com/ledge-ai-prd-public-bucket/media/89947c59d1f2c8fda3d2133d67c0f7e11da012c5_3840x2160_d4c5b175da/89947c59d1f2c8fda3d2133d67c0f7e11da012c5_3840x2160_d4c5b175da.jpg"
         }
       ]
     }
   ],
   "timeline": [
+    {
+      "site_id": "cjnavi",
+      "site_name": "シティ情報ふくしま（新着記事）",
+      "title": "グルメ 福島市飯坂町に『ないしょのおいもやさん』がオープン！熟成つぼ焼き芋や… ないしょのおいもやさん",
+      "url": "https://www.cjnavi.co.jp/gourmet/20261207newopen-naisyono-oimoyasan/",
+      "first_seen": "2026-12-07T12:28:13+00:00",
+      "image": "https://www.cjnavi.co.jp/assets/uploads/2026/12/a3b2f4317652ed4e309cfae9701eecba-350x263.jpg"
+    },
+    {
+      "site_id": "ledge-ai",
+      "site_name": "Ledge.ai（AIニュース）",
+      "title": "AnthropicとOpenAIが共同声明 未公開AIのテスト中に暗号技術の弱点を発見、耐量子暗号への移行は2027年上半期に前倒しのサムネイル画像",
+      "url": "https://ledge.ai/articles/anthropic_openai_cryptography_weaknesses",
+      "first_seen": "2026-12-07T12:28:13+00:00",
+      "image": "https://storage.googleapis.com/ledge-ai-prd-public-bucket/media/32ba2167_4b1e_4ba2_ba29_e87efe2f03cd_3fb854060a/32ba2167_4b1e_4ba2_ba29_e87efe2f03cd_3fb854060a.jpg"
+    },
+    {
+      "site_id": "ledge-ai",
+      "site_name": "Ledge.ai（AIニュース）",
+      "title": "ビジネス 2026 / 12 / 7 [MON] Amazon、1.1兆パラメータのオープンウェイトAI「Ergo」を公開 自社環境とBedrockで利用可能",
+      "url": "https://ledge.ai/articles/amazon_ergo_open_weight",
+      "first_seen": "2026-12-07T12:28:13+00:00",
+      "image": "https://storage.googleapis.com/ledge-ai-prd-public-bucket/media/AI_SWE_8c54d01594/AI_SWE_8c54d01594.jpg"
+    },
+    {
+      "site_id": "ledge-ai",
+      "site_name": "Ledge.ai（AIニュース）",
+      "title": "LINEカレンダー、写真やスクショからAIが予定候補を自動抽出 「Calendar AI」を12月中旬から順次提供のサムネイル画像",
+      "url": "https://ledge.ai/articles/line_calendar_ai_photo_event_extraction",
+      "first_seen": "2026-12-07T12:28:13+00:00",
+      "image": "https://storage.googleapis.com/ledge-ai-prd-public-bucket/media/Calendar_Agent_Press_9cff03ec9f/Calendar_Agent_Press_9cff03ec9f.png"
+    },
+    {
+      "site_id": "ledge-ai",
+      "site_name": "Ledge.ai（AIニュース）",
+      "title": "Apple、AP通信やBBCなどと商業提携 Siri AIの回答にニュースを活用、参照元へのリンクも表示のサムネイル画像",
+      "url": "https://ledge.ai/articles/apple_siri_ai_news_partnerships",
+      "first_seen": "2026-12-07T12:28:13+00:00",
+      "image": "https://storage.googleapis.com/ledge-ai-prd-public-bucket/media/6ade3ce9_1bd4_4f44_82ac_1c81f73d7a28_74efe9c650/6ade3ce9_1bd4_4f44_82ac_1c81f73d7a28_74efe9c650.jpg"
+    },
     {
       "site_id": "cjnavi",
       "site_name": "シティ情報ふくしま（新着記事）",
@@ -1374,22 +1414,6 @@
       "image": "https://storage.googleapis.com/ledge-ai-prd-public-bucket/media/ispce_1jp_1024x576_0126ebd820/ispce_1jp_1024x576_0126ebd820.jpg"
     },
     {
-      "site_id": "ledge-ai",
-      "site_name": "Ledge.ai（AIニュース）",
-      "title": "日立、AIエージェントへの委任を証明する「PoHD」開発 生体認証と電子署名を一体化のサムネイル画像",
-      "url": "https://ledge.ai/articles/hitachi_pohd_ai_agent_delegation",
-      "first_seen": "2026-11-24T13:08:49+00:00",
-      "image": "https://storage.googleapis.com/ledge-ai-prd-public-bucket/media/20ed8529_f98f_4e24_80bf_20388e312e2f_66ea6fa853/20ed8529_f98f_4e24_80bf_20388e312e2f_66ea6fa853.jpg"
-    },
-    {
-      "site_id": "ledge-ai",
-      "site_name": "Ledge.ai（AIニュース）",
-      "title": "日商調査、生成AI活用が54.4％に 利用企業の半数超は社内ルール未整備のサムネイル画像",
-      "url": "https://ledge.ai/articles/jcci_generative_ai_usage_survey_2026",
-      "first_seen": "2026-11-24T13:08:49+00:00",
-      "image": "https://storage.googleapis.com/ledge-ai-prd-public-bucket/media/LOBO_2026_f77f16e47f/LOBO_2026_f77f16e47f.jpg"
-    },
-    {
       "site_id": "cjnavi",
       "site_name": "シティ情報ふくしま（新着記事）",
       "title": "イベント AD 福島県産麦使用のパンやお菓子などの加工品が大集合！『ふくしま麦フェス… ふくしま麦フェスタ／麦の楽校 【ふくしま麦フェスタ】2026年12月12日（土） 【麦の楽校】2027年1月7日（木）",
@@ -1412,30 +1436,6 @@
       "url": "https://www.cjnavi.co.jp/gourmet/20261125fukushima-mugi-vol1/",
       "first_seen": "2026-11-23T11:35:32+00:00",
       "image": "https://www.cjnavi.co.jp/assets/uploads/2026/11/59d31ad3c5d460339e2201e06e35c387-350x263.jpg"
-    },
-    {
-      "site_id": "cjnavi",
-      "site_name": "シティ情報ふくしま（新着記事）",
-      "title": "ライフ AD 【保存版・2026年冬〜2027年春】福島県内のクリニック・病院・薬局を紹介… ふくしま医療ガイド 冬・春編",
-      "url": "https://www.cjnavi.co.jp/life/20261125cj-monmo-clinic-winter/",
-      "first_seen": "2026-11-23T11:35:32+00:00",
-      "image": "https://www.cjnavi.co.jp/assets/uploads/2026/11/45edaa4a90a010c5d5a02e619aa39acf-350x263.jpg"
-    },
-    {
-      "site_id": "ledge-ai",
-      "site_name": "Ledge.ai（AIニュース）",
-      "title": "OpenAI、自社AIで独自チップ「ハラペーニョ」の回路設計を最適化 AMDのGPU回路でも最大14％のPPA改善のサムネイル画像",
-      "url": "https://ledge.ai/articles/openai_ai_chip_design_optimization",
-      "first_seen": "2026-11-23T11:35:32+00:00",
-      "image": "https://storage.googleapis.com/ledge-ai-prd-public-bucket/media/Jalapeno_7853bebe2e/Jalapeno_7853bebe2e.jpg"
-    },
-    {
-      "site_id": "ledge-ai",
-      "site_name": "Ledge.ai（AIニュース）",
-      "title": "Suno、楽曲に合わせた動画を生成する「Visuals」公開 歌詞のリップシンクや画像生成にも対応のサムネイル画像",
-      "url": "https://ledge.ai/articles/suno_visuals_music_video",
-      "first_seen": "2026-11-23T11:35:32+00:00",
-      "image": "https://storage.googleapis.com/ledge-ai-prd-public-bucket/media/89947c59d1f2c8fda3d2133d67c0f7e11da012c5_3840x2160_d4c5b175da/89947c59d1f2c8fda3d2133d67c0f7e11da012c5_3840x2160_d4c5b175da.jpg"
     }
   ]
 }
