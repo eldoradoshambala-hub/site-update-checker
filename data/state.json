@@ -1,12 +1,12 @@
 {
   "version": 1,
-  "updated_at": "2026-12-07T12:28:15+00:00",
+  "updated_at": "2026-12-08T13:50:59+00:00",
   "sites": {
     "cjnavi": {
       "seeded": true,
       "first_checked": "2026-08-03T02:52:10+00:00",
-      "last_checked": "2026-12-07T12:28:13+00:00",
-      "last_update": "2026-12-07T12:28:13+00:00",
+      "last_checked": "2026-12-08T13:50:54+00:00",
+      "last_update": "2026-12-08T13:50:54+00:00",
       "last_status": "ok",
       "last_error": null,
       "consecutive_errors": 0,
@@ -1498,9 +1498,19 @@
         "https://www.cjnavi.co.jp/gourmet/20261207newopen-naisyono-oimoyasan/": {
           "title": "グルメ 福島市飯坂町に『ないしょのおいもやさん』がオープン！熟成つぼ焼き芋や… ないしょのおいもやさん",
           "first_seen": "2026-12-07T12:28:13+00:00"
+        },
+        "https://www.cjnavi.co.jp/trip/20261208hoshi-kenkou-okuaizu-mishima/": {
+          "title": "おでかけ 雪景色の三島町「第二只見川橋梁」を走る始発の只見線列車 年間300日、奥会津やJR只見線の撮影をし続ける郷土写真家・星 賢孝（けんこう）さん。彼だか...",
+          "first_seen": "2026-12-08T13:50:54+00:00"
         }
       },
       "recent": [
+        {
+          "title": "おでかけ 雪景色の三島町「第二只見川橋梁」を走る始発の只見線列車 年間300日、奥会津やJR只見線の撮影をし続ける郷土写真家・星 賢孝（けんこう）さん。彼だか...",
+          "url": "https://www.cjnavi.co.jp/trip/20261208hoshi-kenkou-okuaizu-mishima/",
+          "first_seen": "2026-12-08T13:50:54+00:00",
+          "image": "https://www.cjnavi.co.jp/assets/uploads/2026/11/1f776a2c868fccdaf5159b2f8a863737-350x263.jpg"
+        },
         {
           "title": "グルメ 福島市飯坂町に『ないしょのおいもやさん』がオープン！熟成つぼ焼き芋や… ないしょのおいもやさん",
           "url": "https://www.cjnavi.co.jp/gourmet/20261207newopen-naisyono-oimoyasan/",
@@ -1794,23 +1804,17 @@
           "url": "https://www.cjnavi.co.jp/gourmet/20261125fukushima-mugi-vol2/",
           "first_seen": "2026-11-23T11:35:32+00:00",
           "image": "https://www.cjnavi.co.jp/assets/uploads/2026/11/cbf7217ec3432ea36da927d6830d2062-350x263.jpg"
-        },
-        {
-          "title": "グルメ AD 福島県産麦にまつわる色々な話を聞いて、その魅力を知ろう！ 知って、味わう。ふくしまの麦Vol.1～畑から広がる、麦のおいしさ。～",
-          "url": "https://www.cjnavi.co.jp/gourmet/20261125fukushima-mugi-vol1/",
-          "first_seen": "2026-11-23T11:35:32+00:00",
-          "image": "https://www.cjnavi.co.jp/assets/uploads/2026/11/59d31ad3c5d460339e2201e06e35c387-350x263.jpg"
         }
       ]
     },
     "ledge-ai": {
       "seeded": true,
       "first_checked": "2026-08-03T02:52:10+00:00",
-      "last_checked": "2026-12-07T12:28:13+00:00",
+      "last_checked": "2026-12-08T13:50:54+00:00",
       "last_update": "2026-12-07T12:28:13+00:00",
-      "last_status": "ok",
-      "last_error": null,
-      "consecutive_errors": 0,
+      "last_status": "error",
+      "last_error": "HTTP 503",
+      "consecutive_errors": 1,
       "known": {
         "https://ledge.ai/videos": {
           "title": "動画",
