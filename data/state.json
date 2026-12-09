@@ -1,11 +1,11 @@
 {
   "version": 1,
-  "updated_at": "2026-12-08T13:50:59+00:00",
+  "updated_at": "2026-12-09T15:47:57+00:00",
   "sites": {
     "cjnavi": {
       "seeded": true,
       "first_checked": "2026-08-03T02:52:10+00:00",
-      "last_checked": "2026-12-08T13:50:54+00:00",
+      "last_checked": "2026-12-09T15:47:55+00:00",
       "last_update": "2026-12-08T13:50:54+00:00",
       "last_status": "ok",
       "last_error": null,
@@ -1810,11 +1810,11 @@
     "ledge-ai": {
       "seeded": true,
       "first_checked": "2026-08-03T02:52:10+00:00",
-      "last_checked": "2026-12-08T13:50:54+00:00",
-      "last_update": "2026-12-07T12:28:13+00:00",
-      "last_status": "error",
-      "last_error": "HTTP 503",
-      "consecutive_errors": 1,
+      "last_checked": "2026-12-09T15:47:55+00:00",
+      "last_update": "2026-12-09T15:47:55+00:00",
+      "last_status": "ok",
+      "last_error": null,
+      "consecutive_errors": 0,
       "known": {
         "https://ledge.ai/videos": {
           "title": "動画",
@@ -3855,9 +3855,79 @@
         "https://ledge.ai/articles/apple_siri_ai_news_partnerships": {
           "title": "Apple、AP通信やBBCなどと商業提携 Siri AIの回答にニュースを活用、参照元へのリンクも表示のサムネイル画像",
           "first_seen": "2026-12-07T12:28:13+00:00"
+        },
+        "https://ledge.ai/articles/anthropic_openai_elliptic_curve_report": {
+          "title": "AnthropicとOpenAIが見つけた弱点、楕円曲線暗号に関係か 米NSAは耐量子暗号への移行を勧告のサムネイル画像",
+          "first_seen": "2026-12-09T15:47:55+00:00"
+        },
+        "https://ledge.ai/articles/open_weight_model_performance_gap": {
+          "title": "学術＆研究 2026 / 12 / 9 [WED] オープンウェイトAIはクローズド型にどこまで迫ったか Kimiは約3カ月、Amazon Ergoは約6カ月前の水準",
+          "first_seen": "2026-12-09T15:47:55+00:00"
+        },
+        "https://ledge.ai/articles/fujitsu_photon_35b_a3b": {
+          "title": "ビジネス 2026 / 12 / 8 [TUE] 富士通、国産LLM「Kozuchi PHOTON 35B A3B」をフルスクラッチで開発 自社評価の26種中21種でGemma 4 26B A4Bを上回る",
+          "first_seen": "2026-12-09T15:47:55+00:00"
+        },
+        "https://ledge.ai/articles/mistral_crashtral_vehicle_crash_simulation": {
+          "title": "仏Mistral、正面衝突時の車体変形を予測するAI基盤モデル「Crashtral」を発表 Stellantisが自社データで評価のサムネイル画像",
+          "first_seen": "2026-12-09T15:47:55+00:00"
+        },
+        "https://ledge.ai/articles/youtube_ai_music_subscription_payouts": {
+          "title": "YouTube、完全AI生成曲を音楽サブスクの収益分配から除外へ 歌声のAI模倣を検出し、本人が削除申請できるツールを順次提供のサムネイル画像",
+          "first_seen": "2026-12-09T15:47:55+00:00"
+        },
+        "https://ledge.ai/articles/openai_business_reasoning_model_usage": {
+          "title": "法人向けChatGPTで高度な推論モデルの利用伸びる 1人あたりの週間リクエストが約7カ月で3.5倍 OpenAI調査のサムネイル画像",
+          "first_seen": "2026-12-09T15:47:55+00:00"
+        },
+        "https://ledge.ai/articles/aws_openai_partnership_expansion": {
+          "title": "AWSとOpenAIが提携拡大 両社のFDEが顧客とAIの本番導入を進める、Bedrockで「GPT-6 Cyber」も提供のサムネイル画像",
+          "first_seen": "2026-12-09T15:47:55+00:00"
         }
       },
       "recent": [
+        {
+          "title": "AnthropicとOpenAIが見つけた弱点、楕円曲線暗号に関係か 米NSAは耐量子暗号への移行を勧告のサムネイル画像",
+          "url": "https://ledge.ai/articles/anthropic_openai_elliptic_curve_report",
+          "first_seen": "2026-12-09T15:47:55+00:00",
+          "image": "https://storage.googleapis.com/ledge-ai-prd-public-bucket/media/6e4c31d5_4278_413d_98bf_39488368880b_c61979f5b9/6e4c31d5_4278_413d_98bf_39488368880b_c61979f5b9.jpg"
+        },
+        {
+          "title": "学術＆研究 2026 / 12 / 9 [WED] オープンウェイトAIはクローズド型にどこまで迫ったか Kimiは約3カ月、Amazon Ergoは約6カ月前の水準",
+          "url": "https://ledge.ai/articles/open_weight_model_performance_gap",
+          "first_seen": "2026-12-09T15:47:55+00:00",
+          "image": "https://storage.googleapis.com/ledge-ai-prd-public-bucket/media/how_far_behind_are_openweight_models_048f888fe9/how_far_behind_are_openweight_models_048f888fe9.jpg"
+        },
+        {
+          "title": "ビジネス 2026 / 12 / 8 [TUE] 富士通、国産LLM「Kozuchi PHOTON 35B A3B」をフルスクラッチで開発 自社評価の26種中21種でGemma 4 26B A4Bを上回る",
+          "url": "https://ledge.ai/articles/fujitsu_photon_35b_a3b",
+          "first_seen": "2026-12-09T15:47:55+00:00",
+          "image": "https://storage.googleapis.com/ledge-ai-prd-public-bucket/media/photon_37cc5b2061/photon_37cc5b2061.jpg"
+        },
+        {
+          "title": "仏Mistral、正面衝突時の車体変形を予測するAI基盤モデル「Crashtral」を発表 Stellantisが自社データで評価のサムネイル画像",
+          "url": "https://ledge.ai/articles/mistral_crashtral_vehicle_crash_simulation",
+          "first_seen": "2026-12-09T15:47:55+00:00",
+          "image": "https://storage.googleapis.com/ledge-ai-prd-public-bucket/media/mistral_crash_dynamics_951870b31a/mistral_crash_dynamics_951870b31a.jpg"
+        },
+        {
+          "title": "YouTube、完全AI生成曲を音楽サブスクの収益分配から除外へ 歌声のAI模倣を検出し、本人が削除申請できるツールを順次提供のサムネイル画像",
+          "url": "https://ledge.ai/articles/youtube_ai_music_subscription_payouts",
+          "first_seen": "2026-12-09T15:47:55+00:00",
+          "image": "https://storage.googleapis.com/ledge-ai-prd-public-bucket/media/youtube_protecting_and_rewarding_artists_as_AI_changes_music_f2c2aa0b5f/youtube_protecting_and_rewarding_artists_as_AI_changes_music_f2c2aa0b5f.jpg"
+        },
+        {
+          "title": "法人向けChatGPTで高度な推論モデルの利用伸びる 1人あたりの週間リクエストが約7カ月で3.5倍 OpenAI調査のサムネイル画像",
+          "url": "https://ledge.ai/articles/openai_business_reasoning_model_usage",
+          "first_seen": "2026-12-09T15:47:55+00:00",
+          "image": "https://storage.googleapis.com/ledge-ai-prd-public-bucket/media/openai_reasoning_eyecatch_c_office_6e62df0f8a/openai_reasoning_eyecatch_c_office_6e62df0f8a.webp"
+        },
+        {
+          "title": "AWSとOpenAIが提携拡大 両社のFDEが顧客とAIの本番導入を進める、Bedrockで「GPT-6 Cyber」も提供のサムネイル画像",
+          "url": "https://ledge.ai/articles/aws_openai_partnership_expansion",
+          "first_seen": "2026-12-09T15:47:55+00:00",
+          "image": "https://storage.googleapis.com/ledge-ai-prd-public-bucket/media/aws_re_Invent_openai_partnership_0152ea7def/aws_re_Invent_openai_partnership_0152ea7def.jpg"
+        },
         {
           "title": "AnthropicとOpenAIが共同声明 未公開AIのテスト中に暗号技術の弱点を発見、耐量子暗号への移行は2027年上半期に前倒しのサムネイル画像",
           "url": "https://ledge.ai/articles/anthropic_openai_cryptography_weaknesses",
@@ -4115,48 +4185,6 @@
           "url": "https://ledge.ai/articles/hitachi_hirdb_11_ai_data_integration",
           "first_seen": "2026-11-26T11:45:17+00:00",
           "image": "https://storage.googleapis.com/ledge-ai-prd-public-bucket/media/header_740364ffdd/header_740364ffdd.png"
-        },
-        {
-          "title": "OpenAI、AI開発に共通の上限を提案 評価指標「パープレキシティ」を進歩の物差しにのサムネイル画像",
-          "url": "https://ledge.ai/articles/openai_perplexity_ai_development_limits",
-          "first_seen": "2026-11-26T11:45:17+00:00",
-          "image": "https://storage.googleapis.com/ledge-ai-prd-public-bucket/media/566c35c8_352a_441a_adf4_e937b91dffe8_1342738366/566c35c8_352a_441a_adf4_e937b91dffe8_1342738366.jpg"
-        },
-        {
-          "title": "OpenAI、創薬AIの推論を測る「MedChemBench」の詳細を発表 分子構造の再現と候補選択に成績差のサムネイル画像",
-          "url": "https://ledge.ai/articles/openai_medchembench",
-          "first_seen": "2026-11-25T11:56:56+00:00",
-          "image": "https://storage.googleapis.com/ledge-ai-prd-public-bucket/media/introducing_medchembench_header_poster_4k_119328b480/introducing_medchembench_header_poster_4k_119328b480.webp"
-        },
-        {
-          "title": "AIに推薦されると売上は増えるのか。GMO NIKKOに聞く、AIOの実効性と「測れない接点」のサムネイル画像",
-          "url": "https://ledge.ai/articles/gmo_nikko_Interview",
-          "first_seen": "2026-11-25T11:56:56+00:00",
-          "image": "https://storage.googleapis.com/ledge-ai-prd-public-bucket/media/IMG_2356_0868b99220/IMG_2356_0868b99220.jpg"
-        },
-        {
-          "title": "Microsoft、攻撃の模擬・調査・修復をAIエージェントが連携して進める「Perception」を一般提供のサムネイル画像",
-          "url": "https://ledge.ai/articles/microsoft_perception_agentic_security",
-          "first_seen": "2026-11-25T11:56:56+00:00",
-          "image": "https://storage.googleapis.com/ledge-ai-prd-public-bucket/media/Designer_1_17e36e7341/Designer_1_17e36e7341.jpg"
-        },
-        {
-          "title": "Claudeと数学者によるリーマン予想の証明、第三者が「正しい」と共同声明のサムネイル画像",
-          "url": "https://ledge.ai/articles/claude_riemann_hypothesis_verification",
-          "first_seen": "2026-11-25T11:56:56+00:00",
-          "image": "https://storage.googleapis.com/ledge-ai-prd-public-bucket/media/Lean_verification_of_the_Riemann_Hypothesis_3706c3b87e/Lean_verification_of_the_Riemann_Hypothesis_3706c3b87e.jpg"
-        },
-        {
-          "title": "NVIDIA、フアン氏の社長兼CEO復帰を発表 独立調査は継続、法令順守の体制も強化のサムネイル画像",
-          "url": "https://ledge.ai/articles/nvidia_jensen_huang_ceo_return",
-          "first_seen": "2026-11-24T13:08:49+00:00",
-          "image": "https://storage.googleapis.com/ledge-ai-prd-public-bucket/media/HX_2fyb_TW_4_AAPF_Nt_d4d3de9b56/HX_2fyb_TW_4_AAPF_Nt_d4d3de9b56.jpg"
-        },
-        {
-          "title": "NTTとispace、IOWNの光通信技術で地球と月をつなぐ構想 月面探査車へのレーザー給電も共同検討のサムネイル画像",
-          "url": "https://ledge.ai/articles/ntt_ispace_iown_lunar_optical_communication",
-          "first_seen": "2026-11-24T13:08:49+00:00",
-          "image": "https://storage.googleapis.com/ledge-ai-prd-public-bucket/media/ispce_1jp_1024x576_0126ebd820/ispce_1jp_1024x576_0126ebd820.jpg"
         }
       ]
     }
