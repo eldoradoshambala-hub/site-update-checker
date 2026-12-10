@@ -1,12 +1,12 @@
 {
   "version": 1,
-  "updated_at": "2026-12-09T15:47:57+00:00",
+  "updated_at": "2026-12-10T17:32:38+00:00",
   "sites": {
     "cjnavi": {
       "seeded": true,
       "first_checked": "2026-08-03T02:52:10+00:00",
-      "last_checked": "2026-12-09T15:47:55+00:00",
-      "last_update": "2026-12-08T13:50:54+00:00",
+      "last_checked": "2026-12-10T17:32:35+00:00",
+      "last_update": "2026-12-10T17:32:35+00:00",
       "last_status": "ok",
       "last_error": null,
       "consecutive_errors": 0,
@@ -1502,9 +1502,19 @@
         "https://www.cjnavi.co.jp/trip/20261208hoshi-kenkou-okuaizu-mishima/": {
           "title": "おでかけ 雪景色の三島町「第二只見川橋梁」を走る始発の只見線列車 年間300日、奥会津やJR只見線の撮影をし続ける郷土写真家・星 賢孝（けんこう）さん。彼だか...",
           "first_seen": "2026-12-08T13:50:54+00:00"
+        },
+        "https://www.cjnavi.co.jp/gourmet/20261210hitori-lunch/": {
+          "title": "グルメ 【福島県】カウンター席でゆったり。“ひとりランチ”が楽しめるおすすめス… カウンター席があり、落ち着いて食事を楽しめる、福島市・郡山市・いわき市・喜多方市のラン...",
+          "first_seen": "2026-12-10T17:32:35+00:00"
         }
       },
       "recent": [
+        {
+          "title": "グルメ 【福島県】カウンター席でゆったり。“ひとりランチ”が楽しめるおすすめス… カウンター席があり、落ち着いて食事を楽しめる、福島市・郡山市・いわき市・喜多方市のラン...",
+          "url": "https://www.cjnavi.co.jp/gourmet/20261210hitori-lunch/",
+          "first_seen": "2026-12-10T17:32:35+00:00",
+          "image": "https://www.cjnavi.co.jp/assets/uploads/2026/12/083dc0fc1973a0f34e75e7045361430e-350x263.jpg"
+        },
         {
           "title": "おでかけ 雪景色の三島町「第二只見川橋梁」を走る始発の只見線列車 年間300日、奥会津やJR只見線の撮影をし続ける郷土写真家・星 賢孝（けんこう）さん。彼だか...",
           "url": "https://www.cjnavi.co.jp/trip/20261208hoshi-kenkou-okuaizu-mishima/",
@@ -1798,20 +1808,14 @@
           "url": "https://www.cjnavi.co.jp/event/20261125fukushima-mugifesta/",
           "first_seen": "2026-11-23T11:35:32+00:00",
           "image": "https://www.cjnavi.co.jp/assets/uploads/2026/11/8f11180cb7c9bfa1a569896a8847b759-350x263.jpg"
-        },
-        {
-          "title": "グルメ AD 福島県産麦にまつわる色々な話を聞いて、その魅力を知ろう！ 知って、味わう。ふくしまの麦Vol.2～麦から粉へ、広がるおいしさ。～",
-          "url": "https://www.cjnavi.co.jp/gourmet/20261125fukushima-mugi-vol2/",
-          "first_seen": "2026-11-23T11:35:32+00:00",
-          "image": "https://www.cjnavi.co.jp/assets/uploads/2026/11/cbf7217ec3432ea36da927d6830d2062-350x263.jpg"
         }
       ]
     },
     "ledge-ai": {
       "seeded": true,
       "first_checked": "2026-08-03T02:52:10+00:00",
-      "last_checked": "2026-12-09T15:47:55+00:00",
-      "last_update": "2026-12-09T15:47:55+00:00",
+      "last_checked": "2026-12-10T17:32:35+00:00",
+      "last_update": "2026-12-10T17:32:35+00:00",
       "last_status": "ok",
       "last_error": null,
       "consecutive_errors": 0,
@@ -3883,9 +3887,39 @@
         "https://ledge.ai/articles/aws_openai_partnership_expansion": {
           "title": "AWSとOpenAIが提携拡大 両社のFDEが顧客とAIの本番導入を進める、Bedrockで「GPT-6 Cyber」も提供のサムネイル画像",
           "first_seen": "2026-12-09T15:47:55+00:00"
+        },
+        "https://ledge.ai/articles/interoperable_context": {
+          "title": "OpenAI、Microsoft、NVIDIA、Notionが共通規格づくりで協力 AIエージェントの垣根を越えてスキルや指示を再利用へのサムネイル画像",
+          "first_seen": "2026-12-10T17:32:35+00:00"
+        },
+        "https://ledge.ai/articles/minimax_m4_cyber_restrictions": {
+          "title": "MiniMax、一般向け「M4」のサイバーセキュリティ能力を一部制限 研究機関向けに専用版のサムネイル画像",
+          "first_seen": "2026-12-10T17:32:35+00:00"
+        },
+        "https://ledge.ai/articles/anthropic_ai_pause_microsoft_safety_legislation": {
+          "title": "AnthropicのアモデイCEO、中国の参加と順守の検証を条件に世界的なAI開発の一時停止を支持 Microsoftは最先端AIの公開前政府評価の義務付けを提案のサムネイル画像",
+          "first_seen": "2026-12-10T17:32:35+00:00"
         }
       },
       "recent": [
+        {
+          "title": "OpenAI、Microsoft、NVIDIA、Notionが共通規格づくりで協力 AIエージェントの垣根を越えてスキルや指示を再利用へのサムネイル画像",
+          "url": "https://ledge.ai/articles/interoperable_context",
+          "first_seen": "2026-12-10T17:32:35+00:00",
+          "image": "https://storage.googleapis.com/ledge-ai-prd-public-bucket/media/Interoperable_Context_0f2820d05a/Interoperable_Context_0f2820d05a.jpg"
+        },
+        {
+          "title": "MiniMax、一般向け「M4」のサイバーセキュリティ能力を一部制限 研究機関向けに専用版のサムネイル画像",
+          "url": "https://ledge.ai/articles/minimax_m4_cyber_restrictions",
+          "first_seen": "2026-12-10T17:32:35+00:00",
+          "image": "https://storage.googleapis.com/ledge-ai-prd-public-bucket/media/videoframe_5100_93f9491659/videoframe_5100_93f9491659.jpg"
+        },
+        {
+          "title": "AnthropicのアモデイCEO、中国の参加と順守の検証を条件に世界的なAI開発の一時停止を支持 Microsoftは最先端AIの公開前政府評価の義務付けを提案のサムネイル画像",
+          "url": "https://ledge.ai/articles/anthropic_ai_pause_microsoft_safety_legislation",
+          "first_seen": "2026-12-10T17:32:35+00:00",
+          "image": "https://storage.googleapis.com/ledge-ai-prd-public-bucket/media/dario_at_nasdaq_stage_f82aa7776b/dario_at_nasdaq_stage_f82aa7776b.jpg"
+        },
         {
           "title": "AnthropicとOpenAIが見つけた弱点、楕円曲線暗号に関係か 米NSAは耐量子暗号への移行を勧告のサムネイル画像",
           "url": "https://ledge.ai/articles/anthropic_openai_elliptic_curve_report",
@@ -4167,24 +4201,6 @@
           "url": "https://ledge.ai/articles/google_deepmind_gemini_quantum_circuit_optimization",
           "first_seen": "2026-11-27T11:38:38+00:00",
           "image": "https://storage.googleapis.com/ledge-ai-prd-public-bucket/media/unnamed_7_1e31067fc8/unnamed_7_1e31067fc8.jpg"
-        },
-        {
-          "title": "Anthropic、Claudeで作った業務ツールをMac・Windowsアプリに 専用アイコンから起動、修正も自動反映のサムネイル画像",
-          "url": "https://ledge.ai/articles/claude_artifacts_install_as_app",
-          "first_seen": "2026-11-26T11:45:17+00:00",
-          "image": "https://storage.googleapis.com/ledge-ai-prd-public-bucket/media/1d558aa9dd6599dfad2f4ae46a5f7bcff085d8bb_77f460687d/1d558aa9dd6599dfad2f4ae46a5f7bcff085d8bb_77f460687d.jpg"
-        },
-        {
-          "title": "TikTok、自社AIで生成・編集された画像や動画の確認ツールを公開 「肖像検出」も展開のサムネイル画像",
-          "url": "https://ledge.ai/articles/tiktok_ai_content_check_likeness_detection",
-          "first_seen": "2026-11-26T11:45:17+00:00",
-          "image": "https://storage.googleapis.com/ledge-ai-prd-public-bucket/media/02aa9051_3680_49d9_9aba_6b385232a6fb_38d003aea8/02aa9051_3680_49d9_9aba_6b385232a6fb_38d003aea8.jpg"
-        },
-        {
-          "title": "日立、基幹データの「AI Ready化」を支援する「HiRDB Version 11」を販売開始 夜間バッチ処理を待たずに最新データをAIデータ基盤へ連携のサムネイル画像",
-          "url": "https://ledge.ai/articles/hitachi_hirdb_11_ai_data_integration",
-          "first_seen": "2026-11-26T11:45:17+00:00",
-          "image": "https://storage.googleapis.com/ledge-ai-prd-public-bucket/media/header_740364ffdd/header_740364ffdd.png"
         }
       ]
     }
