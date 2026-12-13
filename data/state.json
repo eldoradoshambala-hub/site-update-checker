@@ -1,11 +1,11 @@
 {
   "version": 1,
-  "updated_at": "2026-12-12T17:35:26+00:00",
+  "updated_at": "2026-12-13T16:54:32+00:00",
   "sites": {
     "cjnavi": {
       "seeded": true,
       "first_checked": "2026-08-03T02:52:10+00:00",
-      "last_checked": "2026-12-12T17:35:25+00:00",
+      "last_checked": "2026-12-13T16:54:30+00:00",
       "last_update": "2026-12-12T17:35:25+00:00",
       "last_status": "ok",
       "last_error": null,
@@ -1846,8 +1846,8 @@
     "ledge-ai": {
       "seeded": true,
       "first_checked": "2026-08-03T02:52:10+00:00",
-      "last_checked": "2026-12-12T17:35:25+00:00",
-      "last_update": "2026-12-12T17:35:25+00:00",
+      "last_checked": "2026-12-13T16:54:30+00:00",
+      "last_update": "2026-12-13T16:54:30+00:00",
       "last_status": "ok",
       "last_error": null,
       "consecutive_errors": 0,
@@ -3959,9 +3959,39 @@
         "https://ledge.ai/articles/anthropic_claude_abc_conjecture_claim": {
           "title": "Anthropicの数学者、Claudeを使い「ABC予想」で結果を得たと投稿 証明原稿の公開は未確認のサムネイル画像",
           "first_seen": "2026-12-12T17:35:25+00:00"
+        },
+        "https://ledge.ai/articles/openai_gpt_6_3_astra": {
+          "title": "OpenAI、新フラッグシップモデル「GPT-6.3 Astra」を発表 音声・動画を直接理解、APIに最大24時間の持続モードのサムネイル画像",
+          "first_seen": "2026-12-13T16:54:30+00:00"
+        },
+        "https://ledge.ai/articles/anthropic_ai_self_improvement_2028": {
+          "title": "ビジネス 2026 / 12 / 13 [SUN] AIは2028年末までに大半の認知的作業で人間の最高水準を大幅に上回る可能性 Anthropicなどの研究者が見通し",
+          "first_seen": "2026-12-13T16:54:30+00:00"
+        },
+        "https://ledge.ai/articles/lycorp_ai_literacy_training": {
+          "title": "LINEヤフー、生成AIの回答の確かめ方を学ぶ教材「AI情報訓練」を無償提供 ソフトバンク・静岡大学と共同開発のサムネイル画像",
+          "first_seen": "2026-12-13T16:54:30+00:00"
         }
       },
       "recent": [
+        {
+          "title": "OpenAI、新フラッグシップモデル「GPT-6.3 Astra」を発表 音声・動画を直接理解、APIに最大24時間の持続モードのサムネイル画像",
+          "url": "https://ledge.ai/articles/openai_gpt_6_3_astra",
+          "first_seen": "2026-12-13T16:54:30+00:00",
+          "image": "https://storage.googleapis.com/ledge-ai-prd-public-bucket/media/8_3da7dc351f/8_3da7dc351f.jpg"
+        },
+        {
+          "title": "ビジネス 2026 / 12 / 13 [SUN] AIは2028年末までに大半の認知的作業で人間の最高水準を大幅に上回る可能性 Anthropicなどの研究者が見通し",
+          "url": "https://ledge.ai/articles/anthropic_ai_self_improvement_2028",
+          "first_seen": "2026-12-13T16:54:30+00:00",
+          "image": "https://storage.googleapis.com/ledge-ai-prd-public-bucket/media/54be8606231bbba308c3aa01c33b874f200431bb_7fe6902ea2/54be8606231bbba308c3aa01c33b874f200431bb_7fe6902ea2.webp"
+        },
+        {
+          "title": "LINEヤフー、生成AIの回答の確かめ方を学ぶ教材「AI情報訓練」を無償提供 ソフトバンク・静岡大学と共同開発のサムネイル画像",
+          "url": "https://ledge.ai/articles/lycorp_ai_literacy_training",
+          "first_seen": "2026-12-13T16:54:30+00:00",
+          "image": "https://storage.googleapis.com/ledge-ai-prd-public-bucket/media/kunren_main_f3fae98feb/kunren_main_f3fae98feb.png"
+        },
         {
           "title": "Google、Gemini Notebookに漫画生成機能「Comic」を追加 Nano Banana 3で資料を漫画化、ページ単位で修正ものサムネイル画像",
           "url": "https://ledge.ai/articles/google_gemini_notebook_comic",
@@ -4243,24 +4273,6 @@
           "url": "https://ledge.ai/articles/openclaw_shellbench",
           "first_seen": "2026-11-30T12:44:42+00:00",
           "image": "https://storage.googleapis.com/ledge-ai-prd-public-bucket/media/09afd88de44bc79b1054ef47_768_feb7beb601/09afd88de44bc79b1054ef47_768_feb7beb601.webp"
-        },
-        {
-          "title": "OpenAI、米国の小規模事業者に無料のAI導入支援「OpenWorks」 地域のパートナーに月額最大8,000ドルのサムネイル画像",
-          "url": "https://ledge.ai/articles/openai_openworks_small_business",
-          "first_seen": "2026-11-30T12:44:42+00:00",
-          "image": "https://storage.googleapis.com/ledge-ai-prd-public-bucket/media/openworks_social_48f469ca96/openworks_social_48f469ca96.png"
-        },
-        {
-          "title": "京都大学、AIへの悩み相談に注意喚起 誤り・迎合・依存のリスクを整理し、「自分で考える」ためのプロンプト例も提示のサムネイル画像",
-          "url": "https://ledge.ai/articles/kyoto_university_ai_counseling_guidance",
-          "first_seen": "2026-11-29T11:18:41+00:00",
-          "image": "https://storage.googleapis.com/ledge-ai-prd-public-bucket/media/22af27f7_0aa7_4d9d_b772_f4d6deba46c8_48183dc5ff/22af27f7_0aa7_4d9d_b772_f4d6deba46c8_48183dc5ff.jpg"
-        },
-        {
-          "title": "Microsoft、ゲーミングPCなどの空きGPUでAIを学習させる米国特許を取得 計算量に応じた報酬案ものサムネイル画像",
-          "url": "https://ledge.ai/articles/microsoft_idle_gpu_ai_training_patent",
-          "first_seen": "2026-11-29T11:18:41+00:00",
-          "image": "https://storage.googleapis.com/ledge-ai-prd-public-bucket/media/46d353bd_36e5_4a07_bd0a_fe012b40f7d4_d5b618d5b3/46d353bd_36e5_4a07_bd0a_fe012b40f7d4_d5b618d5b3.jpg"
         }
       ]
     }
