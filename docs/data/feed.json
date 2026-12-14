@@ -1,8 +1,8 @@
 {
   "version": 1,
-  "generated_at": "2026-12-13T16:54:30+00:00",
+  "generated_at": "2026-12-14T18:17:05+00:00",
   "site_count": 2,
-  "new_count": 3,
+  "new_count": 5,
   "error_count": 0,
   "sites": [
     {
@@ -12,7 +12,7 @@
       "status": "ok",
       "error": null,
       "consecutive_errors": 0,
-      "last_checked": "2026-12-13T16:54:30+00:00",
+      "last_checked": "2026-12-14T18:17:05+00:00",
       "last_update": "2026-12-12T17:35:25+00:00",
       "new_count": 0,
       "link_count": 21,
@@ -327,12 +327,42 @@
       "status": "ok",
       "error": null,
       "consecutive_errors": 0,
-      "last_checked": "2026-12-13T16:54:30+00:00",
-      "last_update": "2026-12-13T16:54:30+00:00",
-      "new_count": 3,
-      "link_count": 39,
+      "last_checked": "2026-12-14T18:17:05+00:00",
+      "last_update": "2026-12-14T18:17:05+00:00",
+      "new_count": 5,
+      "link_count": 40,
       "seeded_now": false,
       "items": [
+        {
+          "title": "ビジネス 2026 / 12 / 14 [MON] Ledge.ai 年末年始特集「26to27」公開――テーマは『人類はAIを使いこなせるか？』、独自取材記事と12月16日「年末LIVE」で2026年のAIを総括",
+          "url": "https://ledge.ai/articles/ledgeai26to27_announce",
+          "first_seen": "2026-12-14T18:17:05+00:00",
+          "image": "https://storage.googleapis.com/ledge-ai-prd-public-bucket/media/26to27_ogp261209_d0ecf05ae6/26to27_ogp261209_d0ecf05ae6.png"
+        },
+        {
+          "title": "Google、Chromeの「スキル」を更新 Geminiとの会話で作成、参照ファイルの追加や自動適用ものサムネイル画像",
+          "url": "https://ledge.ai/articles/google_chrome_gemini_skills_auto_apply",
+          "first_seen": "2026-12-14T18:17:05+00:00",
+          "image": "https://storage.googleapis.com/ledge-ai-prd-public-bucket/media/skills_in_chrome_title_card_ffe9b29e01/skills_in_chrome_title_card_ffe9b29e01.png"
+        },
+        {
+          "title": "OpenAI、AIアラインメントの測定手法を解説 静的評価、学習・運用中の観察、敵対的監査の3つの組合せのサムネイル画像",
+          "url": "https://ledge.ai/articles/openai_alignment_measurement",
+          "first_seen": "2026-12-14T18:17:05+00:00",
+          "image": "https://storage.googleapis.com/ledge-ai-prd-public-bucket/media/Chat_GPT_2026_12_13_22_26_55_3a6b83b083/Chat_GPT_2026_12_13_22_26_55_3a6b83b083.webp"
+        },
+        {
+          "title": "OpenAIの資金支援でAxios Localが米14地域に拡大へ 記者20人超の雇用を見込み、AIで定型業務を支援のサムネイル画像",
+          "url": "https://ledge.ai/articles/openai_axios_local_expansion",
+          "first_seen": "2026-12-14T18:17:05+00:00",
+          "image": "https://storage.googleapis.com/ledge-ai-prd-public-bucket/media/Axios_Local_markets_map_408b12fd5c/Axios_Local_markets_map_408b12fd5c.jpg"
+        },
+        {
+          "title": "Google Quantum AI、初のオンプレミス型商用契約をMITと締結 量子コンピューターを学内に設置、2028年に利用開始へのサムネイル画像",
+          "url": "https://ledge.ai/articles/google_mit_on_premises_quantum_computing",
+          "first_seen": "2026-12-14T18:17:05+00:00",
+          "image": "https://storage.googleapis.com/ledge-ai-prd-public-bucket/media/QSL_View_from_Innovation_Corrido_width_1200_format_webp_4a00c82d47/QSL_View_from_Innovation_Corrido_width_1200_format_webp_4a00c82d47.webp"
+        },
         {
           "title": "OpenAI、新フラッグシップモデル「GPT-6.3 Astra」を発表 音声・動画を直接理解、APIに最大24時間の持続モードのサムネイル画像",
           "url": "https://ledge.ai/articles/openai_gpt_6_3_astra",
@@ -602,41 +632,51 @@
           "url": "https://ledge.ai/articles/deepl_aure_v2_voice_translation",
           "first_seen": "2026-12-01T20:13:34+00:00",
           "image": "https://storage.googleapis.com/ledge-ai-prd-public-bucket/media/deepl_aure_v2_title_c2ea11d0e3/deepl_aure_v2_title_c2ea11d0e3.jpg"
-        },
-        {
-          "title": "防衛省、AI活用の新方針「Defense AI Vision」を公表 AIに任せる範囲を定め、最終判断と責任は人間が担うのサムネイル画像",
-          "url": "https://ledge.ai/articles/japan_defense_ai_vision",
-          "first_seen": "2026-12-01T20:13:34+00:00",
-          "image": "https://storage.googleapis.com/ledge-ai-prd-public-bucket/media/boueidaijin_5cd54d9247/boueidaijin_5cd54d9247.jpg"
-        },
-        {
-          "title": "Anthropic、米国58社のAI導入を調査 約3分の2が採用を抑制、人の役割を見直す事例ものサムネイル画像",
-          "url": "https://ledge.ai/articles/anthropic_working_with_ai",
-          "first_seen": "2026-12-01T20:13:34+00:00",
-          "image": "https://storage.googleapis.com/ledge-ai-prd-public-bucket/media/18573939fbd864c74ee2d1de211c5fd2cea763fb_883218bebb/18573939fbd864c74ee2d1de211c5fd2cea763fb_883218bebb.webp"
-        },
-        {
-          "title": "Anthropic「Claude Duet」の研究プレビューを日本に拡大 メールや予定を確認するAIエージェントを招待制で提供のサムネイル画像",
-          "url": "https://ledge.ai/articles/anthropic_claude_duet_japan_preview",
-          "first_seen": "2026-11-30T12:44:42+00:00",
-          "image": "https://storage.googleapis.com/ledge-ai-prd-public-bucket/media/claude_duet_65d37ffa3f/claude_duet_65d37ffa3f.jpg"
-        },
-        {
-          "title": "SB OAI Japan、OpenAIの技術で公開Web・API・VPNの「侵入可否診断」を提供 診断開始から10営業日以内に結果と対策案のサムネイル画像",
-          "url": "https://ledge.ai/articles/sb_oai_japan_intrusion_assessment",
-          "first_seen": "2026-11-30T12:44:42+00:00",
-          "image": "https://storage.googleapis.com/ledge-ai-prd-public-bucket/media/hero_paas_a124192018/hero_paas_a124192018.webp"
-        },
-        {
-          "title": "OpenClaw Foundation、日常作業100課題でAIエージェントを評価する「ShellBench」公開 首位モデルの3回連続合格は48.8%のサムネイル画像",
-          "url": "https://ledge.ai/articles/openclaw_shellbench",
-          "first_seen": "2026-11-30T12:44:42+00:00",
-          "image": "https://storage.googleapis.com/ledge-ai-prd-public-bucket/media/09afd88de44bc79b1054ef47_768_feb7beb601/09afd88de44bc79b1054ef47_768_feb7beb601.webp"
         }
       ]
     }
   ],
   "timeline": [
+    {
+      "site_id": "ledge-ai",
+      "site_name": "Ledge.ai（AIニュース）",
+      "title": "ビジネス 2026 / 12 / 14 [MON] Ledge.ai 年末年始特集「26to27」公開――テーマは『人類はAIを使いこなせるか？』、独自取材記事と12月16日「年末LIVE」で2026年のAIを総括",
+      "url": "https://ledge.ai/articles/ledgeai26to27_announce",
+      "first_seen": "2026-12-14T18:17:05+00:00",
+      "image": "https://storage.googleapis.com/ledge-ai-prd-public-bucket/media/26to27_ogp261209_d0ecf05ae6/26to27_ogp261209_d0ecf05ae6.png"
+    },
+    {
+      "site_id": "ledge-ai",
+      "site_name": "Ledge.ai（AIニュース）",
+      "title": "Google、Chromeの「スキル」を更新 Geminiとの会話で作成、参照ファイルの追加や自動適用ものサムネイル画像",
+      "url": "https://ledge.ai/articles/google_chrome_gemini_skills_auto_apply",
+      "first_seen": "2026-12-14T18:17:05+00:00",
+      "image": "https://storage.googleapis.com/ledge-ai-prd-public-bucket/media/skills_in_chrome_title_card_ffe9b29e01/skills_in_chrome_title_card_ffe9b29e01.png"
+    },
+    {
+      "site_id": "ledge-ai",
+      "site_name": "Ledge.ai（AIニュース）",
+      "title": "OpenAI、AIアラインメントの測定手法を解説 静的評価、学習・運用中の観察、敵対的監査の3つの組合せのサムネイル画像",
+      "url": "https://ledge.ai/articles/openai_alignment_measurement",
+      "first_seen": "2026-12-14T18:17:05+00:00",
+      "image": "https://storage.googleapis.com/ledge-ai-prd-public-bucket/media/Chat_GPT_2026_12_13_22_26_55_3a6b83b083/Chat_GPT_2026_12_13_22_26_55_3a6b83b083.webp"
+    },
+    {
+      "site_id": "ledge-ai",
+      "site_name": "Ledge.ai（AIニュース）",
+      "title": "OpenAIの資金支援でAxios Localが米14地域に拡大へ 記者20人超の雇用を見込み、AIで定型業務を支援のサムネイル画像",
+      "url": "https://ledge.ai/articles/openai_axios_local_expansion",
+      "first_seen": "2026-12-14T18:17:05+00:00",
+      "image": "https://storage.googleapis.com/ledge-ai-prd-public-bucket/media/Axios_Local_markets_map_408b12fd5c/Axios_Local_markets_map_408b12fd5c.jpg"
+    },
+    {
+      "site_id": "ledge-ai",
+      "site_name": "Ledge.ai（AIニュース）",
+      "title": "Google Quantum AI、初のオンプレミス型商用契約をMITと締結 量子コンピューターを学内に設置、2028年に利用開始へのサムネイル画像",
+      "url": "https://ledge.ai/articles/google_mit_on_premises_quantum_computing",
+      "first_seen": "2026-12-14T18:17:05+00:00",
+      "image": "https://storage.googleapis.com/ledge-ai-prd-public-bucket/media/QSL_View_from_Innovation_Corrido_width_1200_format_webp_4a00c82d47/QSL_View_from_Innovation_Corrido_width_1200_format_webp_4a00c82d47.webp"
+    },
     {
       "site_id": "ledge-ai",
       "site_name": "Ledge.ai（AIニュース）",
@@ -1198,52 +1238,12 @@
       "image": "https://storage.googleapis.com/ledge-ai-prd-public-bucket/media/deepl_aure_v2_title_c2ea11d0e3/deepl_aure_v2_title_c2ea11d0e3.jpg"
     },
     {
-      "site_id": "ledge-ai",
-      "site_name": "Ledge.ai（AIニュース）",
-      "title": "防衛省、AI活用の新方針「Defense AI Vision」を公表 AIに任せる範囲を定め、最終判断と責任は人間が担うのサムネイル画像",
-      "url": "https://ledge.ai/articles/japan_defense_ai_vision",
-      "first_seen": "2026-12-01T20:13:34+00:00",
-      "image": "https://storage.googleapis.com/ledge-ai-prd-public-bucket/media/boueidaijin_5cd54d9247/boueidaijin_5cd54d9247.jpg"
-    },
-    {
-      "site_id": "ledge-ai",
-      "site_name": "Ledge.ai（AIニュース）",
-      "title": "Anthropic、米国58社のAI導入を調査 約3分の2が採用を抑制、人の役割を見直す事例ものサムネイル画像",
-      "url": "https://ledge.ai/articles/anthropic_working_with_ai",
-      "first_seen": "2026-12-01T20:13:34+00:00",
-      "image": "https://storage.googleapis.com/ledge-ai-prd-public-bucket/media/18573939fbd864c74ee2d1de211c5fd2cea763fb_883218bebb/18573939fbd864c74ee2d1de211c5fd2cea763fb_883218bebb.webp"
-    },
-    {
       "site_id": "cjnavi",
       "site_name": "シティ情報ふくしま（新着記事）",
       "title": "グルメ 土鍋炊きごはんで握る、心ほどけるおむすび。福島市南沢又に『福むすび』… 福むすび",
       "url": "https://www.cjnavi.co.jp/gourmet/20261130newopen-fukumusubi/",
       "first_seen": "2026-11-30T12:44:42+00:00",
       "image": "https://www.cjnavi.co.jp/assets/uploads/2026/11/531522da3b9884be080b9b9d956eefe8-350x263.jpg"
-    },
-    {
-      "site_id": "ledge-ai",
-      "site_name": "Ledge.ai（AIニュース）",
-      "title": "Anthropic「Claude Duet」の研究プレビューを日本に拡大 メールや予定を確認するAIエージェントを招待制で提供のサムネイル画像",
-      "url": "https://ledge.ai/articles/anthropic_claude_duet_japan_preview",
-      "first_seen": "2026-11-30T12:44:42+00:00",
-      "image": "https://storage.googleapis.com/ledge-ai-prd-public-bucket/media/claude_duet_65d37ffa3f/claude_duet_65d37ffa3f.jpg"
-    },
-    {
-      "site_id": "ledge-ai",
-      "site_name": "Ledge.ai（AIニュース）",
-      "title": "SB OAI Japan、OpenAIの技術で公開Web・API・VPNの「侵入可否診断」を提供 診断開始から10営業日以内に結果と対策案のサムネイル画像",
-      "url": "https://ledge.ai/articles/sb_oai_japan_intrusion_assessment",
-      "first_seen": "2026-11-30T12:44:42+00:00",
-      "image": "https://storage.googleapis.com/ledge-ai-prd-public-bucket/media/hero_paas_a124192018/hero_paas_a124192018.webp"
-    },
-    {
-      "site_id": "ledge-ai",
-      "site_name": "Ledge.ai（AIニュース）",
-      "title": "OpenClaw Foundation、日常作業100課題でAIエージェントを評価する「ShellBench」公開 首位モデルの3回連続合格は48.8%のサムネイル画像",
-      "url": "https://ledge.ai/articles/openclaw_shellbench",
-      "first_seen": "2026-11-30T12:44:42+00:00",
-      "image": "https://storage.googleapis.com/ledge-ai-prd-public-bucket/media/09afd88de44bc79b1054ef47_768_feb7beb601/09afd88de44bc79b1054ef47_768_feb7beb601.webp"
     },
     {
       "site_id": "cjnavi",
