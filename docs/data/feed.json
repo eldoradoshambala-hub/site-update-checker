@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generated_at": "2026-12-14T18:17:05+00:00",
+  "generated_at": "2026-12-15T22:28:24+00:00",
   "site_count": 2,
   "new_count": 5,
   "error_count": 0,
@@ -12,12 +12,24 @@
       "status": "ok",
       "error": null,
       "consecutive_errors": 0,
-      "last_checked": "2026-12-14T18:17:05+00:00",
-      "last_update": "2026-12-12T17:35:25+00:00",
-      "new_count": 0,
+      "last_checked": "2026-12-15T22:28:24+00:00",
+      "last_update": "2026-12-15T22:28:24+00:00",
+      "new_count": 2,
       "link_count": 21,
       "seeded_now": false,
       "items": [
+        {
+          "title": "グルメ AD 読めば南会津町で乾杯したくなる！福島県南会津町の地酒と料理に触れるガ… 南会津町の酒とめし よいよい",
+          "url": "https://www.cjnavi.co.jp/gourmet/20261215minamiaizu-yoiyoi/",
+          "first_seen": "2026-12-15T22:28:24+00:00",
+          "image": "https://www.cjnavi.co.jp/assets/uploads/2026/11/13328f8e3a925b54e9f5a5053e8664b0-350x263.jpg"
+        },
+        {
+          "title": "ライフ AD 「ふくしま海の仕事体験」報告記〜相馬編〜 福島県が主催する「ふくしま海の仕事体験」。子ども達が活動した様子をお伝えします。",
+          "url": "https://www.cjnavi.co.jp/life/20261215uminoshigoto-report-soma01/",
+          "first_seen": "2026-12-15T22:28:24+00:00",
+          "image": "https://www.cjnavi.co.jp/assets/uploads/2026/11/335975cd90d23597dc78f92b65f3dc73-350x263.jpg"
+        },
         {
           "title": "イベント 浪江町「請戸漁港」に新鮮な海の幸が勢ぞろい！“請戸もの”を堪能しよう 請戸魚市 2026年12月19日（土）",
           "url": "https://www.cjnavi.co.jp/event/20261212ukedo-uoichi/",
@@ -305,18 +317,6 @@
           "url": "https://www.cjnavi.co.jp/life/20261125happy-seed/",
           "first_seen": "2026-11-25T11:56:56+00:00",
           "image": "https://www.cjnavi.co.jp/assets/uploads/2022/11/2b6ef1c1d524f3abd93208680b1f71a2-350x263.jpg"
-        },
-        {
-          "title": "イベント AD 【2026歳末セール＆キャンペーン】話題のChatGPTを使って生成AIを学ぼう 【福島市】はじめての生成AI体験会",
-          "url": "https://www.cjnavi.co.jp/event/20261125seisei-ai/",
-          "first_seen": "2026-11-25T11:56:56+00:00",
-          "image": "https://www.cjnavi.co.jp/assets/uploads/2026/11/cf1bd3244ac783d9f0bd13a1ab9ca726-350x197.jpg"
-        },
-        {
-          "title": "ライフ AD 【2026歳末セール＆キャンペーン】冬物スペシャルセール、最大30％オフで… 【福島市】睡眠館 雅貴（まさき）",
-          "url": "https://www.cjnavi.co.jp/life/20261125masaki/",
-          "first_seen": "2026-11-25T11:56:56+00:00",
-          "image": "https://www.cjnavi.co.jp/assets/uploads/2026/05/8a285a45996ce2d57861da71826289f9-350x263.jpg"
         }
       ]
     },
@@ -327,12 +327,30 @@
       "status": "ok",
       "error": null,
       "consecutive_errors": 0,
-      "last_checked": "2026-12-14T18:17:05+00:00",
-      "last_update": "2026-12-14T18:17:05+00:00",
-      "new_count": 5,
-      "link_count": 40,
+      "last_checked": "2026-12-15T22:28:24+00:00",
+      "last_update": "2026-12-15T22:28:24+00:00",
+      "new_count": 3,
+      "link_count": 39,
       "seeded_now": false,
       "items": [
+        {
+          "title": "OpenRouter「State of AI 2026」 エージェント型のトークン消費量が2月に人間型を逆転、11月には全体の79％にのサムネイル画像",
+          "url": "https://ledge.ai/articles/openrouter_state_of_ai_2026",
+          "first_seen": "2026-12-15T22:28:24+00:00",
+          "image": "https://storage.googleapis.com/ledge-ai-prd-public-bucket/media/Agents_passed_humans_in_February_e6367e2e9a/Agents_passed_humans_in_February_e6367e2e9a.jpg"
+        },
+        {
+          "title": "Cloudflare、開発者とAIコーディングエージェント向けに「Cloudflare CLI 1.0」を正式公開 DNS設定からWorkersのデプロイまでのサムネイル画像",
+          "url": "https://ledge.ai/articles/cloudflare_cli_1_0",
+          "first_seen": "2026-12-15T22:28:24+00:00",
+          "image": "https://storage.googleapis.com/ledge-ai-prd-public-bucket/media/cloudflare_cli_1_0_eyecatch_generated_f0f7aca1d4/cloudflare_cli_1_0_eyecatch_generated_f0f7aca1d4.jpg"
+        },
+        {
+          "title": "米TIME誌「今年の人」にアモデイ氏 前年の「AIの設計者たち」から、今年はAnthropic CEOを単独選出のサムネイル画像",
+          "url": "https://ledge.ai/articles/time_person_of_the_year_2026_dario_amodei",
+          "first_seen": "2026-12-15T22:28:24+00:00",
+          "image": "https://storage.googleapis.com/ledge-ai-prd-public-bucket/media/time_person_of_the_year_2026_dario_amodei_eyecatch_review_98ab4c97e4/time_person_of_the_year_2026_dario_amodei_eyecatch_review_98ab4c97e4.jpg"
+        },
         {
           "title": "ビジネス 2026 / 12 / 14 [MON] Ledge.ai 年末年始特集「26to27」公開――テーマは『人類はAIを使いこなせるか？』、独自取材記事と12月16日「年末LIVE」で2026年のAIを総括",
           "url": "https://ledge.ai/articles/ledgeai26to27_announce",
@@ -614,29 +632,51 @@
           "url": "https://ledge.ai/articles/cognizant_japan_interview",
           "first_seen": "2026-12-03T01:24:04+00:00",
           "image": "https://storage.googleapis.com/ledge-ai-prd-public-bucket/media/IMG_2562_7b41e074d9/IMG_2562_7b41e074d9.png"
-        },
-        {
-          "title": "Anthropicは次期AIの事前学習を6週間以上延期 OpenAIは超知能の能力上限と共通安全基準を提案のサムネイル画像",
-          "url": "https://ledge.ai/articles/anthropic_openai_ai_development_limits",
-          "first_seen": "2026-12-03T01:24:04+00:00",
-          "image": "https://storage.googleapis.com/ledge-ai-prd-public-bucket/media/96356b6e_8980_4616_a114_1014f079b2e1_17f497b9d8/96356b6e_8980_4616_a114_1014f079b2e1_17f497b9d8.jpg"
-        },
-        {
-          "title": "教員が授業に合わせて設計したAIで試験成績が向上 19大学・延べ7200人の無作為化試験のサムネイル画像",
-          "url": "https://ledge.ai/articles/instructor_designed_ai_learning_trial",
-          "first_seen": "2026-12-03T01:24:04+00:00",
-          "image": "https://storage.googleapis.com/ledge-ai-prd-public-bucket/media/4d5f5729_6591_427f_bc05_ba7873e4d453_d0339b5ae2/4d5f5729_6591_427f_bc05_ba7873e4d453_d0339b5ae2.jpg"
-        },
-        {
-          "title": "DeepL、音声翻訳AI「Aure v2」を日本語など6言語で提供 翻訳開始までの遅延は社内試験で半減のサムネイル画像",
-          "url": "https://ledge.ai/articles/deepl_aure_v2_voice_translation",
-          "first_seen": "2026-12-01T20:13:34+00:00",
-          "image": "https://storage.googleapis.com/ledge-ai-prd-public-bucket/media/deepl_aure_v2_title_c2ea11d0e3/deepl_aure_v2_title_c2ea11d0e3.jpg"
         }
       ]
     }
   ],
   "timeline": [
+    {
+      "site_id": "cjnavi",
+      "site_name": "シティ情報ふくしま（新着記事）",
+      "title": "グルメ AD 読めば南会津町で乾杯したくなる！福島県南会津町の地酒と料理に触れるガ… 南会津町の酒とめし よいよい",
+      "url": "https://www.cjnavi.co.jp/gourmet/20261215minamiaizu-yoiyoi/",
+      "first_seen": "2026-12-15T22:28:24+00:00",
+      "image": "https://www.cjnavi.co.jp/assets/uploads/2026/11/13328f8e3a925b54e9f5a5053e8664b0-350x263.jpg"
+    },
+    {
+      "site_id": "cjnavi",
+      "site_name": "シティ情報ふくしま（新着記事）",
+      "title": "ライフ AD 「ふくしま海の仕事体験」報告記〜相馬編〜 福島県が主催する「ふくしま海の仕事体験」。子ども達が活動した様子をお伝えします。",
+      "url": "https://www.cjnavi.co.jp/life/20261215uminoshigoto-report-soma01/",
+      "first_seen": "2026-12-15T22:28:24+00:00",
+      "image": "https://www.cjnavi.co.jp/assets/uploads/2026/11/335975cd90d23597dc78f92b65f3dc73-350x263.jpg"
+    },
+    {
+      "site_id": "ledge-ai",
+      "site_name": "Ledge.ai（AIニュース）",
+      "title": "OpenRouter「State of AI 2026」 エージェント型のトークン消費量が2月に人間型を逆転、11月には全体の79％にのサムネイル画像",
+      "url": "https://ledge.ai/articles/openrouter_state_of_ai_2026",
+      "first_seen": "2026-12-15T22:28:24+00:00",
+      "image": "https://storage.googleapis.com/ledge-ai-prd-public-bucket/media/Agents_passed_humans_in_February_e6367e2e9a/Agents_passed_humans_in_February_e6367e2e9a.jpg"
+    },
+    {
+      "site_id": "ledge-ai",
+      "site_name": "Ledge.ai（AIニュース）",
+      "title": "Cloudflare、開発者とAIコーディングエージェント向けに「Cloudflare CLI 1.0」を正式公開 DNS設定からWorkersのデプロイまでのサムネイル画像",
+      "url": "https://ledge.ai/articles/cloudflare_cli_1_0",
+      "first_seen": "2026-12-15T22:28:24+00:00",
+      "image": "https://storage.googleapis.com/ledge-ai-prd-public-bucket/media/cloudflare_cli_1_0_eyecatch_generated_f0f7aca1d4/cloudflare_cli_1_0_eyecatch_generated_f0f7aca1d4.jpg"
+    },
+    {
+      "site_id": "ledge-ai",
+      "site_name": "Ledge.ai（AIニュース）",
+      "title": "米TIME誌「今年の人」にアモデイ氏 前年の「AIの設計者たち」から、今年はAnthropic CEOを単独選出のサムネイル画像",
+      "url": "https://ledge.ai/articles/time_person_of_the_year_2026_dario_amodei",
+      "first_seen": "2026-12-15T22:28:24+00:00",
+      "image": "https://storage.googleapis.com/ledge-ai-prd-public-bucket/media/time_person_of_the_year_2026_dario_amodei_eyecatch_review_98ab4c97e4/time_person_of_the_year_2026_dario_amodei_eyecatch_review_98ab4c97e4.jpg"
+    },
     {
       "site_id": "ledge-ai",
       "site_name": "Ledge.ai（AIニュース）",
@@ -1190,22 +1230,6 @@
       "image": "https://storage.googleapis.com/ledge-ai-prd-public-bucket/media/IMG_2562_7b41e074d9/IMG_2562_7b41e074d9.png"
     },
     {
-      "site_id": "ledge-ai",
-      "site_name": "Ledge.ai（AIニュース）",
-      "title": "Anthropicは次期AIの事前学習を6週間以上延期 OpenAIは超知能の能力上限と共通安全基準を提案のサムネイル画像",
-      "url": "https://ledge.ai/articles/anthropic_openai_ai_development_limits",
-      "first_seen": "2026-12-03T01:24:04+00:00",
-      "image": "https://storage.googleapis.com/ledge-ai-prd-public-bucket/media/96356b6e_8980_4616_a114_1014f079b2e1_17f497b9d8/96356b6e_8980_4616_a114_1014f079b2e1_17f497b9d8.jpg"
-    },
-    {
-      "site_id": "ledge-ai",
-      "site_name": "Ledge.ai（AIニュース）",
-      "title": "教員が授業に合わせて設計したAIで試験成績が向上 19大学・延べ7200人の無作為化試験のサムネイル画像",
-      "url": "https://ledge.ai/articles/instructor_designed_ai_learning_trial",
-      "first_seen": "2026-12-03T01:24:04+00:00",
-      "image": "https://storage.googleapis.com/ledge-ai-prd-public-bucket/media/4d5f5729_6591_427f_bc05_ba7873e4d453_d0339b5ae2/4d5f5729_6591_427f_bc05_ba7873e4d453_d0339b5ae2.jpg"
-    },
-    {
       "site_id": "cjnavi",
       "site_name": "シティ情報ふくしま（新着記事）",
       "title": "おでかけ 福島市飯坂町に『いつでもサウナ』がオープン！元・銀行が“毎日通いたくな… いつでもサウナ",
@@ -1228,14 +1252,6 @@
       "url": "https://www.cjnavi.co.jp/life/20261201monmoryouhin/",
       "first_seen": "2026-12-01T20:13:34+00:00",
       "image": "https://www.cjnavi.co.jp/assets/uploads/2022/10/d5ae8b5eb103475146909987cda47b91-350x263.jpg"
-    },
-    {
-      "site_id": "ledge-ai",
-      "site_name": "Ledge.ai（AIニュース）",
-      "title": "DeepL、音声翻訳AI「Aure v2」を日本語など6言語で提供 翻訳開始までの遅延は社内試験で半減のサムネイル画像",
-      "url": "https://ledge.ai/articles/deepl_aure_v2_voice_translation",
-      "first_seen": "2026-12-01T20:13:34+00:00",
-      "image": "https://storage.googleapis.com/ledge-ai-prd-public-bucket/media/deepl_aure_v2_title_c2ea11d0e3/deepl_aure_v2_title_c2ea11d0e3.jpg"
     },
     {
       "site_id": "cjnavi",
@@ -1420,22 +1436,6 @@
       "url": "https://www.cjnavi.co.jp/life/20261125happy-seed/",
       "first_seen": "2026-11-25T11:56:56+00:00",
       "image": "https://www.cjnavi.co.jp/assets/uploads/2022/11/2b6ef1c1d524f3abd93208680b1f71a2-350x263.jpg"
-    },
-    {
-      "site_id": "cjnavi",
-      "site_name": "シティ情報ふくしま（新着記事）",
-      "title": "イベント AD 【2026歳末セール＆キャンペーン】話題のChatGPTを使って生成AIを学ぼう 【福島市】はじめての生成AI体験会",
-      "url": "https://www.cjnavi.co.jp/event/20261125seisei-ai/",
-      "first_seen": "2026-11-25T11:56:56+00:00",
-      "image": "https://www.cjnavi.co.jp/assets/uploads/2026/11/cf1bd3244ac783d9f0bd13a1ab9ca726-350x197.jpg"
-    },
-    {
-      "site_id": "cjnavi",
-      "site_name": "シティ情報ふくしま（新着記事）",
-      "title": "ライフ AD 【2026歳末セール＆キャンペーン】冬物スペシャルセール、最大30％オフで… 【福島市】睡眠館 雅貴（まさき）",
-      "url": "https://www.cjnavi.co.jp/life/20261125masaki/",
-      "first_seen": "2026-11-25T11:56:56+00:00",
-      "image": "https://www.cjnavi.co.jp/assets/uploads/2026/05/8a285a45996ce2d57861da71826289f9-350x263.jpg"
     }
   ]
 }
