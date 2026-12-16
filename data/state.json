@@ -1,11 +1,11 @@
 {
   "version": 1,
-  "updated_at": "2026-12-15T22:28:25+00:00",
+  "updated_at": "2026-12-16T13:52:29+00:00",
   "sites": {
     "cjnavi": {
       "seeded": true,
       "first_checked": "2026-08-03T02:52:10+00:00",
-      "last_checked": "2026-12-15T22:28:24+00:00",
+      "last_checked": "2026-12-16T13:52:27+00:00",
       "last_update": "2026-12-15T22:28:24+00:00",
       "last_status": "ok",
       "last_error": null,
@@ -1854,8 +1854,8 @@
     "ledge-ai": {
       "seeded": true,
       "first_checked": "2026-08-03T02:52:10+00:00",
-      "last_checked": "2026-12-15T22:28:24+00:00",
-      "last_update": "2026-12-15T22:28:24+00:00",
+      "last_checked": "2026-12-16T13:52:27+00:00",
+      "last_update": "2026-12-16T13:52:27+00:00",
       "last_status": "ok",
       "last_error": null,
       "consecutive_errors": 0,
@@ -4011,9 +4011,49 @@
         "https://ledge.ai/articles/time_person_of_the_year_2026_dario_amodei": {
           "title": "米TIME誌「今年の人」にアモデイ氏 前年の「AIの設計者たち」から、今年はAnthropic CEOを単独選出のサムネイル画像",
           "first_seen": "2026-12-15T22:28:24+00:00"
+        },
+        "https://ledge.ai/articles/openai_skydive": {
+          "title": "OpenAI、Macを音声とテキストで操作する「Skydive」 作業中に指示を変更可能、ProとBusiness Premiumに提供のサムネイル画像",
+          "first_seen": "2026-12-16T13:52:27+00:00"
+        },
+        "https://ledge.ai/articles/openai_math_12_manuscripts_abc_extended_riemann": {
+          "title": "学術＆研究 2026 / 12 / 16 [WED] OpenAI、未公表AIモデルによる未解決の数学論文12本を公開 シャヌエル予想など超越数論に関する8本、abc予想などを扱うディオファントス問題の3本、拡張リーマン予想の1本",
+          "first_seen": "2026-12-16T13:52:27+00:00"
+        },
+        "https://ledge.ai/articles/meta_muse_adobe_photoshop_acrobat": {
+          "title": "MetaのAIエージェント「Muse」、PhotoshopなどAdobe4製品と米国で連携 商品写真の一括補正やPDF作成に対応のサムネイル画像",
+          "first_seen": "2026-12-16T13:52:27+00:00"
+        },
+        "https://ledge.ai/articles/fbi_jobs_data_breach_100000": {
+          "title": "FBI採用サイトへの攻撃で少なくとも10万人の個人情報が流出 米下院議員、既知の脆弱性が残ったまま再稼働と指摘のサムネイル画像",
+          "first_seen": "2026-12-16T13:52:27+00:00"
         }
       },
       "recent": [
+        {
+          "title": "OpenAI、Macを音声とテキストで操作する「Skydive」 作業中に指示を変更可能、ProとBusiness Premiumに提供のサムネイル画像",
+          "url": "https://ledge.ai/articles/openai_skydive",
+          "first_seen": "2026-12-16T13:52:27+00:00",
+          "image": "https://storage.googleapis.com/ledge-ai-prd-public-bucket/media/openai_skydive_eyecatch_4f33ed3638/openai_skydive_eyecatch_4f33ed3638.jpg"
+        },
+        {
+          "title": "学術＆研究 2026 / 12 / 16 [WED] OpenAI、未公表AIモデルによる未解決の数学論文12本を公開 シャヌエル予想など超越数論に関する8本、abc予想などを扱うディオファントス問題の3本、拡張リーマン予想の1本",
+          "url": "https://ledge.ai/articles/openai_math_12_manuscripts_abc_extended_riemann",
+          "first_seen": "2026-12-16T13:52:27+00:00",
+          "image": "https://storage.googleapis.com/ledge-ai-prd-public-bucket/media/openai_math_evaluation_eyecatch_generated_d6c82970ad/openai_math_evaluation_eyecatch_generated_d6c82970ad.jpg"
+        },
+        {
+          "title": "MetaのAIエージェント「Muse」、PhotoshopなどAdobe4製品と米国で連携 商品写真の一括補正やPDF作成に対応のサムネイル画像",
+          "url": "https://ledge.ai/articles/meta_muse_adobe_photoshop_acrobat",
+          "first_seen": "2026-12-16T13:52:27+00:00",
+          "image": "https://storage.googleapis.com/ledge-ai-prd-public-bucket/media/meta_muse_adobe_official_eyecatch_b11fa0cc90/meta_muse_adobe_official_eyecatch_b11fa0cc90.jpg"
+        },
+        {
+          "title": "FBI採用サイトへの攻撃で少なくとも10万人の個人情報が流出 米下院議員、既知の脆弱性が残ったまま再稼働と指摘のサムネイル画像",
+          "url": "https://ledge.ai/articles/fbi_jobs_data_breach_100000",
+          "first_seen": "2026-12-16T13:52:27+00:00",
+          "image": "https://storage.googleapis.com/ledge-ai-prd-public-bucket/media/fbi_recruitment_privacy_eyecatch_8e8dd4e436/fbi_recruitment_privacy_eyecatch_8e8dd4e436.jpg"
+        },
         {
           "title": "OpenRouter「State of AI 2026」 エージェント型のトークン消費量が2月に人間型を逆転、11月には全体の79％にのサムネイル画像",
           "url": "https://ledge.ai/articles/openrouter_state_of_ai_2026",
@@ -4289,30 +4329,6 @@
           "url": "https://ledge.ai/articles/anthropic_claude_rsa_rumor",
           "first_seen": "2026-12-03T01:24:04+00:00",
           "image": "https://storage.googleapis.com/ledge-ai-prd-public-bucket/media/anthropic_claude_rsa_rumor_1280x720_511582edf4/anthropic_claude_rsa_rumor_1280x720_511582edf4.jpg"
-        },
-        {
-          "title": "学術＆研究 2026 / 12 / 2 [WED] AIが数学の証明案を次々と生成 OpenAIは行列乗算で「指数は9/4」と主張、Google ResearchはGemini 4で論文6本を公開",
-          "url": "https://ledge.ai/articles/openai_google_ai_math_papers",
-          "first_seen": "2026-12-03T01:24:04+00:00",
-          "image": "https://storage.googleapis.com/ledge-ai-prd-public-bucket/media/dbeb186a_05e0_4dd6_aa68_da719dc32714_0701056dfa/dbeb186a_05e0_4dd6_aa68_da719dc32714_0701056dfa.jpg"
-        },
-        {
-          "title": "ビジネス 2026 / 12 / 2 [WED] Neuralink、脳埋め込み型インターフェースの検証的試験「LINK」にFDA承認 ALS患者のデジタル機器操作を評価",
-          "url": "https://ledge.ai/articles/neuralink_link_pivotal_trial_fda_approval",
-          "first_seen": "2026-12-03T01:24:04+00:00",
-          "image": "https://storage.googleapis.com/ledge-ai-prd-public-bucket/media/videoframe_27082_fd0be5180b/videoframe_27082_fd0be5180b.jpg"
-        },
-        {
-          "title": "NVIDIA、AI半導体の輸出管理を強化 米国外のAI特化型クラウド事業者にGPUの所在確認ツールを義務付けのサムネイル画像",
-          "url": "https://ledge.ai/articles/nvidia_gpu_location_verification",
-          "first_seen": "2026-12-03T01:24:04+00:00",
-          "image": "https://storage.googleapis.com/ledge-ai-prd-public-bucket/media/hdr_nv_logo_536b62b7c7/hdr_nv_logo_536b62b7c7.jpg"
-        },
-        {
-          "title": "企業のAI導入はどこへ向かうか――コグニザントが見る世界の実践と、日本企業の可能性のサムネイル画像",
-          "url": "https://ledge.ai/articles/cognizant_japan_interview",
-          "first_seen": "2026-12-03T01:24:04+00:00",
-          "image": "https://storage.googleapis.com/ledge-ai-prd-public-bucket/media/IMG_2562_7b41e074d9/IMG_2562_7b41e074d9.png"
         }
       ]
     }
