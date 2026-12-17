@@ -1,8 +1,8 @@
 {
   "version": 1,
-  "generated_at": "2026-12-16T13:52:27+00:00",
+  "generated_at": "2026-12-17T09:06:22+00:00",
   "site_count": 2,
-  "new_count": 4,
+  "new_count": 3,
   "error_count": 0,
   "sites": [
     {
@@ -12,7 +12,7 @@
       "status": "ok",
       "error": null,
       "consecutive_errors": 0,
-      "last_checked": "2026-12-16T13:52:27+00:00",
+      "last_checked": "2026-12-17T09:06:22+00:00",
       "last_update": "2026-12-15T22:28:24+00:00",
       "new_count": 0,
       "link_count": 21,
@@ -327,12 +327,30 @@
       "status": "ok",
       "error": null,
       "consecutive_errors": 0,
-      "last_checked": "2026-12-16T13:52:27+00:00",
-      "last_update": "2026-12-16T13:52:27+00:00",
-      "new_count": 4,
-      "link_count": 39,
+      "last_checked": "2026-12-17T09:06:22+00:00",
+      "last_update": "2026-12-17T09:06:22+00:00",
+      "new_count": 3,
+      "link_count": 40,
       "seeded_now": false,
       "items": [
+        {
+          "title": "AIで工数削減を実感したのは76.2％、しかし売上増を確認できたのは4.9％ 費用削減の効果があった回答者に、浮いた費用の使い道も調査のサムネイル画像",
+          "url": "https://ledge.ai/articles/members_ax_survey_2026_ai_business_impact",
+          "first_seen": "2026-12-17T09:06:22+00:00",
+          "image": "https://storage.googleapis.com/ledge-ai-prd-public-bucket/media/members_ax_2026_official_cover_9f6a26a213/members_ax_2026_official_cover_9f6a26a213.jpg"
+        },
+        {
+          "title": "DeepSeek、「V4.1-Flash-1214」公開 Huawei製チップを学習に併用、長時間のエージェント作業で性能向上のサムネイル画像",
+          "url": "https://ledge.ai/articles/deepseek_v41_flash_1214",
+          "first_seen": "2026-12-17T09:06:22+00:00",
+          "image": "https://storage.googleapis.com/ledge-ai-prd-public-bucket/media/20261217_deepseek_v41_flash_eyecatch_8f1b6d1ba3/20261217_deepseek_v41_flash_eyecatch_8f1b6d1ba3.jpg"
+        },
+        {
+          "title": "Google、個人向けGeminiエージェントを拡充 Liveは通話後も作業、判定特化型AI「Gemini Decision 2」も発表のサムネイル画像",
+          "url": "https://ledge.ai/articles/google_gemini_agent_live_decision_2",
+          "first_seen": "2026-12-17T09:06:22+00:00",
+          "image": "https://storage.googleapis.com/ledge-ai-prd-public-bucket/media/20261217_google_gemini_agent_live_eyecatch_347ae89bc6/20261217_google_gemini_agent_live_eyecatch_347ae89bc6.jpg"
+        },
         {
           "title": "OpenAI、Macを音声とテキストで操作する「Skydive」 作業中に指示を変更可能、ProとBusiness Premiumに提供のサムネイル画像",
           "url": "https://ledge.ai/articles/openai_skydive",
@@ -614,29 +632,35 @@
           "url": "https://ledge.ai/articles/zozo_niau_room_interview",
           "first_seen": "2026-12-04T03:46:42+00:00",
           "image": "https://storage.googleapis.com/ledge-ai-prd-public-bucket/media/IMG_2615_3a166725e8/IMG_2615_3a166725e8.png"
-        },
-        {
-          "title": "NVIDIA、軌道上データセンター向けAI基盤を発表 SpaceXと共同設計の「Kyber Galaxy」を2027年に打ち上げへのサムネイル画像",
-          "url": "https://ledge.ai/articles/nvidia_space_computing",
-          "first_seen": "2026-12-04T03:46:42+00:00",
-          "image": "https://storage.googleapis.com/ledge-ai-prd-public-bucket/media/12662_689_e8feb13ec5eb3cc273620e4131f9ca35_1600x900_0d37b98f0d/12662_689_e8feb13ec5eb3cc273620e4131f9ca35_1600x900_0d37b98f0d.webp"
-        },
-        {
-          "title": "AIコードエディタ「Cursor」が「Grok Build」に SpaceXがブランド統合、エージェント操作画面も刷新のサムネイル画像",
-          "url": "https://ledge.ai/articles/cursor_grok_build_rebrand",
-          "first_seen": "2026-12-04T03:46:42+00:00",
-          "image": "https://storage.googleapis.com/ledge-ai-prd-public-bucket/media/Cursor_is_now_Grok_Build_c63bc5c155/Cursor_is_now_Grok_Build_c63bc5c155.jpg"
-        },
-        {
-          "title": "「AIがRSA暗号を破った」との臆測、裏づけなし Anthropicの研究で耐量子暗号に新たな検証課題のサムネイル画像",
-          "url": "https://ledge.ai/articles/anthropic_claude_rsa_rumor",
-          "first_seen": "2026-12-03T01:24:04+00:00",
-          "image": "https://storage.googleapis.com/ledge-ai-prd-public-bucket/media/anthropic_claude_rsa_rumor_1280x720_511582edf4/anthropic_claude_rsa_rumor_1280x720_511582edf4.jpg"
         }
       ]
     }
   ],
   "timeline": [
+    {
+      "site_id": "ledge-ai",
+      "site_name": "Ledge.ai（AIニュース）",
+      "title": "AIで工数削減を実感したのは76.2％、しかし売上増を確認できたのは4.9％ 費用削減の効果があった回答者に、浮いた費用の使い道も調査のサムネイル画像",
+      "url": "https://ledge.ai/articles/members_ax_survey_2026_ai_business_impact",
+      "first_seen": "2026-12-17T09:06:22+00:00",
+      "image": "https://storage.googleapis.com/ledge-ai-prd-public-bucket/media/members_ax_2026_official_cover_9f6a26a213/members_ax_2026_official_cover_9f6a26a213.jpg"
+    },
+    {
+      "site_id": "ledge-ai",
+      "site_name": "Ledge.ai（AIニュース）",
+      "title": "DeepSeek、「V4.1-Flash-1214」公開 Huawei製チップを学習に併用、長時間のエージェント作業で性能向上のサムネイル画像",
+      "url": "https://ledge.ai/articles/deepseek_v41_flash_1214",
+      "first_seen": "2026-12-17T09:06:22+00:00",
+      "image": "https://storage.googleapis.com/ledge-ai-prd-public-bucket/media/20261217_deepseek_v41_flash_eyecatch_8f1b6d1ba3/20261217_deepseek_v41_flash_eyecatch_8f1b6d1ba3.jpg"
+    },
+    {
+      "site_id": "ledge-ai",
+      "site_name": "Ledge.ai（AIニュース）",
+      "title": "Google、個人向けGeminiエージェントを拡充 Liveは通話後も作業、判定特化型AI「Gemini Decision 2」も発表のサムネイル画像",
+      "url": "https://ledge.ai/articles/google_gemini_agent_live_decision_2",
+      "first_seen": "2026-12-17T09:06:22+00:00",
+      "image": "https://storage.googleapis.com/ledge-ai-prd-public-bucket/media/20261217_google_gemini_agent_live_eyecatch_347ae89bc6/20261217_google_gemini_agent_live_eyecatch_347ae89bc6.jpg"
+    },
     {
       "site_id": "ledge-ai",
       "site_name": "Ledge.ai（AIニュース）",
@@ -1190,22 +1214,6 @@
       "image": "https://storage.googleapis.com/ledge-ai-prd-public-bucket/media/IMG_2615_3a166725e8/IMG_2615_3a166725e8.png"
     },
     {
-      "site_id": "ledge-ai",
-      "site_name": "Ledge.ai（AIニュース）",
-      "title": "NVIDIA、軌道上データセンター向けAI基盤を発表 SpaceXと共同設計の「Kyber Galaxy」を2027年に打ち上げへのサムネイル画像",
-      "url": "https://ledge.ai/articles/nvidia_space_computing",
-      "first_seen": "2026-12-04T03:46:42+00:00",
-      "image": "https://storage.googleapis.com/ledge-ai-prd-public-bucket/media/12662_689_e8feb13ec5eb3cc273620e4131f9ca35_1600x900_0d37b98f0d/12662_689_e8feb13ec5eb3cc273620e4131f9ca35_1600x900_0d37b98f0d.webp"
-    },
-    {
-      "site_id": "ledge-ai",
-      "site_name": "Ledge.ai（AIニュース）",
-      "title": "AIコードエディタ「Cursor」が「Grok Build」に SpaceXがブランド統合、エージェント操作画面も刷新のサムネイル画像",
-      "url": "https://ledge.ai/articles/cursor_grok_build_rebrand",
-      "first_seen": "2026-12-04T03:46:42+00:00",
-      "image": "https://storage.googleapis.com/ledge-ai-prd-public-bucket/media/Cursor_is_now_Grok_Build_c63bc5c155/Cursor_is_now_Grok_Build_c63bc5c155.jpg"
-    },
-    {
       "site_id": "cjnavi",
       "site_name": "シティ情報ふくしま（新着記事）",
       "title": "グルメ 川俣町に居酒屋『呑閒』がオープン。焼酎とおでんを囲むくつろぎの時間を 呑閒 noma（ノマ）",
@@ -1220,14 +1228,6 @@
       "url": "https://www.cjnavi.co.jp/event/20261128duo-concert/",
       "first_seen": "2026-12-03T01:24:04+00:00",
       "image": "https://www.cjnavi.co.jp/assets/uploads/2026/12/7f130457935f1599ca1106f302d68369-350x263.jpg"
-    },
-    {
-      "site_id": "ledge-ai",
-      "site_name": "Ledge.ai（AIニュース）",
-      "title": "「AIがRSA暗号を破った」との臆測、裏づけなし Anthropicの研究で耐量子暗号に新たな検証課題のサムネイル画像",
-      "url": "https://ledge.ai/articles/anthropic_claude_rsa_rumor",
-      "first_seen": "2026-12-03T01:24:04+00:00",
-      "image": "https://storage.googleapis.com/ledge-ai-prd-public-bucket/media/anthropic_claude_rsa_rumor_1280x720_511582edf4/anthropic_claude_rsa_rumor_1280x720_511582edf4.jpg"
     },
     {
       "site_id": "cjnavi",
