@@ -1,8 +1,8 @@
 {
   "version": 1,
-  "generated_at": "2026-12-17T09:06:22+00:00",
+  "generated_at": "2026-12-18T09:01:16+00:00",
   "site_count": 2,
-  "new_count": 3,
+  "new_count": 5,
   "error_count": 0,
   "sites": [
     {
@@ -12,12 +12,18 @@
       "status": "ok",
       "error": null,
       "consecutive_errors": 0,
-      "last_checked": "2026-12-17T09:06:22+00:00",
-      "last_update": "2026-12-15T22:28:24+00:00",
-      "new_count": 0,
+      "last_checked": "2026-12-18T09:01:16+00:00",
+      "last_update": "2026-12-18T09:01:16+00:00",
+      "new_count": 1,
       "link_count": 21,
       "seeded_now": false,
       "items": [
+        {
+          "title": "ライフ AD 【福島県避難者生活支援課】地域情報紙『ふくしまの今が分かる新聞』第117… ふくしまの今が分かる新聞 vol.117",
+          "url": "https://www.cjnavi.co.jp/life/20261217fukushimanoima117/",
+          "first_seen": "2026-12-18T09:01:16+00:00",
+          "image": "https://www.cjnavi.co.jp/assets/uploads/2026/12/e1b4369d217901aca2aace2e4738b66e-350x263.jpg"
+        },
         {
           "title": "グルメ AD 読めば南会津町で乾杯したくなる！福島県南会津町の地酒と料理に触れるガ… 南会津町の酒とめし よいよい",
           "url": "https://www.cjnavi.co.jp/gourmet/20261215minamiaizu-yoiyoi/",
@@ -311,12 +317,6 @@
           "url": "https://www.cjnavi.co.jp/life/20261125sail-campaign/",
           "first_seen": "2026-11-25T11:56:56+00:00",
           "image": "https://www.cjnavi.co.jp/assets/uploads/2026/11/e149ca1b6badc5a5cff26398ea20c609-350x263.jpg"
-        },
-        {
-          "title": "ライフ AD 【2026歳末セール＆キャンペーン】愛犬に冬のごちそうと特別なケアを贈ろ… 【福島市】ドッグサロン＆カフェ HAPPY SEED（ハッピーシード）",
-          "url": "https://www.cjnavi.co.jp/life/20261125happy-seed/",
-          "first_seen": "2026-11-25T11:56:56+00:00",
-          "image": "https://www.cjnavi.co.jp/assets/uploads/2022/11/2b6ef1c1d524f3abd93208680b1f71a2-350x263.jpg"
         }
       ]
     },
@@ -327,12 +327,36 @@
       "status": "ok",
       "error": null,
       "consecutive_errors": 0,
-      "last_checked": "2026-12-17T09:06:22+00:00",
-      "last_update": "2026-12-17T09:06:22+00:00",
-      "new_count": 3,
-      "link_count": 40,
+      "last_checked": "2026-12-18T09:01:16+00:00",
+      "last_update": "2026-12-18T09:01:16+00:00",
+      "new_count": 4,
+      "link_count": 42,
       "seeded_now": false,
       "items": [
+        {
+          "title": "Google、「Gemini Live Duplex 1」発表 話しながら聞き、映像にも反応する全二重AIモデルのサムネイル画像",
+          "url": "https://ledge.ai/articles/google_gemini_live_duplex_1",
+          "first_seen": "2026-12-18T09:01:16+00:00",
+          "image": "https://storage.googleapis.com/ledge-ai-prd-public-bucket/media/google_gemini_live_duplex_1_eyecatch_7b62acf7b1/google_gemini_live_duplex_1_eyecatch_7b62acf7b1.jpg"
+        },
+        {
+          "title": "ビジネス 2026 / 12 / 18 [FRI] NEC、約200体の「AI社員」をどう管理？ AIが稼働・品質を監視、人が承認や緊急停止を担う",
+          "url": "https://ledge.ai/articles/nec_ai_workforce_operations_center_aioc",
+          "first_seen": "2026-12-18T09:01:16+00:00",
+          "image": "https://storage.googleapis.com/ledge-ai-prd-public-bucket/media/20261218_nec_aioc_eyecatch_8136dc85e6/20261218_nec_aioc_eyecatch_8136dc85e6.jpg"
+        },
+        {
+          "title": "中国・快手、動画生成AI「Kling 4.5 Preview」公開 1回で最長45秒、アニメのカット割りや音声までまとめて生成のサムネイル画像",
+          "url": "https://ledge.ai/articles/kling_4_5_preview_45_second_video",
+          "first_seen": "2026-12-18T09:01:16+00:00",
+          "image": "https://storage.googleapis.com/ledge-ai-prd-public-bucket/media/c9b0714088d7dcb8b5c2d0881f403940d8d250b4752b3e1d4b0c0446d6138850_cd4201a41a/c9b0714088d7dcb8b5c2d0881f403940d8d250b4752b3e1d4b0c0446d6138850_cd4201a41a.webp"
+        },
+        {
+          "title": "Sakana AI、開発エージェント「Sakana Code」公開 中核とCLIをOSSに、Fugu Max v2も同時公開のサムネイル画像",
+          "url": "https://ledge.ai/articles/sakana_code_fugu_max_v2",
+          "first_seen": "2026-12-18T09:01:16+00:00",
+          "image": "https://storage.googleapis.com/ledge-ai-prd-public-bucket/media/sakana_code_fugu_max_top_e6cbdad2f5/sakana_code_fugu_max_top_e6cbdad2f5.png"
+        },
         {
           "title": "AIで工数削減を実感したのは76.2％、しかし売上増を確認できたのは4.9％ 費用削減の効果があった回答者に、浮いた費用の使い道も調査のサムネイル画像",
           "url": "https://ledge.ai/articles/members_ax_survey_2026_ai_business_impact",
@@ -608,35 +632,51 @@
           "url": "https://ledge.ai/articles/google_gemini_4_live_voice_translate",
           "first_seen": "2026-12-05T11:23:19+00:00",
           "image": "https://storage.googleapis.com/ledge-ai-prd-public-bucket/media/A2_A_S2_ST_Bundle_blog_header_l_width_1200_format_webp_21a9857b5a/A2_A_S2_ST_Bundle_blog_header_l_width_1200_format_webp_21a9857b5a.webp"
-        },
-        {
-          "title": "AWS Quickに文書・表計算・スライド作成ツール 人とAIエージェントが同じファイルで共同編集のサムネイル画像",
-          "url": "https://ledge.ai/articles/aws_quick_docs_sheets_slides",
-          "first_seen": "2026-12-05T11:23:19+00:00",
-          "image": "https://storage.googleapis.com/ledge-ai-prd-public-bucket/media/aws_quick_e38f25c4d5/aws_quick_e38f25c4d5.jpg"
-        },
-        {
-          "title": "先回りするAIに何を任せ、成果をどう測るか――AI勉強会11月開催レポートのサムネイル画像",
-          "url": "https://ledge.ai/articles/event_study_ledgeai_202611",
-          "first_seen": "2026-12-04T03:46:42+00:00",
-          "image": "https://storage.googleapis.com/ledge-ai-prd-public-bucket/media/11_1_1e9a506406/11_1_1e9a506406.jpg"
-        },
-        {
-          "title": "Google、検索・マップの履歴を残したまま生成AIの学習利用をオフにできる新設定 世界で順次提供のサムネイル画像",
-          "url": "https://ledge.ai/articles/google_search_history_ai_training_opt_out",
-          "first_seen": "2026-12-04T03:46:42+00:00",
-          "image": "https://storage.googleapis.com/ledge-ai-prd-public-bucket/media/6c437d62_8be1_43d1_9bbe_6dcfa1c036ce_c40bce4c1a/6c437d62_8be1_43d1_9bbe_6dcfa1c036ce_c40bce4c1a.png"
-        },
-        {
-          "title": "1,500万件超のコーデ投稿と、2年半の実店舗接客で得たデータから、ZOZOは何を学んだか――AIで「似合う」を提案するまでのサムネイル画像",
-          "url": "https://ledge.ai/articles/zozo_niau_room_interview",
-          "first_seen": "2026-12-04T03:46:42+00:00",
-          "image": "https://storage.googleapis.com/ledge-ai-prd-public-bucket/media/IMG_2615_3a166725e8/IMG_2615_3a166725e8.png"
         }
       ]
     }
   ],
   "timeline": [
+    {
+      "site_id": "cjnavi",
+      "site_name": "シティ情報ふくしま（新着記事）",
+      "title": "ライフ AD 【福島県避難者生活支援課】地域情報紙『ふくしまの今が分かる新聞』第117… ふくしまの今が分かる新聞 vol.117",
+      "url": "https://www.cjnavi.co.jp/life/20261217fukushimanoima117/",
+      "first_seen": "2026-12-18T09:01:16+00:00",
+      "image": "https://www.cjnavi.co.jp/assets/uploads/2026/12/e1b4369d217901aca2aace2e4738b66e-350x263.jpg"
+    },
+    {
+      "site_id": "ledge-ai",
+      "site_name": "Ledge.ai（AIニュース）",
+      "title": "Google、「Gemini Live Duplex 1」発表 話しながら聞き、映像にも反応する全二重AIモデルのサムネイル画像",
+      "url": "https://ledge.ai/articles/google_gemini_live_duplex_1",
+      "first_seen": "2026-12-18T09:01:16+00:00",
+      "image": "https://storage.googleapis.com/ledge-ai-prd-public-bucket/media/google_gemini_live_duplex_1_eyecatch_7b62acf7b1/google_gemini_live_duplex_1_eyecatch_7b62acf7b1.jpg"
+    },
+    {
+      "site_id": "ledge-ai",
+      "site_name": "Ledge.ai（AIニュース）",
+      "title": "ビジネス 2026 / 12 / 18 [FRI] NEC、約200体の「AI社員」をどう管理？ AIが稼働・品質を監視、人が承認や緊急停止を担う",
+      "url": "https://ledge.ai/articles/nec_ai_workforce_operations_center_aioc",
+      "first_seen": "2026-12-18T09:01:16+00:00",
+      "image": "https://storage.googleapis.com/ledge-ai-prd-public-bucket/media/20261218_nec_aioc_eyecatch_8136dc85e6/20261218_nec_aioc_eyecatch_8136dc85e6.jpg"
+    },
+    {
+      "site_id": "ledge-ai",
+      "site_name": "Ledge.ai（AIニュース）",
+      "title": "中国・快手、動画生成AI「Kling 4.5 Preview」公開 1回で最長45秒、アニメのカット割りや音声までまとめて生成のサムネイル画像",
+      "url": "https://ledge.ai/articles/kling_4_5_preview_45_second_video",
+      "first_seen": "2026-12-18T09:01:16+00:00",
+      "image": "https://storage.googleapis.com/ledge-ai-prd-public-bucket/media/c9b0714088d7dcb8b5c2d0881f403940d8d250b4752b3e1d4b0c0446d6138850_cd4201a41a/c9b0714088d7dcb8b5c2d0881f403940d8d250b4752b3e1d4b0c0446d6138850_cd4201a41a.webp"
+    },
+    {
+      "site_id": "ledge-ai",
+      "site_name": "Ledge.ai（AIニュース）",
+      "title": "Sakana AI、開発エージェント「Sakana Code」公開 中核とCLIをOSSに、Fugu Max v2も同時公開のサムネイル画像",
+      "url": "https://ledge.ai/articles/sakana_code_fugu_max_v2",
+      "first_seen": "2026-12-18T09:01:16+00:00",
+      "image": "https://storage.googleapis.com/ledge-ai-prd-public-bucket/media/sakana_code_fugu_max_top_e6cbdad2f5/sakana_code_fugu_max_top_e6cbdad2f5.png"
+    },
     {
       "site_id": "ledge-ai",
       "site_name": "Ledge.ai（AIニュース）",
@@ -1150,14 +1190,6 @@
       "image": "https://storage.googleapis.com/ledge-ai-prd-public-bucket/media/A2_A_S2_ST_Bundle_blog_header_l_width_1200_format_webp_21a9857b5a/A2_A_S2_ST_Bundle_blog_header_l_width_1200_format_webp_21a9857b5a.webp"
     },
     {
-      "site_id": "ledge-ai",
-      "site_name": "Ledge.ai（AIニュース）",
-      "title": "AWS Quickに文書・表計算・スライド作成ツール 人とAIエージェントが同じファイルで共同編集のサムネイル画像",
-      "url": "https://ledge.ai/articles/aws_quick_docs_sheets_slides",
-      "first_seen": "2026-12-05T11:23:19+00:00",
-      "image": "https://storage.googleapis.com/ledge-ai-prd-public-bucket/media/aws_quick_e38f25c4d5/aws_quick_e38f25c4d5.jpg"
-    },
-    {
       "site_id": "cjnavi",
       "site_name": "シティ情報ふくしま（新着記事）",
       "title": "イベント 郡山市「うすい百貨店」に、放送60周年を迎える『笑点』の特別展がやって… 特別展『60周年 笑点祭』 2026年12月11日（金）～31日（木）、2027年1月2日（土）・3日（日）",
@@ -1188,30 +1220,6 @@
       "url": "https://www.cjnavi.co.jp/event/20261129cococorolla-marche/",
       "first_seen": "2026-12-04T03:46:42+00:00",
       "image": "https://www.cjnavi.co.jp/assets/uploads/2026/12/9c64b1d91775662cb83d653a8e7ea4e9-350x263.jpg"
-    },
-    {
-      "site_id": "ledge-ai",
-      "site_name": "Ledge.ai（AIニュース）",
-      "title": "先回りするAIに何を任せ、成果をどう測るか――AI勉強会11月開催レポートのサムネイル画像",
-      "url": "https://ledge.ai/articles/event_study_ledgeai_202611",
-      "first_seen": "2026-12-04T03:46:42+00:00",
-      "image": "https://storage.googleapis.com/ledge-ai-prd-public-bucket/media/11_1_1e9a506406/11_1_1e9a506406.jpg"
-    },
-    {
-      "site_id": "ledge-ai",
-      "site_name": "Ledge.ai（AIニュース）",
-      "title": "Google、検索・マップの履歴を残したまま生成AIの学習利用をオフにできる新設定 世界で順次提供のサムネイル画像",
-      "url": "https://ledge.ai/articles/google_search_history_ai_training_opt_out",
-      "first_seen": "2026-12-04T03:46:42+00:00",
-      "image": "https://storage.googleapis.com/ledge-ai-prd-public-bucket/media/6c437d62_8be1_43d1_9bbe_6dcfa1c036ce_c40bce4c1a/6c437d62_8be1_43d1_9bbe_6dcfa1c036ce_c40bce4c1a.png"
-    },
-    {
-      "site_id": "ledge-ai",
-      "site_name": "Ledge.ai（AIニュース）",
-      "title": "1,500万件超のコーデ投稿と、2年半の実店舗接客で得たデータから、ZOZOは何を学んだか――AIで「似合う」を提案するまでのサムネイル画像",
-      "url": "https://ledge.ai/articles/zozo_niau_room_interview",
-      "first_seen": "2026-12-04T03:46:42+00:00",
-      "image": "https://storage.googleapis.com/ledge-ai-prd-public-bucket/media/IMG_2615_3a166725e8/IMG_2615_3a166725e8.png"
     },
     {
       "site_id": "cjnavi",
@@ -1428,14 +1436,6 @@
       "url": "https://www.cjnavi.co.jp/life/20261125sail-campaign/",
       "first_seen": "2026-11-25T11:56:56+00:00",
       "image": "https://www.cjnavi.co.jp/assets/uploads/2026/11/e149ca1b6badc5a5cff26398ea20c609-350x263.jpg"
-    },
-    {
-      "site_id": "cjnavi",
-      "site_name": "シティ情報ふくしま（新着記事）",
-      "title": "ライフ AD 【2026歳末セール＆キャンペーン】愛犬に冬のごちそうと特別なケアを贈ろ… 【福島市】ドッグサロン＆カフェ HAPPY SEED（ハッピーシード）",
-      "url": "https://www.cjnavi.co.jp/life/20261125happy-seed/",
-      "first_seen": "2026-11-25T11:56:56+00:00",
-      "image": "https://www.cjnavi.co.jp/assets/uploads/2022/11/2b6ef1c1d524f3abd93208680b1f71a2-350x263.jpg"
     }
   ]
 }
