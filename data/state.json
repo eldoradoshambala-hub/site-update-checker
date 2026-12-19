@@ -1,11 +1,11 @@
 {
   "version": 1,
-  "updated_at": "2026-12-18T09:01:18+00:00",
+  "updated_at": "2026-12-19T08:49:06+00:00",
   "sites": {
     "cjnavi": {
       "seeded": true,
       "first_checked": "2026-08-03T02:52:10+00:00",
-      "last_checked": "2026-12-18T09:01:16+00:00",
+      "last_checked": "2026-12-19T08:49:04+00:00",
       "last_update": "2026-12-18T09:01:16+00:00",
       "last_status": "ok",
       "last_error": null,
@@ -1858,8 +1858,8 @@
     "ledge-ai": {
       "seeded": true,
       "first_checked": "2026-08-03T02:52:10+00:00",
-      "last_checked": "2026-12-18T09:01:16+00:00",
-      "last_update": "2026-12-18T09:01:16+00:00",
+      "last_checked": "2026-12-19T08:49:04+00:00",
+      "last_update": "2026-12-19T08:49:04+00:00",
       "last_status": "ok",
       "last_error": null,
       "consecutive_errors": 0,
@@ -4059,9 +4059,39 @@
         "https://ledge.ai/articles/sakana_code_fugu_max_v2": {
           "title": "Sakana AI、開発エージェント「Sakana Code」公開 中核とCLIをOSSに、Fugu Max v2も同時公開のサムネイル画像",
           "first_seen": "2026-12-18T09:01:16+00:00"
+        },
+        "https://ledge.ai/articles/meta_muse_video_2_image_2": {
+          "title": "Meta、新動画・画像生成AI「Muse Video 2」「Muse Image 2」 音声付き動画を最大30秒、複数シーンの制作にも対応のサムネイル画像",
+          "first_seen": "2026-12-19T08:49:04+00:00"
+        },
+        "https://ledge.ai/articles/un_ai_panel_children_rights_safety": {
+          "title": "子どもがAIを直接使わなくても影響、国連AI科学パネルが10のリスクを整理 設計・導入段階から対策をのサムネイル画像",
+          "first_seen": "2026-12-19T08:49:04+00:00"
+        },
+        "https://ledge.ai/articles/g20_doral_declaration_ai_governance": {
+          "title": "G20のドラル宣言、AIなど新技術の政策は各国で 国際協力は自主的にのサムネイル画像",
+          "first_seen": "2026-12-19T08:49:04+00:00"
         }
       },
       "recent": [
+        {
+          "title": "Meta、新動画・画像生成AI「Muse Video 2」「Muse Image 2」 音声付き動画を最大30秒、複数シーンの制作にも対応のサムネイル画像",
+          "url": "https://ledge.ai/articles/meta_muse_video_2_image_2",
+          "first_seen": "2026-12-19T08:49:04+00:00",
+          "image": "https://storage.googleapis.com/ledge-ai-prd-public-bucket/media/1219_1350_meta_muse_image_video_eyecatch_cb2ac218d7/1219_1350_meta_muse_image_video_eyecatch_cb2ac218d7.jpg"
+        },
+        {
+          "title": "子どもがAIを直接使わなくても影響、国連AI科学パネルが10のリスクを整理 設計・導入段階から対策をのサムネイル画像",
+          "url": "https://ledge.ai/articles/un_ai_panel_children_rights_safety",
+          "first_seen": "2026-12-19T08:49:04+00:00",
+          "image": "https://storage.googleapis.com/ledge-ai-prd-public-bucket/media/20261220_un_ai_children_eyecatch_f58c0095e3/20261220_un_ai_children_eyecatch_f58c0095e3.jpg"
+        },
+        {
+          "title": "G20のドラル宣言、AIなど新技術の政策は各国で 国際協力は自主的にのサムネイル画像",
+          "url": "https://ledge.ai/articles/g20_doral_declaration_ai_governance",
+          "first_seen": "2026-12-19T08:49:04+00:00",
+          "image": "https://storage.googleapis.com/ledge-ai-prd-public-bucket/media/20261219_g20_miami_kantei_eyecatch_644b82938c/20261219_g20_miami_kantei_eyecatch_644b82938c.jpg"
+        },
         {
           "title": "Google、「Gemini Live Duplex 1」発表 話しながら聞き、映像にも反応する全二重AIモデルのサムネイル画像",
           "url": "https://ledge.ai/articles/google_gemini_live_duplex_1",
@@ -4343,24 +4373,6 @@
           "url": "https://ledge.ai/articles/google_deepmind_cellgemma",
           "first_seen": "2026-12-05T11:23:19+00:00",
           "image": "https://storage.googleapis.com/ledge-ai-prd-public-bucket/media/Cell_Gemma_V2_width_1200_format_webp_1946aeb492/Cell_Gemma_V2_width_1200_format_webp_1946aeb492.webp"
-        },
-        {
-          "title": "AIに仕事を奪われる「ギュられる」が三省堂の新語大賞 英オックスフォードは「スロパガンダ (slopaganda)」を選出のサムネイル画像",
-          "url": "https://ledge.ai/articles/gyurareru_slopaganda_2026",
-          "first_seen": "2026-12-05T11:23:19+00:00",
-          "image": "https://storage.googleapis.com/ledge-ai-prd-public-bucket/media/PH_Qd_Ms_Gs_GLD_Ea_GO_Ml_A_Aq_Ou_D_Wtf1_W3_JPLQJD_48_TACQJ_Ja_Bn_LFWY_8k_DKL_Vqu_smx2q_S0g_AA_e1a79c593a/PH_Qd_Ms_Gs_GLD_Ea_GO_Ml_A_Aq_Ou_D_Wtf1_W3_JPLQJD_48_TACQJ_Ja_Bn_LFWY_8k_DKL_Vqu_smx2q_S0g_AA_e1a79c593a.jpg"
-        },
-        {
-          "title": "耐量子暗号へ「できるだけ早く」 Anthropic、OpenAIなど8社が米政府方針を支持、NSAは国家安全保障システムの移行加速を直ちに求めるのサムネイル画像",
-          "url": "https://ledge.ai/articles/post_quantum_cryptography_joint_statement",
-          "first_seen": "2026-12-05T11:23:19+00:00",
-          "image": "https://storage.googleapis.com/ledge-ai-prd-public-bucket/media/0195bcc4_8c37_4ba0_9a81_7dfea958368a_87290e4c85/0195bcc4_8c37_4ba0_9a81_7dfea958368a_87290e4c85.jpg"
-        },
-        {
-          "title": "Google、音声対話「Gemini 4 Live」と音声翻訳「Gemini 4 Live Translate」を発表 応答開始は0.39秒、翻訳開始は2秒未満にのサムネイル画像",
-          "url": "https://ledge.ai/articles/google_gemini_4_live_voice_translate",
-          "first_seen": "2026-12-05T11:23:19+00:00",
-          "image": "https://storage.googleapis.com/ledge-ai-prd-public-bucket/media/A2_A_S2_ST_Bundle_blog_header_l_width_1200_format_webp_21a9857b5a/A2_A_S2_ST_Bundle_blog_header_l_width_1200_format_webp_21a9857b5a.webp"
         }
       ]
     }
