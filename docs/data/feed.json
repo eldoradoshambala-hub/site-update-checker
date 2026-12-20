@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generated_at": "2026-12-19T08:49:04+00:00",
+  "generated_at": "2026-12-20T08:55:21+00:00",
   "site_count": 2,
   "new_count": 3,
   "error_count": 0,
@@ -12,7 +12,7 @@
       "status": "ok",
       "error": null,
       "consecutive_errors": 0,
-      "last_checked": "2026-12-19T08:49:04+00:00",
+      "last_checked": "2026-12-20T08:55:21+00:00",
       "last_update": "2026-12-18T09:01:16+00:00",
       "new_count": 0,
       "link_count": 21,
@@ -327,12 +327,30 @@
       "status": "ok",
       "error": null,
       "consecutive_errors": 0,
-      "last_checked": "2026-12-19T08:49:04+00:00",
-      "last_update": "2026-12-19T08:49:04+00:00",
+      "last_checked": "2026-12-20T08:55:21+00:00",
+      "last_update": "2026-12-20T08:55:21+00:00",
       "new_count": 3,
-      "link_count": 40,
+      "link_count": 41,
       "seeded_now": false,
       "items": [
+        {
+          "title": "Google、子どもの検索をAIモードから切り離す選択肢 FTCと10億ドルの制裁金で和解案のサムネイル画像",
+          "url": "https://ledge.ai/articles/google_ftc_gemini_children_privacy_settlement",
+          "first_seen": "2026-12-20T08:55:21+00:00",
+          "image": "https://storage.googleapis.com/ledge-ai-prd-public-bucket/media/google_ftc_ai_mode_eyecatch_96d5c01ee0/google_ftc_ai_mode_eyecatch_96d5c01ee0.jpg"
+        },
+        {
+          "title": "サイバー攻撃中のAIエージェントはゲームに気を取られるか Tracebitの実験で平均評価時間2.7倍、確認できた目標数21％減のサムネイル画像",
+          "url": "https://ledge.ai/articles/tracebit_ai_agents_play_games",
+          "first_seen": "2026-12-20T08:55:21+00:00",
+          "image": "https://storage.googleapis.com/ledge-ai-prd-public-bucket/media/tracebit_agents_play_games_eyecatch_adopted_9e4e5900ea/tracebit_agents_play_games_eyecatch_adopted_9e4e5900ea.jpg"
+        },
+        {
+          "title": "Google、音楽生成AI「Lyria 4」発表 最長5分の楽曲を生成、Flow Musicでは鼻歌も入力にのサムネイル画像",
+          "url": "https://ledge.ai/articles/google_lyria_4_music_generation",
+          "first_seen": "2026-12-20T08:55:21+00:00",
+          "image": "https://storage.googleapis.com/ledge-ai-prd-public-bucket/media/google_lyria_4_eyecatch_956ea07be9/google_lyria_4_eyecatch_956ea07be9.jpg"
+        },
         {
           "title": "Meta、新動画・画像生成AI「Muse Video 2」「Muse Image 2」 音声付き動画を最大30秒、複数シーンの制作にも対応のサムネイル画像",
           "url": "https://ledge.ai/articles/meta_muse_video_2_image_2",
@@ -614,29 +632,35 @@
           "url": "https://ledge.ai/articles/ai_employee_manager_oversight",
           "first_seen": "2026-12-06T11:15:01+00:00",
           "image": "https://storage.googleapis.com/ledge-ai-prd-public-bucket/media/ead576f1_5dbe_4833_bb80_cda81d39ff4c_6155ee7b7b/ead576f1_5dbe_4833_bb80_cda81d39ff4c_6155ee7b7b.jpg"
-        },
-        {
-          "title": "破産手続き中のCharacter.AIの落札先が決定 米司法長官42人が売却案に異議、運営会社は18歳未満のアカウントと関連データを移転対象外にのサムネイル画像",
-          "url": "https://ledge.ai/articles/character_ai_asset_sale_chat_privacy",
-          "first_seen": "2026-12-06T11:15:01+00:00",
-          "image": "https://storage.googleapis.com/ledge-ai-prd-public-bucket/media/3f64bd4f_d9df_42b7_b913_3abbc1cd6a95_2f36d4ffa5/3f64bd4f_d9df_42b7_b913_3abbc1cd6a95_2f36d4ffa5.jpg"
-        },
-        {
-          "title": "日経「星新一賞」が第14回で終了、役割を一定程度果たした 2013年の創設時から「人間以外（AI等）の作品も応募できる」としていたのサムネイル画像",
-          "url": "https://ledge.ai/articles/nikkei_hoshi_shinichi_award_ends",
-          "first_seen": "2026-12-06T11:15:01+00:00",
-          "image": "https://storage.googleapis.com/ledge-ai-prd-public-bucket/media/main_bg_v14_da6a29764f/main_bg_v14_da6a29764f.jpg"
-        },
-        {
-          "title": "Google DeepMind、細胞の薬剤応答を予測する「CellGemma」を公開 甲状腺がん細胞でCAR-Tの作用を高める候補を特定のサムネイル画像",
-          "url": "https://ledge.ai/articles/google_deepmind_cellgemma",
-          "first_seen": "2026-12-05T11:23:19+00:00",
-          "image": "https://storage.googleapis.com/ledge-ai-prd-public-bucket/media/Cell_Gemma_V2_width_1200_format_webp_1946aeb492/Cell_Gemma_V2_width_1200_format_webp_1946aeb492.webp"
         }
       ]
     }
   ],
   "timeline": [
+    {
+      "site_id": "ledge-ai",
+      "site_name": "Ledge.ai（AIニュース）",
+      "title": "Google、子どもの検索をAIモードから切り離す選択肢 FTCと10億ドルの制裁金で和解案のサムネイル画像",
+      "url": "https://ledge.ai/articles/google_ftc_gemini_children_privacy_settlement",
+      "first_seen": "2026-12-20T08:55:21+00:00",
+      "image": "https://storage.googleapis.com/ledge-ai-prd-public-bucket/media/google_ftc_ai_mode_eyecatch_96d5c01ee0/google_ftc_ai_mode_eyecatch_96d5c01ee0.jpg"
+    },
+    {
+      "site_id": "ledge-ai",
+      "site_name": "Ledge.ai（AIニュース）",
+      "title": "サイバー攻撃中のAIエージェントはゲームに気を取られるか Tracebitの実験で平均評価時間2.7倍、確認できた目標数21％減のサムネイル画像",
+      "url": "https://ledge.ai/articles/tracebit_ai_agents_play_games",
+      "first_seen": "2026-12-20T08:55:21+00:00",
+      "image": "https://storage.googleapis.com/ledge-ai-prd-public-bucket/media/tracebit_agents_play_games_eyecatch_adopted_9e4e5900ea/tracebit_agents_play_games_eyecatch_adopted_9e4e5900ea.jpg"
+    },
+    {
+      "site_id": "ledge-ai",
+      "site_name": "Ledge.ai（AIニュース）",
+      "title": "Google、音楽生成AI「Lyria 4」発表 最長5分の楽曲を生成、Flow Musicでは鼻歌も入力にのサムネイル画像",
+      "url": "https://ledge.ai/articles/google_lyria_4_music_generation",
+      "first_seen": "2026-12-20T08:55:21+00:00",
+      "image": "https://storage.googleapis.com/ledge-ai-prd-public-bucket/media/google_lyria_4_eyecatch_956ea07be9/google_lyria_4_eyecatch_956ea07be9.jpg"
+    },
     {
       "site_id": "ledge-ai",
       "site_name": "Ledge.ai（AIニュース）",
@@ -1134,22 +1158,6 @@
       "image": "https://storage.googleapis.com/ledge-ai-prd-public-bucket/media/ead576f1_5dbe_4833_bb80_cda81d39ff4c_6155ee7b7b/ead576f1_5dbe_4833_bb80_cda81d39ff4c_6155ee7b7b.jpg"
     },
     {
-      "site_id": "ledge-ai",
-      "site_name": "Ledge.ai（AIニュース）",
-      "title": "破産手続き中のCharacter.AIの落札先が決定 米司法長官42人が売却案に異議、運営会社は18歳未満のアカウントと関連データを移転対象外にのサムネイル画像",
-      "url": "https://ledge.ai/articles/character_ai_asset_sale_chat_privacy",
-      "first_seen": "2026-12-06T11:15:01+00:00",
-      "image": "https://storage.googleapis.com/ledge-ai-prd-public-bucket/media/3f64bd4f_d9df_42b7_b913_3abbc1cd6a95_2f36d4ffa5/3f64bd4f_d9df_42b7_b913_3abbc1cd6a95_2f36d4ffa5.jpg"
-    },
-    {
-      "site_id": "ledge-ai",
-      "site_name": "Ledge.ai（AIニュース）",
-      "title": "日経「星新一賞」が第14回で終了、役割を一定程度果たした 2013年の創設時から「人間以外（AI等）の作品も応募できる」としていたのサムネイル画像",
-      "url": "https://ledge.ai/articles/nikkei_hoshi_shinichi_award_ends",
-      "first_seen": "2026-12-06T11:15:01+00:00",
-      "image": "https://storage.googleapis.com/ledge-ai-prd-public-bucket/media/main_bg_v14_da6a29764f/main_bg_v14_da6a29764f.jpg"
-    },
-    {
       "site_id": "cjnavi",
       "site_name": "シティ情報ふくしま（新着記事）",
       "title": "イベント 郡山市「ビッグパレットふくしま」に100ブース以上集まる大規模マルシェ Fan Fan Festival そらのまちマルシェ 2026年12月12日（土）・13日（日）",
@@ -1180,14 +1188,6 @@
       "url": "https://www.cjnavi.co.jp/event/20261205sports-firebonds/",
       "first_seen": "2026-12-05T11:23:19+00:00",
       "image": "https://www.cjnavi.co.jp/assets/uploads/2026/11/1b12ccdfd35a66496552adb5107f3cf6-350x263.jpg"
-    },
-    {
-      "site_id": "ledge-ai",
-      "site_name": "Ledge.ai（AIニュース）",
-      "title": "Google DeepMind、細胞の薬剤応答を予測する「CellGemma」を公開 甲状腺がん細胞でCAR-Tの作用を高める候補を特定のサムネイル画像",
-      "url": "https://ledge.ai/articles/google_deepmind_cellgemma",
-      "first_seen": "2026-12-05T11:23:19+00:00",
-      "image": "https://storage.googleapis.com/ledge-ai-prd-public-bucket/media/Cell_Gemma_V2_width_1200_format_webp_1946aeb492/Cell_Gemma_V2_width_1200_format_webp_1946aeb492.webp"
     },
     {
       "site_id": "cjnavi",
