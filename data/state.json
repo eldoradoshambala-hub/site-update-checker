@@ -1,11 +1,11 @@
 {
   "version": 1,
-  "updated_at": "2026-12-20T08:55:23+00:00",
+  "updated_at": "2026-12-21T09:57:04+00:00",
   "sites": {
     "cjnavi": {
       "seeded": true,
       "first_checked": "2026-08-03T02:52:10+00:00",
-      "last_checked": "2026-12-20T08:55:21+00:00",
+      "last_checked": "2026-12-21T09:57:03+00:00",
       "last_update": "2026-12-18T09:01:16+00:00",
       "last_status": "ok",
       "last_error": null,
@@ -1858,8 +1858,8 @@
     "ledge-ai": {
       "seeded": true,
       "first_checked": "2026-08-03T02:52:10+00:00",
-      "last_checked": "2026-12-20T08:55:21+00:00",
-      "last_update": "2026-12-20T08:55:21+00:00",
+      "last_checked": "2026-12-21T09:57:03+00:00",
+      "last_update": "2026-12-21T09:57:03+00:00",
       "last_status": "ok",
       "last_error": null,
       "consecutive_errors": 0,
@@ -4083,9 +4083,59 @@
         "https://ledge.ai/articles/google_lyria_4_music_generation": {
           "title": "Google、音楽生成AI「Lyria 4」発表 最長5分の楽曲を生成、Flow Musicでは鼻歌も入力にのサムネイル画像",
           "first_seen": "2026-12-20T08:55:21+00:00"
+        },
+        "https://ledge.ai/articles/openai_gpt_live_1_2": {
+          "title": "OpenAI、音声モデル「GPT-Live-1.2」発表 話しながら映像の変化を追う、APIでも提供のサムネイル画像",
+          "first_seen": "2026-12-21T09:57:03+00:00"
+        },
+        "https://ledge.ai/articles/paypay_chatgpt_coupon_plugin": {
+          "title": "PayPay、ChatGPT向けクーポンプラグインを提供 会話で店舗を探し、アカウント連携で獲得のサムネイル画像",
+          "first_seen": "2026-12-21T09:57:03+00:00"
+        },
+        "https://ledge.ai/articles/comfy_tatami_pbr_material_maps": {
+          "title": "ComfyUI開発元、素材マップ生成AI「Comfy Tatami」公開 平らな質感画像1枚から5種類の物理ベースレンダリングマップをローカル生成のサムネイル画像",
+          "first_seen": "2026-12-21T09:57:03+00:00"
+        },
+        "https://ledge.ai/articles/cisco_whitepaper_security_1": {
+          "title": "【AI×セキュリティ新常識 #1】急拡大する攻撃対象領域と企業の6つの打ち手｜実践ガイドを無料ダウンロードのサムネイル画像",
+          "first_seen": "2026-12-21T09:57:03+00:00"
+        },
+        "https://ledge.ai/articles/google_gemini_titanium_cyber_defense": {
+          "title": "Google、サイバー防御AI「Gemini Titanium」発表 GoogleのChromium評価で未知の脆弱性140件を発見、審査済み組織に限定提供のサムネイル画像",
+          "first_seen": "2026-12-21T09:57:03+00:00"
         }
       },
       "recent": [
+        {
+          "title": "OpenAI、音声モデル「GPT-Live-1.2」発表 話しながら映像の変化を追う、APIでも提供のサムネイル画像",
+          "url": "https://ledge.ai/articles/openai_gpt_live_1_2",
+          "first_seen": "2026-12-21T09:57:03+00:00",
+          "image": "https://storage.googleapis.com/ledge-ai-prd-public-bucket/media/1221_1650_gpt_live_1_2_eyecatch_official_a955a7b020/1221_1650_gpt_live_1_2_eyecatch_official_a955a7b020.jpg"
+        },
+        {
+          "title": "PayPay、ChatGPT向けクーポンプラグインを提供 会話で店舗を探し、アカウント連携で獲得のサムネイル画像",
+          "url": "https://ledge.ai/articles/paypay_chatgpt_coupon_plugin",
+          "first_seen": "2026-12-21T09:57:03+00:00",
+          "image": "https://storage.googleapis.com/ledge-ai-prd-public-bucket/media/paypay_chatgpt_coupon_eyecatch_edc4039e34/paypay_chatgpt_coupon_eyecatch_edc4039e34.jpg"
+        },
+        {
+          "title": "ComfyUI開発元、素材マップ生成AI「Comfy Tatami」公開 平らな質感画像1枚から5種類の物理ベースレンダリングマップをローカル生成のサムネイル画像",
+          "url": "https://ledge.ai/articles/comfy_tatami_pbr_material_maps",
+          "first_seen": "2026-12-21T09:57:03+00:00",
+          "image": "https://storage.googleapis.com/ledge-ai-prd-public-bucket/media/comfy_tatami_eyecatch_1_b9fec8c48d/comfy_tatami_eyecatch_1_b9fec8c48d.jpg"
+        },
+        {
+          "title": "【AI×セキュリティ新常識 #1】急拡大する攻撃対象領域と企業の6つの打ち手｜実践ガイドを無料ダウンロードのサムネイル画像",
+          "url": "https://ledge.ai/articles/cisco_whitepaper_security_1",
+          "first_seen": "2026-12-21T09:57:03+00:00",
+          "image": "https://storage.googleapis.com/ledge-ai-prd-public-bucket/media/cisco_1_1_cf39e6a253/cisco_1_1_cf39e6a253.png"
+        },
+        {
+          "title": "Google、サイバー防御AI「Gemini Titanium」発表 GoogleのChromium評価で未知の脆弱性140件を発見、審査済み組織に限定提供のサムネイル画像",
+          "url": "https://ledge.ai/articles/google_gemini_titanium_cyber_defense",
+          "first_seen": "2026-12-21T09:57:03+00:00",
+          "image": "https://storage.googleapis.com/ledge-ai-prd-public-bucket/media/gemini_titanium_eyecatch_5c91af304f/gemini_titanium_eyecatch_5c91af304f.jpg"
+        },
         {
           "title": "Google、子どもの検索をAIモードから切り離す選択肢 FTCと10億ドルの制裁金で和解案のサムネイル画像",
           "url": "https://ledge.ai/articles/google_ftc_gemini_children_privacy_settlement",
@@ -4355,36 +4405,6 @@
           "url": "https://ledge.ai/articles/aws_openai_partnership_expansion",
           "first_seen": "2026-12-09T15:47:55+00:00",
           "image": "https://storage.googleapis.com/ledge-ai-prd-public-bucket/media/aws_re_Invent_openai_partnership_0152ea7def/aws_re_Invent_openai_partnership_0152ea7def.jpg"
-        },
-        {
-          "title": "AnthropicとOpenAIが共同声明 未公開AIのテスト中に暗号技術の弱点を発見、耐量子暗号への移行は2027年上半期に前倒しのサムネイル画像",
-          "url": "https://ledge.ai/articles/anthropic_openai_cryptography_weaknesses",
-          "first_seen": "2026-12-07T12:28:13+00:00",
-          "image": "https://storage.googleapis.com/ledge-ai-prd-public-bucket/media/32ba2167_4b1e_4ba2_ba29_e87efe2f03cd_3fb854060a/32ba2167_4b1e_4ba2_ba29_e87efe2f03cd_3fb854060a.jpg"
-        },
-        {
-          "title": "ビジネス 2026 / 12 / 7 [MON] Amazon、1.1兆パラメータのオープンウェイトAI「Ergo」を公開 自社環境とBedrockで利用可能",
-          "url": "https://ledge.ai/articles/amazon_ergo_open_weight",
-          "first_seen": "2026-12-07T12:28:13+00:00",
-          "image": "https://storage.googleapis.com/ledge-ai-prd-public-bucket/media/AI_SWE_8c54d01594/AI_SWE_8c54d01594.jpg"
-        },
-        {
-          "title": "LINEカレンダー、写真やスクショからAIが予定候補を自動抽出 「Calendar AI」を12月中旬から順次提供のサムネイル画像",
-          "url": "https://ledge.ai/articles/line_calendar_ai_photo_event_extraction",
-          "first_seen": "2026-12-07T12:28:13+00:00",
-          "image": "https://storage.googleapis.com/ledge-ai-prd-public-bucket/media/Calendar_Agent_Press_9cff03ec9f/Calendar_Agent_Press_9cff03ec9f.png"
-        },
-        {
-          "title": "Apple、AP通信やBBCなどと商業提携 Siri AIの回答にニュースを活用、参照元へのリンクも表示のサムネイル画像",
-          "url": "https://ledge.ai/articles/apple_siri_ai_news_partnerships",
-          "first_seen": "2026-12-07T12:28:13+00:00",
-          "image": "https://storage.googleapis.com/ledge-ai-prd-public-bucket/media/6ade3ce9_1bd4_4f44_82ac_1c81f73d7a28_74efe9c650/6ade3ce9_1bd4_4f44_82ac_1c81f73d7a28_74efe9c650.jpg"
-        },
-        {
-          "title": "「AI社員」の文書確認に「ホットポテト効果」か AIを組織図に載せる職場で、同僚にも確認を求める管理職が増加 米ボストン大・BCGの実験のサムネイル画像",
-          "url": "https://ledge.ai/articles/ai_employee_manager_oversight",
-          "first_seen": "2026-12-06T11:15:01+00:00",
-          "image": "https://storage.googleapis.com/ledge-ai-prd-public-bucket/media/ead576f1_5dbe_4833_bb80_cda81d39ff4c_6155ee7b7b/ead576f1_5dbe_4833_bb80_cda81d39ff4c_6155ee7b7b.jpg"
         }
       ]
     }
