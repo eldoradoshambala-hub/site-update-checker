@@ -1,15 +1,15 @@
 {
   "version": 1,
-  "updated_at": "2026-12-21T09:57:04+00:00",
+  "updated_at": "2026-12-22T09:45:17+00:00",
   "sites": {
     "cjnavi": {
       "seeded": true,
       "first_checked": "2026-08-03T02:52:10+00:00",
-      "last_checked": "2026-12-21T09:57:03+00:00",
+      "last_checked": "2026-12-22T09:44:13+00:00",
       "last_update": "2026-12-18T09:01:16+00:00",
-      "last_status": "ok",
-      "last_error": null,
-      "consecutive_errors": 0,
+      "last_status": "error",
+      "last_error": "タイムアウト（20秒）",
+      "consecutive_errors": 1,
       "known": {
         "https://www.cjnavi.co.jp/event/20260803yanaizu-mitamamatsuri/": {
           "title": "イベント 会津柳津町の伝統行事。只見川河畔で約7,500発の花火が打ち上がる 第89回 会津柳津 霊まつり流灯花火大会 2026年8月10日（月）",
@@ -1858,8 +1858,8 @@
     "ledge-ai": {
       "seeded": true,
       "first_checked": "2026-08-03T02:52:10+00:00",
-      "last_checked": "2026-12-21T09:57:03+00:00",
-      "last_update": "2026-12-21T09:57:03+00:00",
+      "last_checked": "2026-12-22T09:44:13+00:00",
+      "last_update": "2026-12-22T09:44:13+00:00",
       "last_status": "ok",
       "last_error": null,
       "consecutive_errors": 0,
@@ -4103,9 +4103,49 @@
         "https://ledge.ai/articles/google_gemini_titanium_cyber_defense": {
           "title": "Google、サイバー防御AI「Gemini Titanium」発表 GoogleのChromium評価で未知の脆弱性140件を発見、審査済み組織に限定提供のサムネイル画像",
           "first_seen": "2026-12-21T09:57:03+00:00"
+        },
+        "https://ledge.ai/articles/meta_muse_interests_connector_glimmer_1_5": {
+          "title": "Meta、Museとの会話から好みを要約し広告に活用へ 端末で動く「Glimmer 1.5」も公開のサムネイル画像",
+          "first_seen": "2026-12-22T09:44:13+00:00"
+        },
+        "https://ledge.ai/articles/google_gemini_helium": {
+          "title": "Google、「Gemini Helium」発表 API単価は据え置き、外部評価で前モデルと同じスコアを約37％低いコストでのサムネイル画像",
+          "first_seen": "2026-12-22T09:44:13+00:00"
+        },
+        "https://ledge.ai/articles/cisco_whitepaper_security_2": {
+          "title": "【AI×セキュリティ新常識 #2】AIエージェントに業務を任せる「3つの技術要件」｜実践ガイドを無料ダウンロードのサムネイル画像",
+          "first_seen": "2026-12-22T09:44:13+00:00"
+        },
+        "https://ledge.ai/articles/noetra_frontia_llm_noncommercial": {
+          "title": "Noetra、国産LLMを2種開発 国内の法人・団体に学習済みの重みを非商用限定で無償提供のサムネイル画像",
+          "first_seen": "2026-12-22T09:44:13+00:00"
         }
       },
       "recent": [
+        {
+          "title": "Meta、Museとの会話から好みを要約し広告に活用へ 端末で動く「Glimmer 1.5」も公開のサムネイル画像",
+          "url": "https://ledge.ai/articles/meta_muse_interests_connector_glimmer_1_5",
+          "first_seen": "2026-12-22T09:44:13+00:00",
+          "image": "https://storage.googleapis.com/ledge-ai-prd-public-bucket/media/meta_muse_x_header_eyecatch_04f37c06bb/meta_muse_x_header_eyecatch_04f37c06bb.jpg"
+        },
+        {
+          "title": "Google、「Gemini Helium」発表 API単価は据え置き、外部評価で前モデルと同じスコアを約37％低いコストでのサムネイル画像",
+          "url": "https://ledge.ai/articles/google_gemini_helium",
+          "first_seen": "2026-12-22T09:44:13+00:00",
+          "image": "https://storage.googleapis.com/ledge-ai-prd-public-bucket/media/1222_0950_gemini_helium_official_cover_4f2dc419b2/1222_0950_gemini_helium_official_cover_4f2dc419b2.jpg"
+        },
+        {
+          "title": "【AI×セキュリティ新常識 #2】AIエージェントに業務を任せる「3つの技術要件」｜実践ガイドを無料ダウンロードのサムネイル画像",
+          "url": "https://ledge.ai/articles/cisco_whitepaper_security_2",
+          "first_seen": "2026-12-22T09:44:13+00:00",
+          "image": "https://storage.googleapis.com/ledge-ai-prd-public-bucket/media/cisco_2_1_9754bfe892/cisco_2_1_9754bfe892.png"
+        },
+        {
+          "title": "Noetra、国産LLMを2種開発 国内の法人・団体に学習済みの重みを非商用限定で無償提供のサムネイル画像",
+          "url": "https://ledge.ai/articles/noetra_frontia_llm_noncommercial",
+          "first_seen": "2026-12-22T09:44:13+00:00",
+          "image": "https://storage.googleapis.com/ledge-ai-prd-public-bucket/media/noetra_logo_eyecatch_bbd4f7d846/noetra_logo_eyecatch_bbd4f7d846.jpg"
+        },
         {
           "title": "OpenAI、音声モデル「GPT-Live-1.2」発表 話しながら映像の変化を追う、APIでも提供のサムネイル画像",
           "url": "https://ledge.ai/articles/openai_gpt_live_1_2",
@@ -4381,30 +4421,6 @@
           "url": "https://ledge.ai/articles/fujitsu_photon_35b_a3b",
           "first_seen": "2026-12-09T15:47:55+00:00",
           "image": "https://storage.googleapis.com/ledge-ai-prd-public-bucket/media/photon_37cc5b2061/photon_37cc5b2061.jpg"
-        },
-        {
-          "title": "仏Mistral、正面衝突時の車体変形を予測するAI基盤モデル「Crashtral」を発表 Stellantisが自社データで評価のサムネイル画像",
-          "url": "https://ledge.ai/articles/mistral_crashtral_vehicle_crash_simulation",
-          "first_seen": "2026-12-09T15:47:55+00:00",
-          "image": "https://storage.googleapis.com/ledge-ai-prd-public-bucket/media/mistral_crash_dynamics_951870b31a/mistral_crash_dynamics_951870b31a.jpg"
-        },
-        {
-          "title": "YouTube、完全AI生成曲を音楽サブスクの収益分配から除外へ 歌声のAI模倣を検出し、本人が削除申請できるツールを順次提供のサムネイル画像",
-          "url": "https://ledge.ai/articles/youtube_ai_music_subscription_payouts",
-          "first_seen": "2026-12-09T15:47:55+00:00",
-          "image": "https://storage.googleapis.com/ledge-ai-prd-public-bucket/media/youtube_protecting_and_rewarding_artists_as_AI_changes_music_f2c2aa0b5f/youtube_protecting_and_rewarding_artists_as_AI_changes_music_f2c2aa0b5f.jpg"
-        },
-        {
-          "title": "法人向けChatGPTで高度な推論モデルの利用伸びる 1人あたりの週間リクエストが約7カ月で3.5倍 OpenAI調査のサムネイル画像",
-          "url": "https://ledge.ai/articles/openai_business_reasoning_model_usage",
-          "first_seen": "2026-12-09T15:47:55+00:00",
-          "image": "https://storage.googleapis.com/ledge-ai-prd-public-bucket/media/openai_reasoning_eyecatch_c_office_6e62df0f8a/openai_reasoning_eyecatch_c_office_6e62df0f8a.webp"
-        },
-        {
-          "title": "AWSとOpenAIが提携拡大 両社のFDEが顧客とAIの本番導入を進める、Bedrockで「GPT-6 Cyber」も提供のサムネイル画像",
-          "url": "https://ledge.ai/articles/aws_openai_partnership_expansion",
-          "first_seen": "2026-12-09T15:47:55+00:00",
-          "image": "https://storage.googleapis.com/ledge-ai-prd-public-bucket/media/aws_re_Invent_openai_partnership_0152ea7def/aws_re_Invent_openai_partnership_0152ea7def.jpg"
         }
       ]
     }
