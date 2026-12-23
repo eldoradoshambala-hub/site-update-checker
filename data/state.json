@@ -1,15 +1,15 @@
 {
   "version": 1,
-  "updated_at": "2026-12-22T09:45:17+00:00",
+  "updated_at": "2026-12-23T09:25:46+00:00",
   "sites": {
     "cjnavi": {
       "seeded": true,
       "first_checked": "2026-08-03T02:52:10+00:00",
-      "last_checked": "2026-12-22T09:44:13+00:00",
-      "last_update": "2026-12-18T09:01:16+00:00",
-      "last_status": "error",
-      "last_error": "タイムアウト（20秒）",
-      "consecutive_errors": 1,
+      "last_checked": "2026-12-23T09:25:45+00:00",
+      "last_update": "2026-12-23T09:25:45+00:00",
+      "last_status": "ok",
+      "last_error": null,
+      "consecutive_errors": 0,
       "known": {
         "https://www.cjnavi.co.jp/event/20260803yanaizu-mitamamatsuri/": {
           "title": "イベント 会津柳津町の伝統行事。只見川河畔で約7,500発の花火が打ち上がる 第89回 会津柳津 霊まつり流灯花火大会 2026年8月10日（月）",
@@ -1550,9 +1550,89 @@
         "https://www.cjnavi.co.jp/life/20261217fukushimanoima117/": {
           "title": "ライフ AD 【福島県避難者生活支援課】地域情報紙『ふくしまの今が分かる新聞』第117… ふくしまの今が分かる新聞 vol.117",
           "first_seen": "2026-12-18T09:01:16+00:00"
+        },
+        "https://www.cjnavi.co.jp/gourmet/20261223fukushima-hitori-cafe/": {
+          "title": "グルメ 【福島県】福島市・郡山市・会津若松市の1人でも楽しめるカフェ3選 慌ただしい年末年始こそ自分時間を大切に。今回はホットサンドやコーヒー、フルーツサンドな...",
+          "first_seen": "2026-12-23T09:25:45+00:00"
+        },
+        "https://www.cjnavi.co.jp/special/20261225seijinshiki-satsuei/": {
+          "title": "スペシャル 2027年も撮影会を開催！福島市・郡山市の式典当日に、二十歳の皆さんを撮… CJ Monmo二十歳の笑顔撮影会 2027年1月10日（日）",
+          "first_seen": "2026-12-23T09:25:45+00:00"
+        },
+        "https://www.cjnavi.co.jp/special/20261225readers-gifts/": {
+          "title": "スペシャル 『CJ Monmo』2027年1月号を読んで、読者プレゼントに応募しよう！ 福島県のタウン情報誌『CJ Monmo』2027年1月号を読んで以下のアンケートに答えると、抽選で豪...",
+          "first_seen": "2026-12-23T09:25:45+00:00"
+        },
+        "https://www.cjnavi.co.jp/gourmet/20261222gakuseihenshuubu/": {
+          "title": "グルメ 【学生編集部の福島のここに行きたい！】福島市の洋菓子店でときめく焼き… 第32回「ときめく焼き菓子」",
+          "first_seen": "2026-12-23T09:25:45+00:00"
+        },
+        "https://www.cjnavi.co.jp/trip/20261221hitori-spot-lunch/": {
+          "title": "おでかけ 【福島県】喜多方市・いわき市・浪江町で1人でも楽しめる話題のスポット＆… 喜多方市・いわき市・浪江町で話題のスポットを紹介。1人でふらっと訪れても、店主の方との会...",
+          "first_seen": "2026-12-23T09:25:45+00:00"
+        },
+        "https://www.cjnavi.co.jp/gourmet/20261220fukushima-ramen13/": {
+          "title": "グルメ 蜂蜜とレモンが演ずる圧巻の二人芝居！福島市『自家製麺 しげ』の先鋭的な… 第13回「自家製麺 しげ」",
+          "first_seen": "2026-12-23T09:25:45+00:00"
+        },
+        "https://www.cjnavi.co.jp/life/20261218kotobuki-kensetsu-calendar/": {
+          "title": "ライフ AD 毎年人気の福島市『寿建設』の卓上カレンダー「重機の旅」シリーズ2027年… 『寿建設』卓上カレンダー「重機の旅」2027年版",
+          "first_seen": "2026-12-23T09:25:45+00:00"
+        },
+        "https://www.cjnavi.co.jp/event/20261213atsukashi-bigtree/": {
+          "title": "イベント 国見町のシンボル「あつかし山」がビッグツリーに大変身 あつかし山ビッグツリー 2026年12月20日（日）～2027年1月3日（日）",
+          "first_seen": "2026-12-23T09:25:45+00:00"
         }
       },
       "recent": [
+        {
+          "title": "グルメ 【福島県】福島市・郡山市・会津若松市の1人でも楽しめるカフェ3選 慌ただしい年末年始こそ自分時間を大切に。今回はホットサンドやコーヒー、フルーツサンドな...",
+          "url": "https://www.cjnavi.co.jp/gourmet/20261223fukushima-hitori-cafe/",
+          "first_seen": "2026-12-23T09:25:45+00:00",
+          "image": "https://www.cjnavi.co.jp/assets/uploads/2026/12/baaf0a8f6e28bccb132851bbd0e1be5a-350x263.jpg"
+        },
+        {
+          "title": "スペシャル 2027年も撮影会を開催！福島市・郡山市の式典当日に、二十歳の皆さんを撮… CJ Monmo二十歳の笑顔撮影会 2027年1月10日（日）",
+          "url": "https://www.cjnavi.co.jp/special/20261225seijinshiki-satsuei/",
+          "first_seen": "2026-12-23T09:25:45+00:00",
+          "image": "https://www.cjnavi.co.jp/assets/uploads/2026/12/b5a4294d1454b84dd371428ea49e18a5-350x263.jpg"
+        },
+        {
+          "title": "スペシャル 『CJ Monmo』2027年1月号を読んで、読者プレゼントに応募しよう！ 福島県のタウン情報誌『CJ Monmo』2027年1月号を読んで以下のアンケートに答えると、抽選で豪...",
+          "url": "https://www.cjnavi.co.jp/special/20261225readers-gifts/",
+          "first_seen": "2026-12-23T09:25:45+00:00",
+          "image": "https://www.cjnavi.co.jp/assets/uploads/2026/12/6b4d47b33daa382239ef0dbe122568a6-350x263.jpg"
+        },
+        {
+          "title": "グルメ 【学生編集部の福島のここに行きたい！】福島市の洋菓子店でときめく焼き… 第32回「ときめく焼き菓子」",
+          "url": "https://www.cjnavi.co.jp/gourmet/20261222gakuseihenshuubu/",
+          "first_seen": "2026-12-23T09:25:45+00:00",
+          "image": "https://www.cjnavi.co.jp/assets/uploads/2026/12/52a6457b887347a6841aa985ab17ea26-350x263.jpg"
+        },
+        {
+          "title": "おでかけ 【福島県】喜多方市・いわき市・浪江町で1人でも楽しめる話題のスポット＆… 喜多方市・いわき市・浪江町で話題のスポットを紹介。1人でふらっと訪れても、店主の方との会...",
+          "url": "https://www.cjnavi.co.jp/trip/20261221hitori-spot-lunch/",
+          "first_seen": "2026-12-23T09:25:45+00:00",
+          "image": "https://www.cjnavi.co.jp/assets/uploads/2026/12/1f9e615421ab57ec9f8d202ed6f0c3ba-350x263.jpg"
+        },
+        {
+          "title": "グルメ 蜂蜜とレモンが演ずる圧巻の二人芝居！福島市『自家製麺 しげ』の先鋭的な… 第13回「自家製麺 しげ」",
+          "url": "https://www.cjnavi.co.jp/gourmet/20261220fukushima-ramen13/",
+          "first_seen": "2026-12-23T09:25:45+00:00",
+          "image": "https://www.cjnavi.co.jp/assets/uploads/2026/12/7d20c0f62b7ea3b7617823e09e405c99-350x263.jpg"
+        },
+        {
+          "title": "ライフ AD 毎年人気の福島市『寿建設』の卓上カレンダー「重機の旅」シリーズ2027年… 『寿建設』卓上カレンダー「重機の旅」2027年版",
+          "url": "https://www.cjnavi.co.jp/life/20261218kotobuki-kensetsu-calendar/",
+          "first_seen": "2026-12-23T09:25:45+00:00",
+          "image": "https://www.cjnavi.co.jp/assets/uploads/2026/12/dd4af0602f659f956d4c449207ffe270-350x263.jpg"
+        },
+        {
+          "title": "イベント 国見町のシンボル「あつかし山」がビッグツリーに大変身 あつかし山ビッグツリー 2026年12月20日（日）～2027年1月3日（日）",
+          "url": "https://www.cjnavi.co.jp/event/20261213atsukashi-bigtree/",
+          "first_seen": "2026-12-23T09:25:45+00:00",
+          "image": "https://www.cjnavi.co.jp/assets/uploads/2026/12/576f484ff31e07d001439922bea334b2-350x263.jpg"
+        },
         {
           "title": "ライフ AD 【福島県避難者生活支援課】地域情報紙『ふくしまの今が分かる新聞』第117… ふくしまの今が分かる新聞 vol.117",
           "url": "https://www.cjnavi.co.jp/life/20261217fukushimanoima117/",
@@ -1804,62 +1884,14 @@
           "url": "https://www.cjnavi.co.jp/special/20261125cjmonmo-65/",
           "first_seen": "2026-11-25T11:56:56+00:00",
           "image": "https://www.cjnavi.co.jp/assets/uploads/2026/11/00ff760192e703a823ae59029bd29f2b-350x263.jpg"
-        },
-        {
-          "title": "グルメ AD 『フルーツピークス』のクリスマスケーキ2026！旬のフルーツを贅沢に使っ… フルーツピークス 福島南バイパス店・福島西店",
-          "url": "https://www.cjnavi.co.jp/gourmet/20261125fruitspeaks/",
-          "first_seen": "2026-11-25T11:56:56+00:00",
-          "image": "https://www.cjnavi.co.jp/assets/uploads/2026/10/638fd564b202e3fa10788325f5fd2129-350x263.jpg"
-        },
-        {
-          "title": "グルメ AD 【新店スペシャル2026】パンに合うハンバーグを楽しむ、欲張りランチはい… パンとエスプレッソと小峰城",
-          "url": "https://www.cjnavi.co.jp/gourmet/20261125pantoespresso/",
-          "first_seen": "2026-11-25T11:56:56+00:00",
-          "image": "https://www.cjnavi.co.jp/assets/uploads/2026/11/706f0ee5e9ff404ecd9c1b3471e8a80b-350x263.jpg"
-        },
-        {
-          "title": "ライフ AD 【新店スペシャル2026】髪も心も満たされる癒やしのプライベートサロン 美容室 ReaNoa（レアノア）",
-          "url": "https://www.cjnavi.co.jp/life/20261125reanoa/",
-          "first_seen": "2026-11-25T11:56:56+00:00",
-          "image": "https://www.cjnavi.co.jp/assets/uploads/2026/11/e39562e81c84fcddf74ab8c485853d2d-350x263.jpg"
-        },
-        {
-          "title": "グルメ AD 【クリスマス2026】福島市・郡山市のおすすめスイーツセレクション3選 2026年も個性豊かなスイーツが勢ぞろい。家族や友人、大切な人と過ごすクリスマスを彩る、自...",
-          "url": "https://www.cjnavi.co.jp/gourmet/20261125christmas-fukushima/",
-          "first_seen": "2026-11-25T11:56:56+00:00",
-          "image": "https://www.cjnavi.co.jp/assets/uploads/2026/11/edce6abff7982c9cd581b0f12ef0950e-350x263.jpg"
-        },
-        {
-          "title": "グルメ AD 【クリスマス2026】福島市『SaKU LE paIN（さく・ら・ぱん）』のシュトー… 【福島市】SaKU LE paIN（さく・ら・ぱん）",
-          "url": "https://www.cjnavi.co.jp/gourmet/20261125saku-le-pain/",
-          "first_seen": "2026-11-25T11:56:56+00:00",
-          "image": "https://www.cjnavi.co.jp/assets/uploads/2019/11/e4c6632622abeb374da6e959c82415f5-350x263.jpg"
-        },
-        {
-          "title": "グルメ AD 【クリスマス2026】福島市『PEACHMAN CAFE』のキャンディーアップル 【福島市】フルーツファームカトウ PEACHMAN CAFE（ピーチマンカフェ）",
-          "url": "https://www.cjnavi.co.jp/gourmet/20261125peachman-cafe/",
-          "first_seen": "2026-11-25T11:56:56+00:00",
-          "image": "https://www.cjnavi.co.jp/assets/uploads/2026/11/d071572fff6a02c6fb75a21f94aac8ac-350x263.jpg"
-        },
-        {
-          "title": "グルメ AD 【クリスマス2026】郡山市『BuonoBuono』のオリジナルシュトーレン 【郡山市】パン工房 BuonoBuono（ブォーノブォーノ） 安積店",
-          "url": "https://www.cjnavi.co.jp/gourmet/20261125buono-buono/",
-          "first_seen": "2026-11-25T11:56:56+00:00",
-          "image": "https://www.cjnavi.co.jp/assets/uploads/2026/11/abe8ce72550b64673b8dc2cb143b3271-350x263.jpg"
-        },
-        {
-          "title": "ライフ AD 【2026歳末セール＆キャンペーン】福島市のお得なセール＆キャンペーン情… 2026年の年末はお得にお買い物できる絶好のチャンス！この冬おすすめのあったか寝具や、愛犬...",
-          "url": "https://www.cjnavi.co.jp/life/20261125sail-campaign/",
-          "first_seen": "2026-11-25T11:56:56+00:00",
-          "image": "https://www.cjnavi.co.jp/assets/uploads/2026/11/e149ca1b6badc5a5cff26398ea20c609-350x263.jpg"
         }
       ]
     },
     "ledge-ai": {
       "seeded": true,
       "first_checked": "2026-08-03T02:52:10+00:00",
-      "last_checked": "2026-12-22T09:44:13+00:00",
-      "last_update": "2026-12-22T09:44:13+00:00",
+      "last_checked": "2026-12-23T09:25:45+00:00",
+      "last_update": "2026-12-23T09:25:45+00:00",
       "last_status": "ok",
       "last_error": null,
       "consecutive_errors": 0,
@@ -4119,9 +4151,59 @@
         "https://ledge.ai/articles/noetra_frontia_llm_noncommercial": {
           "title": "Noetra、国産LLMを2種開発 国内の法人・団体に学習済みの重みを非商用限定で無償提供のサムネイル画像",
           "first_seen": "2026-12-22T09:44:13+00:00"
+        },
+        "https://ledge.ai/articles/anthropic_claude_research_restrictions": {
+          "title": "Anthropic、次期「Claude Opus」でLLMの事前学習に関する研究支援を制限へ 社内モデルは対象外、技術の集中を懸念する声ものサムネイル画像",
+          "first_seen": "2026-12-23T09:25:45+00:00"
+        },
+        "https://ledge.ai/articles/meta_muse_network": {
+          "title": "Meta、AIエージェント同士が予定調整・共同作業する「Muse Network」を日本でも提供開始 共有範囲は相手ごとに設定のサムネイル画像",
+          "first_seen": "2026-12-23T09:25:45+00:00"
+        },
+        "https://ledge.ai/articles/braze_digital_customer_experience_churn_survey_2026": {
+          "title": "デジタルの「ざんねんな顧客体験」、月1回以上が67.9％ 生成AIをよく使う人ほど「1年前よりイライラしやすくなった」と回答のサムネイル画像",
+          "first_seen": "2026-12-23T09:25:45+00:00"
+        },
+        "https://ledge.ai/articles/cofounder_autonomous_companies": {
+          "title": "AIエージェント7体に実市場で事業運営を任せた研究 12日間で売上96ドル、全7事業が赤字にのサムネイル画像",
+          "first_seen": "2026-12-23T09:25:45+00:00"
+        },
+        "https://ledge.ai/articles/cisco_whitepaper_security_3": {
+          "title": "【AI×セキュリティ新常識 #3】「ルールを作って満足」する企業の盲点：AIエージェントの責任は誰が負うのか｜実践ガイドを無料ダウンロードのサムネイル画像",
+          "first_seen": "2026-12-23T09:25:45+00:00"
         }
       },
       "recent": [
+        {
+          "title": "Anthropic、次期「Claude Opus」でLLMの事前学習に関する研究支援を制限へ 社内モデルは対象外、技術の集中を懸念する声ものサムネイル画像",
+          "url": "https://ledge.ai/articles/anthropic_claude_research_restrictions",
+          "first_seen": "2026-12-23T09:25:45+00:00",
+          "image": "https://storage.googleapis.com/ledge-ai-prd-public-bucket/media/anthropic_claude_research_restrictions_eyecatch_fd6b83ffc6/anthropic_claude_research_restrictions_eyecatch_fd6b83ffc6.jpg"
+        },
+        {
+          "title": "Meta、AIエージェント同士が予定調整・共同作業する「Muse Network」を日本でも提供開始 共有範囲は相手ごとに設定のサムネイル画像",
+          "url": "https://ledge.ai/articles/meta_muse_network",
+          "first_seen": "2026-12-23T09:25:45+00:00",
+          "image": "https://storage.googleapis.com/ledge-ai-prd-public-bucket/media/yourmuse_theirmuse_connected_480f56d7f6/yourmuse_theirmuse_connected_480f56d7f6.jpg"
+        },
+        {
+          "title": "デジタルの「ざんねんな顧客体験」、月1回以上が67.9％ 生成AIをよく使う人ほど「1年前よりイライラしやすくなった」と回答のサムネイル画像",
+          "url": "https://ledge.ai/articles/braze_digital_customer_experience_churn_survey_2026",
+          "first_seen": "2026-12-23T09:25:45+00:00",
+          "image": "https://storage.googleapis.com/ledge-ai-prd-public-bucket/media/braze_eyecatch_coupon_15off_fa7003a382/braze_eyecatch_coupon_15off_fa7003a382.jpg"
+        },
+        {
+          "title": "AIエージェント7体に実市場で事業運営を任せた研究 12日間で売上96ドル、全7事業が赤字にのサムネイル画像",
+          "url": "https://ledge.ai/articles/cofounder_autonomous_companies",
+          "first_seen": "2026-12-23T09:25:45+00:00",
+          "image": "https://storage.googleapis.com/ledge-ai-prd-public-bucket/media/cofounder_autonomous_companies_eyecatch_8465d124ee/cofounder_autonomous_companies_eyecatch_8465d124ee.jpg"
+        },
+        {
+          "title": "【AI×セキュリティ新常識 #3】「ルールを作って満足」する企業の盲点：AIエージェントの責任は誰が負うのか｜実践ガイドを無料ダウンロードのサムネイル画像",
+          "url": "https://ledge.ai/articles/cisco_whitepaper_security_3",
+          "first_seen": "2026-12-23T09:25:45+00:00",
+          "image": "https://storage.googleapis.com/ledge-ai-prd-public-bucket/media/cisco_3_1_df61648571/cisco_3_1_df61648571.png"
+        },
         {
           "title": "Meta、Museとの会話から好みを要約し広告に活用へ 端末で動く「Glimmer 1.5」も公開のサムネイル画像",
           "url": "https://ledge.ai/articles/meta_muse_interests_connector_glimmer_1_5",
@@ -4391,36 +4473,6 @@
           "url": "https://ledge.ai/articles/interoperable_context",
           "first_seen": "2026-12-10T17:32:35+00:00",
           "image": "https://storage.googleapis.com/ledge-ai-prd-public-bucket/media/Interoperable_Context_0f2820d05a/Interoperable_Context_0f2820d05a.jpg"
-        },
-        {
-          "title": "MiniMax、一般向け「M4」のサイバーセキュリティ能力を一部制限 研究機関向けに専用版のサムネイル画像",
-          "url": "https://ledge.ai/articles/minimax_m4_cyber_restrictions",
-          "first_seen": "2026-12-10T17:32:35+00:00",
-          "image": "https://storage.googleapis.com/ledge-ai-prd-public-bucket/media/videoframe_5100_93f9491659/videoframe_5100_93f9491659.jpg"
-        },
-        {
-          "title": "AnthropicのアモデイCEO、中国の参加と順守の検証を条件に世界的なAI開発の一時停止を支持 Microsoftは最先端AIの公開前政府評価の義務付けを提案のサムネイル画像",
-          "url": "https://ledge.ai/articles/anthropic_ai_pause_microsoft_safety_legislation",
-          "first_seen": "2026-12-10T17:32:35+00:00",
-          "image": "https://storage.googleapis.com/ledge-ai-prd-public-bucket/media/dario_at_nasdaq_stage_f82aa7776b/dario_at_nasdaq_stage_f82aa7776b.jpg"
-        },
-        {
-          "title": "AnthropicとOpenAIが見つけた弱点、楕円曲線暗号に関係か 米NSAは耐量子暗号への移行を勧告のサムネイル画像",
-          "url": "https://ledge.ai/articles/anthropic_openai_elliptic_curve_report",
-          "first_seen": "2026-12-09T15:47:55+00:00",
-          "image": "https://storage.googleapis.com/ledge-ai-prd-public-bucket/media/6e4c31d5_4278_413d_98bf_39488368880b_c61979f5b9/6e4c31d5_4278_413d_98bf_39488368880b_c61979f5b9.jpg"
-        },
-        {
-          "title": "学術＆研究 2026 / 12 / 9 [WED] オープンウェイトAIはクローズド型にどこまで迫ったか Kimiは約3カ月、Amazon Ergoは約6カ月前の水準",
-          "url": "https://ledge.ai/articles/open_weight_model_performance_gap",
-          "first_seen": "2026-12-09T15:47:55+00:00",
-          "image": "https://storage.googleapis.com/ledge-ai-prd-public-bucket/media/how_far_behind_are_openweight_models_048f888fe9/how_far_behind_are_openweight_models_048f888fe9.jpg"
-        },
-        {
-          "title": "ビジネス 2026 / 12 / 8 [TUE] 富士通、国産LLM「Kozuchi PHOTON 35B A3B」をフルスクラッチで開発 自社評価の26種中21種でGemma 4 26B A4Bを上回る",
-          "url": "https://ledge.ai/articles/fujitsu_photon_35b_a3b",
-          "first_seen": "2026-12-09T15:47:55+00:00",
-          "image": "https://storage.googleapis.com/ledge-ai-prd-public-bucket/media/photon_37cc5b2061/photon_37cc5b2061.jpg"
         }
       ]
     }
