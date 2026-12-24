@@ -1,11 +1,11 @@
 {
   "version": 1,
-  "updated_at": "2026-12-23T09:25:46+00:00",
+  "updated_at": "2026-12-24T09:42:30+00:00",
   "sites": {
     "cjnavi": {
       "seeded": true,
       "first_checked": "2026-08-03T02:52:10+00:00",
-      "last_checked": "2026-12-23T09:25:45+00:00",
+      "last_checked": "2026-12-24T09:42:29+00:00",
       "last_update": "2026-12-23T09:25:45+00:00",
       "last_status": "ok",
       "last_error": null,
@@ -1890,8 +1890,8 @@
     "ledge-ai": {
       "seeded": true,
       "first_checked": "2026-08-03T02:52:10+00:00",
-      "last_checked": "2026-12-23T09:25:45+00:00",
-      "last_update": "2026-12-23T09:25:45+00:00",
+      "last_checked": "2026-12-24T09:42:29+00:00",
+      "last_update": "2026-12-24T09:42:29+00:00",
       "last_status": "ok",
       "last_error": null,
       "consecutive_errors": 0,
@@ -4171,9 +4171,49 @@
         "https://ledge.ai/articles/cisco_whitepaper_security_3": {
           "title": "【AI×セキュリティ新常識 #3】「ルールを作って満足」する企業の盲点：AIエージェントの責任は誰が負うのか｜実践ガイドを無料ダウンロードのサムネイル画像",
           "first_seen": "2026-12-23T09:25:45+00:00"
+        },
+        "https://ledge.ai/articles/nec_hisol_dsol_hackathon_2026_report": {
+          "title": "AIが開発を担う時代、SIerの価値はどこにあるか 大手3社の合同ハッカソンで見えたことのサムネイル画像",
+          "first_seen": "2026-12-24T09:42:29+00:00"
+        },
+        "https://ledge.ai/articles/anthropic_claude_opus_sonnet_5_6": {
+          "title": "Anthropic、「Claude Opus 5.6」「Sonnet 5.6」を発表 価格据え置きでコーディング性能向上、無料プランにもSonnet 5.6を提供のサムネイル画像",
+          "first_seen": "2026-12-24T09:42:29+00:00"
+        },
+        "https://ledge.ai/articles/openai_voyager_gpt_ada": {
+          "title": "OpenAI、最先端AIの先行提供プログラム「Voyager」始動 第一弾は招待制「GPT-Ada」、別途サイバー特化「GPT-6.2 Cyber」も発表のサムネイル画像",
+          "first_seen": "2026-12-24T09:42:29+00:00"
+        },
+        "https://ledge.ai/articles/llm_starry_sky_spherical_harmonics": {
+          "title": "LLMの各層の内部表現から星座の構造を推定できる スタンフォード大など、天体名の共起に着目のサムネイル画像",
+          "first_seen": "2026-12-24T09:42:29+00:00"
         }
       },
       "recent": [
+        {
+          "title": "AIが開発を担う時代、SIerの価値はどこにあるか 大手3社の合同ハッカソンで見えたことのサムネイル画像",
+          "url": "https://ledge.ai/articles/nec_hisol_dsol_hackathon_2026_report",
+          "first_seen": "2026-12-24T09:42:29+00:00",
+          "image": "https://storage.googleapis.com/ledge-ai-prd-public-bucket/media/image1_ef680e6a84/image1_ef680e6a84.png"
+        },
+        {
+          "title": "Anthropic、「Claude Opus 5.6」「Sonnet 5.6」を発表 価格据え置きでコーディング性能向上、無料プランにもSonnet 5.6を提供のサムネイル画像",
+          "url": "https://ledge.ai/articles/anthropic_claude_opus_sonnet_5_6",
+          "first_seen": "2026-12-24T09:42:29+00:00",
+          "image": "https://storage.googleapis.com/ledge-ai-prd-public-bucket/media/claude_opus_sonnet_5_6_eyecatch_f30d6968d7/claude_opus_sonnet_5_6_eyecatch_f30d6968d7.jpg"
+        },
+        {
+          "title": "OpenAI、最先端AIの先行提供プログラム「Voyager」始動 第一弾は招待制「GPT-Ada」、別途サイバー特化「GPT-6.2 Cyber」も発表のサムネイル画像",
+          "url": "https://ledge.ai/articles/openai_voyager_gpt_ada",
+          "first_seen": "2026-12-24T09:42:29+00:00",
+          "image": "https://storage.googleapis.com/ledge-ai-prd-public-bucket/media/openai_voyager_gpt_ada_eyecatch_3ae7422b85/openai_voyager_gpt_ada_eyecatch_3ae7422b85.jpg"
+        },
+        {
+          "title": "LLMの各層の内部表現から星座の構造を推定できる スタンフォード大など、天体名の共起に着目のサムネイル画像",
+          "url": "https://ledge.ai/articles/llm_starry_sky_spherical_harmonics",
+          "first_seen": "2026-12-24T09:42:29+00:00",
+          "image": "https://storage.googleapis.com/ledge-ai-prd-public-bucket/media/llm_starry_sky_eyecatch_eve_sparkle_3fc392592b/llm_starry_sky_eyecatch_eve_sparkle_3fc392592b.jpg"
+        },
         {
           "title": "Anthropic、次期「Claude Opus」でLLMの事前学習に関する研究支援を制限へ 社内モデルは対象外、技術の集中を懸念する声ものサムネイル画像",
           "url": "https://ledge.ai/articles/anthropic_claude_research_restrictions",
@@ -4449,30 +4489,6 @@
           "url": "https://ledge.ai/articles/niantic_spatial_vega_physical_ai",
           "first_seen": "2026-12-11T18:54:26+00:00",
           "image": "https://storage.googleapis.com/ledge-ai-prd-public-bucket/media/7_2dc5cb1b0b/7_2dc5cb1b0b.jpg"
-        },
-        {
-          "title": "中国Figurobotの卓上AIロボット「NIA」、国内でクラファン支援募集 視線を合わせて会話、開始4時間34分で1000万円のサムネイル画像",
-          "url": "https://ledge.ai/articles/figurobot_nia_japan_crowdfunding",
-          "first_seen": "2026-12-11T18:54:26+00:00",
-          "image": "https://storage.googleapis.com/ledge-ai-prd-public-bucket/media/196046_1_a2456ce4d15e6b2600b492c5964b6d24_1080x812_992f146daa/196046_1_a2456ce4d15e6b2600b492c5964b6d24_1080x812_992f146daa.jpg"
-        },
-        {
-          "title": "Amazon、配達員と協働する配達ロボットを米オースティンで実証 配送車から玄関先まで荷物を運ぶのサムネイル画像",
-          "url": "https://ledge.ai/articles/amazon_delivery_robot_rivr_austin_pilot",
-          "first_seen": "2026-12-11T18:54:26+00:00",
-          "image": "https://storage.googleapis.com/ledge-ai-prd-public-bucket/media/amazon_delivery_robots_hero_v14_lm_b838714179/amazon_delivery_robots_hero_v14_lm_b838714179.jpg"
-        },
-        {
-          "title": "Alibaba、1回の生成で最長45秒の動画をつくるAIモデル「HappyWan」を公開 参照素材は最大70点まで指定可能のサムネイル画像",
-          "url": "https://ledge.ai/articles/alibaba_happywan_45sec_video_generation",
-          "first_seen": "2026-12-11T18:54:26+00:00",
-          "image": "https://storage.googleapis.com/ledge-ai-prd-public-bucket/media/happywan2_5b090a82cd/happywan2_5b090a82cd.jpg"
-        },
-        {
-          "title": "OpenAI、Microsoft、NVIDIA、Notionが共通規格づくりで協力 AIエージェントの垣根を越えてスキルや指示を再利用へのサムネイル画像",
-          "url": "https://ledge.ai/articles/interoperable_context",
-          "first_seen": "2026-12-10T17:32:35+00:00",
-          "image": "https://storage.googleapis.com/ledge-ai-prd-public-bucket/media/Interoperable_Context_0f2820d05a/Interoperable_Context_0f2820d05a.jpg"
         }
       ]
     }
