@@ -1,8 +1,8 @@
 {
   "version": 1,
-  "generated_at": "2026-12-24T09:42:29+00:00",
+  "generated_at": "2026-12-25T09:44:14+00:00",
   "site_count": 2,
-  "new_count": 4,
+  "new_count": 20,
   "error_count": 0,
   "sites": [
     {
@@ -12,12 +12,102 @@
       "status": "ok",
       "error": null,
       "consecutive_errors": 0,
-      "last_checked": "2026-12-24T09:42:29+00:00",
-      "last_update": "2026-12-23T09:25:45+00:00",
-      "new_count": 0,
-      "link_count": 22,
+      "last_checked": "2026-12-25T09:44:14+00:00",
+      "last_update": "2026-12-25T09:44:14+00:00",
+      "new_count": 15,
+      "link_count": 21,
       "seeded_now": false,
       "items": [
+        {
+          "title": "スペシャル 「CJ Monmo」1月号の特集は魚がおいしくなる冬こそ味わいたい『福島のうま… 月刊CJ Monmo 2027年1月号",
+          "url": "https://www.cjnavi.co.jp/special/20261225cjmonmo-66/",
+          "first_seen": "2026-12-25T09:44:14+00:00",
+          "image": "https://www.cjnavi.co.jp/assets/uploads/2026/12/07973d336003516c5def93de127d9cd2-350x263.jpg"
+        },
+        {
+          "title": "イベント AD 第46回を迎える、新春恒例イベント。「鹿狼山」山頂からのご来光で新年の… 鹿狼山「日本一早い山開き・元旦登山」 2027年1月1日（祝）",
+          "url": "https://www.cjnavi.co.jp/event/20261225karousan-gantantozan/",
+          "first_seen": "2026-12-25T09:44:14+00:00",
+          "image": "https://www.cjnavi.co.jp/assets/uploads/2026/12/2d76aff5238e428d7e0320eb0381f5b0-350x263.jpg"
+        },
+        {
+          "title": "おでかけ AD 福を呼ぶ！『福住旅館』のおかめ風呂＆ひょっとこ風呂 【福島市】日帰り温泉 福住旅館（ふくずみりょかん）",
+          "url": "https://www.cjnavi.co.jp/trip/20261225fukuzumi-ryokan/",
+          "first_seen": "2026-12-25T09:44:14+00:00",
+          "image": "https://www.cjnavi.co.jp/assets/uploads/2026/12/c9ef55e593c037ca4a0170505ead120e-350x263.jpg"
+        },
+        {
+          "title": "ライフ AD 【求人情報】福島市『手塚クリニック』で地域医療を支える仲間を募集 手塚クリニック",
+          "url": "https://www.cjnavi.co.jp/life/20261225tezukaclinic-kyuujin/",
+          "first_seen": "2026-12-25T09:44:14+00:00",
+          "image": "https://www.cjnavi.co.jp/assets/uploads/2026/12/67800a84f8462b5399089b7c4c5e0c1e-350x263.jpg"
+        },
+        {
+          "title": "ライフ AD 【海のお仕事ピックアップ】創業から受け継ぐ『東心水産』伝統の技、確か… 株式会社東心水産／水産会社直営『海鮮食堂 東心水産』",
+          "url": "https://www.cjnavi.co.jp/life/20261225tohshin-suisan/",
+          "first_seen": "2026-12-25T09:44:14+00:00",
+          "image": "https://www.cjnavi.co.jp/assets/uploads/2026/12/f252ec1f0b3559051e6f4ab78e139aec-350x263.jpg"
+        },
+        {
+          "title": "おでかけ AD 【初詣2027】福島県内・近県のおすすめ初詣スポット28選！ 2027年の始まりに、良い年でありますようにお祈りしましょう。初詣や節分のお参りはもちろん...",
+          "url": "https://www.cjnavi.co.jp/trip/20261225jinja-tera/",
+          "first_seen": "2026-12-25T09:44:14+00:00",
+          "image": "https://www.cjnavi.co.jp/assets/uploads/2026/12/d52ce209ef1af6f72c48e42a3287fae4-350x263.jpg"
+        },
+        {
+          "title": "おでかけ AD 【初詣2027／高松山観音寺】心静かに新春の祈りを。開山1200年の霊場で「… 高松山観音寺（たかまつやまかんのんじ）",
+          "url": "https://www.cjnavi.co.jp/trip/20261225takamatsuyama/",
+          "first_seen": "2026-12-25T09:44:14+00:00",
+          "image": "https://www.cjnavi.co.jp/assets/uploads/2026/12/3484b25c2c1f728781276700d3e19fab-350x263.jpg"
+        },
+        {
+          "title": "おでかけ AD 【初詣2027／中野不動尊】幸せを願うパワースポット『中野不動尊』。新年… 日本三不動 中野不動尊（なかのふどうそん）大正寺",
+          "url": "https://www.cjnavi.co.jp/trip/20261225nakanofudouson/",
+          "first_seen": "2026-12-25T09:44:14+00:00",
+          "image": "https://www.cjnavi.co.jp/assets/uploads/2023/12/c4565589f494a2b53934afc4cffcc4b3-350x263.jpg"
+        },
+        {
+          "title": "おでかけ AD 【初詣2027／白河鹿嶋神社】約1300年の歴史を誇る延喜式内社 延喜式内社 白河鹿嶋神社（しらかわかしまじんじゃ）",
+          "url": "https://www.cjnavi.co.jp/trip/20261225shirakawa-kashima-jinja/",
+          "first_seen": "2026-12-25T09:44:14+00:00",
+          "image": "https://www.cjnavi.co.jp/assets/uploads/2025/12/3d8a1b84fdb062b66e40c30111e711b8-350x263.jpg"
+        },
+        {
+          "title": "おでかけ AD 【初詣2027／神炊館神社】須賀川市の中心市街地に鎮座 奥州須賀川総鎮守 神炊館神社（おたきやじんじゃ）",
+          "url": "https://www.cjnavi.co.jp/trip/20261225otakiyajinja/",
+          "first_seen": "2026-12-25T09:44:14+00:00",
+          "image": "https://www.cjnavi.co.jp/assets/uploads/2026/12/137554037178fda3c9a131bacfaca664-350x263.jpg"
+        },
+        {
+          "title": "おでかけ AD 【初詣2027／土津神社】“こどもと出世の神さま”を祀る、情趣あふれる清ら… 土津神社（はにつじんじゃ）",
+          "url": "https://www.cjnavi.co.jp/trip/20261225hanitsujinja/",
+          "first_seen": "2026-12-25T09:44:14+00:00",
+          "image": "https://www.cjnavi.co.jp/assets/uploads/2021/12/fde55b6caf1b4ca598c3750946b7af44-350x263.jpg"
+        },
+        {
+          "title": "おでかけ AD 【初詣2027／子眉嶺神社】「馬九行久」うまくいく御守りが人気 延喜式内社 子眉嶺神社（こびみねじんじゃ）",
+          "url": "https://www.cjnavi.co.jp/trip/20261225kobiminejinja/",
+          "first_seen": "2026-12-25T09:44:14+00:00",
+          "image": "https://www.cjnavi.co.jp/assets/uploads/2024/12/89083aa36527a7de0a3be3e3311da26e-350x263.jpg"
+        },
+        {
+          "title": "おでかけ AD 【初詣2027／鹿島神社】新年の御祈祷で明るい1年を祈願。豊富な御守りや限… 鹿島神社（かしまじんじゃ）",
+          "url": "https://www.cjnavi.co.jp/trip/20261225kashimajinja/",
+          "first_seen": "2026-12-25T09:44:14+00:00",
+          "image": "https://www.cjnavi.co.jp/assets/uploads/2021/12/5605446887400212eb5acfb0e318d9df-350x263.jpg"
+        },
+        {
+          "title": "おでかけ AD 【初詣2027／伊佐須美神社】“八方除東北総鎮護”の杜で、強運の御守りと新… 岩代国一之宮・会津総鎮守 伊佐須美神社（いさすみじんじゃ）",
+          "url": "https://www.cjnavi.co.jp/trip/20261225isasumijinja/",
+          "first_seen": "2026-12-25T09:44:14+00:00",
+          "image": "https://www.cjnavi.co.jp/assets/uploads/2026/12/7d144981f5a498964aee59c8ab0e2474-350x263.jpg"
+        },
+        {
+          "title": "おでかけ AD 【初詣2027／白根三𠮷神社・瀧野神社】一家族ごとの御祈祷で子ども連れも… 白根三𠮷神社（しらねさんきちじんじゃ）／瀧野神社（たきのじんじゃ）",
+          "url": "https://www.cjnavi.co.jp/trip/20261225shirane-sankichi-jinja/",
+          "first_seen": "2026-12-25T09:44:14+00:00",
+          "image": "https://www.cjnavi.co.jp/assets/uploads/2024/12/b3e2b2dbc9e0cece2ef8b5c8734f8f14-350x263.jpg"
+        },
         {
           "title": "グルメ 【福島県】福島市・郡山市・会津若松市の1人でも楽しめるカフェ3選 慌ただしい年末年始こそ自分時間を大切に。今回はホットサンドやコーヒー、フルーツサンドな...",
           "url": "https://www.cjnavi.co.jp/gourmet/20261223fukushima-hitori-cafe/",
@@ -227,96 +317,6 @@
           "url": "https://www.cjnavi.co.jp/event/20261201fukushima-nourinkikakuka/",
           "first_seen": "2026-12-01T20:13:34+00:00",
           "image": "https://www.cjnavi.co.jp/assets/uploads/2026/12/c956f5369cfa849439fae0c53ce68b60-350x263.jpg"
-        },
-        {
-          "title": "ライフ お歳暮・冬ギフトにおすすめの『モンモ良品』お取り寄せグルメ6選 地元編集者が厳選する良品を集めた福島県産品の通販サイト「Monmo良品」。日頃お世話になって...",
-          "url": "https://www.cjnavi.co.jp/life/20261201monmoryouhin/",
-          "first_seen": "2026-12-01T20:13:34+00:00",
-          "image": "https://www.cjnavi.co.jp/assets/uploads/2022/10/d5ae8b5eb103475146909987cda47b91-350x263.jpg"
-        },
-        {
-          "title": "グルメ 土鍋炊きごはんで握る、心ほどけるおむすび。福島市南沢又に『福むすび』… 福むすび",
-          "url": "https://www.cjnavi.co.jp/gourmet/20261130newopen-fukumusubi/",
-          "first_seen": "2026-11-30T12:44:42+00:00",
-          "image": "https://www.cjnavi.co.jp/assets/uploads/2026/11/531522da3b9884be080b9b9d956eefe8-350x263.jpg"
-        },
-        {
-          "title": "グルメ 伝統ある喜多方ラーメンを未来へ！素材の競演が奏でる重層的なうま味に味… 第12回「ラーメン うめ八」",
-          "url": "https://www.cjnavi.co.jp/gourmet/20261129fukushima-ramen12/",
-          "first_seen": "2026-11-29T11:18:41+00:00",
-          "image": "https://www.cjnavi.co.jp/assets/uploads/2026/11/97864b9c389e3a2dbd54cc042f4808a3-350x263.jpg"
-        },
-        {
-          "title": "イベント 色とりどりの幡を大空にひるがえしながら縦走する、二本松市の初冬の風物詩 木幡の幡祭り 2026年12月6日（日）",
-          "url": "https://www.cjnavi.co.jp/event/20261129kohata-hatamatsuri/",
-          "first_seen": "2026-11-29T11:18:41+00:00",
-          "image": "https://www.cjnavi.co.jp/assets/uploads/2026/11/482c0db78882c4e3534ce7c9594d3ce8-350x263.jpg"
-        },
-        {
-          "title": "おでかけ 福島駅前のにぎわい創出へ！福島市本町に複合施設「ふくしまひらいビル」… ふくしまひらいビル",
-          "url": "https://www.cjnavi.co.jp/trip/20261128newopen-hirai-building/",
-          "first_seen": "2026-11-28T11:13:07+00:00",
-          "image": "https://www.cjnavi.co.jp/assets/uploads/2026/11/8627aea6a3fb7bf7c734eedcb6800ef8-350x263.jpg"
-        },
-        {
-          "title": "イベント 伊達市保原町・陣屋通りのケヤキ並木がイルミネーションで光り輝く 2026～未来につなぐ～陣屋通りイルミネーション 2026年12月5日（土）～2027年1月31日（日）",
-          "url": "https://www.cjnavi.co.jp/event/20261128hobara-illumination/",
-          "first_seen": "2026-11-28T11:13:07+00:00",
-          "image": "https://www.cjnavi.co.jp/assets/uploads/2025/11/a48350e0f72c0a92489ca844924ede2e-350x263.jpg"
-        },
-        {
-          "title": "イベント 福島市「旧佐久間邸」にハンドメイド雑貨が集まる2日間 はんどめいど雑貨市 SILK CHIFFON 2DAYS SHOP in2026 2026年12月5日（土）・6日（日）",
-          "url": "https://www.cjnavi.co.jp/event/20261128silk-chiffon/",
-          "first_seen": "2026-11-28T11:13:07+00:00",
-          "image": "https://www.cjnavi.co.jp/assets/uploads/2025/11/1d44a87f1fcec5ce23095d13b43e7936-350x263.jpg"
-        },
-        {
-          "title": "イベント いわき市「アクアマリンふくしま」で、干支にちなんだシダ植物の世界を楽… 令和9年干支展～未～ あなたの羊歯（シダ）ない世界 2026年12月5日（土）～2027年1月31日（日）",
-          "url": "https://www.cjnavi.co.jp/event/20261128eto-aquamarine-fukushima/",
-          "first_seen": "2026-11-28T11:13:07+00:00",
-          "image": "https://www.cjnavi.co.jp/assets/uploads/2026/11/0421d5bbfd99629aa300dadb78604b2a-350x263.jpg"
-        },
-        {
-          "title": "イベント AD 『福島駅西口パワーシティPivot』が生まれ変わる！新店舗が続々オープン 『福島駅西口パワーシティPivot』リニューアルグランドオープン 2026年12月11日（金）",
-          "url": "https://www.cjnavi.co.jp/event/20261127pivotfukushima-grandopen/",
-          "first_seen": "2026-11-27T11:38:38+00:00",
-          "image": "https://www.cjnavi.co.jp/assets/uploads/2026/11/2fafc7e562cb9c43522b3da15d7036b5-350x263.jpg"
-        },
-        {
-          "title": "イベント 福島市の駅前と街なかの木々が光のしずくのように輝く 2026光のしずくイルミネーション 2026年12月4日（金）～2027年1月31日（日）",
-          "url": "https://www.cjnavi.co.jp/event/20261127hikarinoshizuku-illumination/",
-          "first_seen": "2026-11-27T11:38:38+00:00",
-          "image": "https://www.cjnavi.co.jp/assets/uploads/2026/11/c2a2eeddd1133bb5d40d975a8a03bad7-350x263.jpg"
-        },
-        {
-          "title": "イベント “楽都郡山”冬の風物詩。郡山駅前周辺を鮮やかに彩る ビッグツリーページェント・フェスタ in KORIYAMA 2026 2026年12月4日（金）～2027年2月14日（日）",
-          "url": "https://www.cjnavi.co.jp/event/20261127bigtreepageant-koriyama/",
-          "first_seen": "2026-11-27T11:38:38+00:00",
-          "image": "https://www.cjnavi.co.jp/assets/uploads/2026/11/cceb544aee27a4d7e23d828792ca40c0-350x263.jpg"
-        },
-        {
-          "title": "イベント 白河市のレトロな洋館駅舎がロマンチックに光り輝く みんなのヒカリ2026 白河駅前イルミネーション 2026年12月4日（金）～2027年1月31日（日）",
-          "url": "https://www.cjnavi.co.jp/event/20261127shirakawa-illumination/",
-          "first_seen": "2026-11-27T11:38:38+00:00",
-          "image": "https://www.cjnavi.co.jp/assets/uploads/2026/11/c528a2431277cb3efed8c534d735e11b-350x263.jpg"
-        },
-        {
-          "title": "おでかけ 福島県最大級『イオンモール伊達』グランドオープン！東北初26店舗、福島… イオンモール伊達",
-          "url": "https://www.cjnavi.co.jp/trip/20261127newopen-aeonmalldate/",
-          "first_seen": "2026-11-27T11:38:38+00:00",
-          "image": "https://www.cjnavi.co.jp/assets/uploads/2026/11/c10b550ddbd7cdd8c33859e7c3dbb530-350x263.jpg"
-        },
-        {
-          "title": "グルメ 福島市豊田町にオープンした『桃のゆきむら』で、旬の果実を贅沢に味わう… 桃のゆきむら",
-          "url": "https://www.cjnavi.co.jp/gourmet/20261126newopen-momonoyukimura/",
-          "first_seen": "2026-11-26T11:45:17+00:00",
-          "image": "https://www.cjnavi.co.jp/assets/uploads/2026/11/472d51f819fce9ce2f34eb202f9c038e-350x263.jpg"
-        },
-        {
-          "title": "スペシャル 「CJ Monmo」12月号の特集は『ひとり時間のすすめ！』 月刊CJ Monmo 2026年12月号",
-          "url": "https://www.cjnavi.co.jp/special/20261125cjmonmo-65/",
-          "first_seen": "2026-11-25T11:56:56+00:00",
-          "image": "https://www.cjnavi.co.jp/assets/uploads/2026/11/00ff760192e703a823ae59029bd29f2b-350x263.jpg"
         }
       ]
     },
@@ -327,12 +327,42 @@
       "status": "ok",
       "error": null,
       "consecutive_errors": 0,
-      "last_checked": "2026-12-24T09:42:29+00:00",
-      "last_update": "2026-12-24T09:42:29+00:00",
-      "new_count": 4,
+      "last_checked": "2026-12-25T09:44:14+00:00",
+      "last_update": "2026-12-25T09:44:14+00:00",
+      "new_count": 5,
       "link_count": 41,
       "seeded_now": false,
       "items": [
+        {
+          "title": "ビジネス 2026 / 12 / 25 [FRI] Anthropic、AI自己改善への「速度制限」の試行結果を公表 新モデルの能力向上研究への利用割合は約0.3％に",
+          "url": "https://ledge.ai/articles/anthropic_ai_self_improvement_speed_limit",
+          "first_seen": "2026-12-25T09:44:14+00:00",
+          "image": "https://storage.googleapis.com/ledge-ai-prd-public-bucket/media/20261225_Anthropic_AI_self_improvement_speed_limit_eyecatch_42412f31d1/20261225_Anthropic_AI_self_improvement_speed_limit_eyecatch_42412f31d1.jpg"
+        },
+        {
+          "title": "MetaのAIエージェント「Muse」、国内7社と連携へ freee会計で確定申告の準備、STORESで買い物・予約ものサムネイル画像",
+          "url": "https://ledge.ai/articles/meta_muse_japan_seven_partners",
+          "first_seen": "2026-12-25T09:44:14+00:00",
+          "image": "https://storage.googleapis.com/ledge-ai-prd-public-bucket/media/meta_muse_japan_seven_partners_eyecatch_dbe9bd26b5/meta_muse_japan_seven_partners_eyecatch_dbe9bd26b5.jpg"
+        },
+        {
+          "title": "AIエージェントの本番導入、データへのアクセス確保に約5カ月の例も Anthropicが基盤整備の課題を指摘のサムネイル画像",
+          "url": "https://ledge.ai/articles/anthropic_agent_infrastructure",
+          "first_seen": "2026-12-25T09:44:14+00:00",
+          "image": "https://storage.googleapis.com/ledge-ai-prd-public-bucket/media/anthropic_agent_infrastructure_eyecatch_final_1225_76b800d499/anthropic_agent_infrastructure_eyecatch_final_1225_76b800d499.jpg"
+        },
+        {
+          "title": "AI接客エージェント導入企業の売上成長率は69%高く サイバーウィークに見る買い物の8つの変化のサムネイル画像",
+          "url": "https://ledge.ai/articles/ai_agents_holiday_shopping_2026",
+          "first_seen": "2026-12-25T09:44:14+00:00",
+          "image": "https://storage.googleapis.com/ledge-ai-prd-public-bucket/media/ai_agents_holiday_shopping_2026_eyecatch_e13c58137d/ai_agents_holiday_shopping_2026_eyecatch_e13c58137d.jpg"
+        },
+        {
+          "title": "AIは「検索の上位互換」へ——楽天インサイトが解き明かす、生活者とAI購買行動のサムネイル画像",
+          "url": "https://ledge.ai/articles/rakuten_insight_interview",
+          "first_seen": "2026-12-25T09:44:14+00:00",
+          "image": "https://storage.googleapis.com/ledge-ai-prd-public-bucket/media/IMG_2877_690ed1df06/IMG_2877_690ed1df06.jpg"
+        },
         {
           "title": "AIが開発を担う時代、SIerの価値はどこにあるか 大手3社の合同ハッカソンで見えたことのサムネイル画像",
           "url": "https://ledge.ai/articles/nec_hisol_dsol_hackathon_2026_report",
@@ -602,41 +632,171 @@
           "url": "https://ledge.ai/articles/anthropic_ai_self_improvement_2028",
           "first_seen": "2026-12-13T16:54:30+00:00",
           "image": "https://storage.googleapis.com/ledge-ai-prd-public-bucket/media/54be8606231bbba308c3aa01c33b874f200431bb_7fe6902ea2/54be8606231bbba308c3aa01c33b874f200431bb_7fe6902ea2.webp"
-        },
-        {
-          "title": "LINEヤフー、生成AIの回答の確かめ方を学ぶ教材「AI情報訓練」を無償提供 ソフトバンク・静岡大学と共同開発のサムネイル画像",
-          "url": "https://ledge.ai/articles/lycorp_ai_literacy_training",
-          "first_seen": "2026-12-13T16:54:30+00:00",
-          "image": "https://storage.googleapis.com/ledge-ai-prd-public-bucket/media/kunren_main_f3fae98feb/kunren_main_f3fae98feb.png"
-        },
-        {
-          "title": "Google、Gemini Notebookに漫画生成機能「Comic」を追加 Nano Banana 3で資料を漫画化、ページ単位で修正ものサムネイル画像",
-          "url": "https://ledge.ai/articles/google_gemini_notebook_comic",
-          "first_seen": "2026-12-12T17:35:25+00:00",
-          "image": "https://storage.googleapis.com/ledge-ai-prd-public-bucket/media/blog_hero_comics_2784x1566_height_620_format_webp_55c2e5292d/blog_hero_comics_2784x1566_height_620_format_webp_55c2e5292d.webp"
-        },
-        {
-          "title": "日本のChatGPT週間利用者数が前年同期比80%超増、音声利用時間は5倍超に OpenAIが2026年の利用動向を公開のサムネイル画像",
-          "url": "https://ledge.ai/articles/chatgpt_japan_usage_2026",
-          "first_seen": "2026-12-12T17:35:25+00:00",
-          "image": "https://storage.googleapis.com/ledge-ai-prd-public-bucket/media/2026in_chatgpt_jp_c6a9647859/2026in_chatgpt_jp_c6a9647859.jpg"
-        },
-        {
-          "title": "Anthropicの数学者、Claudeを使い「ABC予想」で結果を得たと投稿 証明原稿の公開は未確認のサムネイル画像",
-          "url": "https://ledge.ai/articles/anthropic_claude_abc_conjecture_claim",
-          "first_seen": "2026-12-12T17:35:25+00:00",
-          "image": "https://storage.googleapis.com/ledge-ai-prd-public-bucket/media/162effe6_14b5_4978_9b78_00ef4e03ca10_3320e0c8f9/162effe6_14b5_4978_9b78_00ef4e03ca10_3320e0c8f9.jpg"
-        },
-        {
-          "title": "Niantic Spatial、フィジカルAI向け基盤モデル「Vega」を発表 映像や画像から実世界の3D再構築とロボットの測位に対応のサムネイル画像",
-          "url": "https://ledge.ai/articles/niantic_spatial_vega_physical_ai",
-          "first_seen": "2026-12-11T18:54:26+00:00",
-          "image": "https://storage.googleapis.com/ledge-ai-prd-public-bucket/media/7_2dc5cb1b0b/7_2dc5cb1b0b.jpg"
         }
       ]
     }
   ],
   "timeline": [
+    {
+      "site_id": "cjnavi",
+      "site_name": "シティ情報ふくしま（新着記事）",
+      "title": "スペシャル 「CJ Monmo」1月号の特集は魚がおいしくなる冬こそ味わいたい『福島のうま… 月刊CJ Monmo 2027年1月号",
+      "url": "https://www.cjnavi.co.jp/special/20261225cjmonmo-66/",
+      "first_seen": "2026-12-25T09:44:14+00:00",
+      "image": "https://www.cjnavi.co.jp/assets/uploads/2026/12/07973d336003516c5def93de127d9cd2-350x263.jpg"
+    },
+    {
+      "site_id": "cjnavi",
+      "site_name": "シティ情報ふくしま（新着記事）",
+      "title": "イベント AD 第46回を迎える、新春恒例イベント。「鹿狼山」山頂からのご来光で新年の… 鹿狼山「日本一早い山開き・元旦登山」 2027年1月1日（祝）",
+      "url": "https://www.cjnavi.co.jp/event/20261225karousan-gantantozan/",
+      "first_seen": "2026-12-25T09:44:14+00:00",
+      "image": "https://www.cjnavi.co.jp/assets/uploads/2026/12/2d76aff5238e428d7e0320eb0381f5b0-350x263.jpg"
+    },
+    {
+      "site_id": "cjnavi",
+      "site_name": "シティ情報ふくしま（新着記事）",
+      "title": "おでかけ AD 福を呼ぶ！『福住旅館』のおかめ風呂＆ひょっとこ風呂 【福島市】日帰り温泉 福住旅館（ふくずみりょかん）",
+      "url": "https://www.cjnavi.co.jp/trip/20261225fukuzumi-ryokan/",
+      "first_seen": "2026-12-25T09:44:14+00:00",
+      "image": "https://www.cjnavi.co.jp/assets/uploads/2026/12/c9ef55e593c037ca4a0170505ead120e-350x263.jpg"
+    },
+    {
+      "site_id": "cjnavi",
+      "site_name": "シティ情報ふくしま（新着記事）",
+      "title": "ライフ AD 【求人情報】福島市『手塚クリニック』で地域医療を支える仲間を募集 手塚クリニック",
+      "url": "https://www.cjnavi.co.jp/life/20261225tezukaclinic-kyuujin/",
+      "first_seen": "2026-12-25T09:44:14+00:00",
+      "image": "https://www.cjnavi.co.jp/assets/uploads/2026/12/67800a84f8462b5399089b7c4c5e0c1e-350x263.jpg"
+    },
+    {
+      "site_id": "cjnavi",
+      "site_name": "シティ情報ふくしま（新着記事）",
+      "title": "ライフ AD 【海のお仕事ピックアップ】創業から受け継ぐ『東心水産』伝統の技、確か… 株式会社東心水産／水産会社直営『海鮮食堂 東心水産』",
+      "url": "https://www.cjnavi.co.jp/life/20261225tohshin-suisan/",
+      "first_seen": "2026-12-25T09:44:14+00:00",
+      "image": "https://www.cjnavi.co.jp/assets/uploads/2026/12/f252ec1f0b3559051e6f4ab78e139aec-350x263.jpg"
+    },
+    {
+      "site_id": "cjnavi",
+      "site_name": "シティ情報ふくしま（新着記事）",
+      "title": "おでかけ AD 【初詣2027】福島県内・近県のおすすめ初詣スポット28選！ 2027年の始まりに、良い年でありますようにお祈りしましょう。初詣や節分のお参りはもちろん...",
+      "url": "https://www.cjnavi.co.jp/trip/20261225jinja-tera/",
+      "first_seen": "2026-12-25T09:44:14+00:00",
+      "image": "https://www.cjnavi.co.jp/assets/uploads/2026/12/d52ce209ef1af6f72c48e42a3287fae4-350x263.jpg"
+    },
+    {
+      "site_id": "cjnavi",
+      "site_name": "シティ情報ふくしま（新着記事）",
+      "title": "おでかけ AD 【初詣2027／高松山観音寺】心静かに新春の祈りを。開山1200年の霊場で「… 高松山観音寺（たかまつやまかんのんじ）",
+      "url": "https://www.cjnavi.co.jp/trip/20261225takamatsuyama/",
+      "first_seen": "2026-12-25T09:44:14+00:00",
+      "image": "https://www.cjnavi.co.jp/assets/uploads/2026/12/3484b25c2c1f728781276700d3e19fab-350x263.jpg"
+    },
+    {
+      "site_id": "cjnavi",
+      "site_name": "シティ情報ふくしま（新着記事）",
+      "title": "おでかけ AD 【初詣2027／中野不動尊】幸せを願うパワースポット『中野不動尊』。新年… 日本三不動 中野不動尊（なかのふどうそん）大正寺",
+      "url": "https://www.cjnavi.co.jp/trip/20261225nakanofudouson/",
+      "first_seen": "2026-12-25T09:44:14+00:00",
+      "image": "https://www.cjnavi.co.jp/assets/uploads/2023/12/c4565589f494a2b53934afc4cffcc4b3-350x263.jpg"
+    },
+    {
+      "site_id": "cjnavi",
+      "site_name": "シティ情報ふくしま（新着記事）",
+      "title": "おでかけ AD 【初詣2027／白河鹿嶋神社】約1300年の歴史を誇る延喜式内社 延喜式内社 白河鹿嶋神社（しらかわかしまじんじゃ）",
+      "url": "https://www.cjnavi.co.jp/trip/20261225shirakawa-kashima-jinja/",
+      "first_seen": "2026-12-25T09:44:14+00:00",
+      "image": "https://www.cjnavi.co.jp/assets/uploads/2025/12/3d8a1b84fdb062b66e40c30111e711b8-350x263.jpg"
+    },
+    {
+      "site_id": "cjnavi",
+      "site_name": "シティ情報ふくしま（新着記事）",
+      "title": "おでかけ AD 【初詣2027／神炊館神社】須賀川市の中心市街地に鎮座 奥州須賀川総鎮守 神炊館神社（おたきやじんじゃ）",
+      "url": "https://www.cjnavi.co.jp/trip/20261225otakiyajinja/",
+      "first_seen": "2026-12-25T09:44:14+00:00",
+      "image": "https://www.cjnavi.co.jp/assets/uploads/2026/12/137554037178fda3c9a131bacfaca664-350x263.jpg"
+    },
+    {
+      "site_id": "cjnavi",
+      "site_name": "シティ情報ふくしま（新着記事）",
+      "title": "おでかけ AD 【初詣2027／土津神社】“こどもと出世の神さま”を祀る、情趣あふれる清ら… 土津神社（はにつじんじゃ）",
+      "url": "https://www.cjnavi.co.jp/trip/20261225hanitsujinja/",
+      "first_seen": "2026-12-25T09:44:14+00:00",
+      "image": "https://www.cjnavi.co.jp/assets/uploads/2021/12/fde55b6caf1b4ca598c3750946b7af44-350x263.jpg"
+    },
+    {
+      "site_id": "cjnavi",
+      "site_name": "シティ情報ふくしま（新着記事）",
+      "title": "おでかけ AD 【初詣2027／子眉嶺神社】「馬九行久」うまくいく御守りが人気 延喜式内社 子眉嶺神社（こびみねじんじゃ）",
+      "url": "https://www.cjnavi.co.jp/trip/20261225kobiminejinja/",
+      "first_seen": "2026-12-25T09:44:14+00:00",
+      "image": "https://www.cjnavi.co.jp/assets/uploads/2024/12/89083aa36527a7de0a3be3e3311da26e-350x263.jpg"
+    },
+    {
+      "site_id": "cjnavi",
+      "site_name": "シティ情報ふくしま（新着記事）",
+      "title": "おでかけ AD 【初詣2027／鹿島神社】新年の御祈祷で明るい1年を祈願。豊富な御守りや限… 鹿島神社（かしまじんじゃ）",
+      "url": "https://www.cjnavi.co.jp/trip/20261225kashimajinja/",
+      "first_seen": "2026-12-25T09:44:14+00:00",
+      "image": "https://www.cjnavi.co.jp/assets/uploads/2021/12/5605446887400212eb5acfb0e318d9df-350x263.jpg"
+    },
+    {
+      "site_id": "cjnavi",
+      "site_name": "シティ情報ふくしま（新着記事）",
+      "title": "おでかけ AD 【初詣2027／伊佐須美神社】“八方除東北総鎮護”の杜で、強運の御守りと新… 岩代国一之宮・会津総鎮守 伊佐須美神社（いさすみじんじゃ）",
+      "url": "https://www.cjnavi.co.jp/trip/20261225isasumijinja/",
+      "first_seen": "2026-12-25T09:44:14+00:00",
+      "image": "https://www.cjnavi.co.jp/assets/uploads/2026/12/7d144981f5a498964aee59c8ab0e2474-350x263.jpg"
+    },
+    {
+      "site_id": "cjnavi",
+      "site_name": "シティ情報ふくしま（新着記事）",
+      "title": "おでかけ AD 【初詣2027／白根三𠮷神社・瀧野神社】一家族ごとの御祈祷で子ども連れも… 白根三𠮷神社（しらねさんきちじんじゃ）／瀧野神社（たきのじんじゃ）",
+      "url": "https://www.cjnavi.co.jp/trip/20261225shirane-sankichi-jinja/",
+      "first_seen": "2026-12-25T09:44:14+00:00",
+      "image": "https://www.cjnavi.co.jp/assets/uploads/2024/12/b3e2b2dbc9e0cece2ef8b5c8734f8f14-350x263.jpg"
+    },
+    {
+      "site_id": "ledge-ai",
+      "site_name": "Ledge.ai（AIニュース）",
+      "title": "ビジネス 2026 / 12 / 25 [FRI] Anthropic、AI自己改善への「速度制限」の試行結果を公表 新モデルの能力向上研究への利用割合は約0.3％に",
+      "url": "https://ledge.ai/articles/anthropic_ai_self_improvement_speed_limit",
+      "first_seen": "2026-12-25T09:44:14+00:00",
+      "image": "https://storage.googleapis.com/ledge-ai-prd-public-bucket/media/20261225_Anthropic_AI_self_improvement_speed_limit_eyecatch_42412f31d1/20261225_Anthropic_AI_self_improvement_speed_limit_eyecatch_42412f31d1.jpg"
+    },
+    {
+      "site_id": "ledge-ai",
+      "site_name": "Ledge.ai（AIニュース）",
+      "title": "MetaのAIエージェント「Muse」、国内7社と連携へ freee会計で確定申告の準備、STORESで買い物・予約ものサムネイル画像",
+      "url": "https://ledge.ai/articles/meta_muse_japan_seven_partners",
+      "first_seen": "2026-12-25T09:44:14+00:00",
+      "image": "https://storage.googleapis.com/ledge-ai-prd-public-bucket/media/meta_muse_japan_seven_partners_eyecatch_dbe9bd26b5/meta_muse_japan_seven_partners_eyecatch_dbe9bd26b5.jpg"
+    },
+    {
+      "site_id": "ledge-ai",
+      "site_name": "Ledge.ai（AIニュース）",
+      "title": "AIエージェントの本番導入、データへのアクセス確保に約5カ月の例も Anthropicが基盤整備の課題を指摘のサムネイル画像",
+      "url": "https://ledge.ai/articles/anthropic_agent_infrastructure",
+      "first_seen": "2026-12-25T09:44:14+00:00",
+      "image": "https://storage.googleapis.com/ledge-ai-prd-public-bucket/media/anthropic_agent_infrastructure_eyecatch_final_1225_76b800d499/anthropic_agent_infrastructure_eyecatch_final_1225_76b800d499.jpg"
+    },
+    {
+      "site_id": "ledge-ai",
+      "site_name": "Ledge.ai（AIニュース）",
+      "title": "AI接客エージェント導入企業の売上成長率は69%高く サイバーウィークに見る買い物の8つの変化のサムネイル画像",
+      "url": "https://ledge.ai/articles/ai_agents_holiday_shopping_2026",
+      "first_seen": "2026-12-25T09:44:14+00:00",
+      "image": "https://storage.googleapis.com/ledge-ai-prd-public-bucket/media/ai_agents_holiday_shopping_2026_eyecatch_e13c58137d/ai_agents_holiday_shopping_2026_eyecatch_e13c58137d.jpg"
+    },
+    {
+      "site_id": "ledge-ai",
+      "site_name": "Ledge.ai（AIニュース）",
+      "title": "AIは「検索の上位互換」へ——楽天インサイトが解き明かす、生活者とAI購買行動のサムネイル画像",
+      "url": "https://ledge.ai/articles/rakuten_insight_interview",
+      "first_seen": "2026-12-25T09:44:14+00:00",
+      "image": "https://storage.googleapis.com/ledge-ai-prd-public-bucket/media/IMG_2877_690ed1df06/IMG_2877_690ed1df06.jpg"
+    },
     {
       "site_id": "ledge-ai",
       "site_name": "Ledge.ai（AIニュース）",
@@ -1086,14 +1246,6 @@
       "image": "https://storage.googleapis.com/ledge-ai-prd-public-bucket/media/54be8606231bbba308c3aa01c33b874f200431bb_7fe6902ea2/54be8606231bbba308c3aa01c33b874f200431bb_7fe6902ea2.webp"
     },
     {
-      "site_id": "ledge-ai",
-      "site_name": "Ledge.ai（AIニュース）",
-      "title": "LINEヤフー、生成AIの回答の確かめ方を学ぶ教材「AI情報訓練」を無償提供 ソフトバンク・静岡大学と共同開発のサムネイル画像",
-      "url": "https://ledge.ai/articles/lycorp_ai_literacy_training",
-      "first_seen": "2026-12-13T16:54:30+00:00",
-      "image": "https://storage.googleapis.com/ledge-ai-prd-public-bucket/media/kunren_main_f3fae98feb/kunren_main_f3fae98feb.png"
-    },
-    {
       "site_id": "cjnavi",
       "site_name": "シティ情報ふくしま（新着記事）",
       "title": "イベント 浪江町「請戸漁港」に新鮮な海の幸が勢ぞろい！“請戸もの”を堪能しよう 請戸魚市 2026年12月19日（土）",
@@ -1134,30 +1286,6 @@
       "image": "https://www.cjnavi.co.jp/assets/uploads/2026/12/0bc0182bcba6a60d72a6344ecb0902e5-350x263.jpg"
     },
     {
-      "site_id": "ledge-ai",
-      "site_name": "Ledge.ai（AIニュース）",
-      "title": "Google、Gemini Notebookに漫画生成機能「Comic」を追加 Nano Banana 3で資料を漫画化、ページ単位で修正ものサムネイル画像",
-      "url": "https://ledge.ai/articles/google_gemini_notebook_comic",
-      "first_seen": "2026-12-12T17:35:25+00:00",
-      "image": "https://storage.googleapis.com/ledge-ai-prd-public-bucket/media/blog_hero_comics_2784x1566_height_620_format_webp_55c2e5292d/blog_hero_comics_2784x1566_height_620_format_webp_55c2e5292d.webp"
-    },
-    {
-      "site_id": "ledge-ai",
-      "site_name": "Ledge.ai（AIニュース）",
-      "title": "日本のChatGPT週間利用者数が前年同期比80%超増、音声利用時間は5倍超に OpenAIが2026年の利用動向を公開のサムネイル画像",
-      "url": "https://ledge.ai/articles/chatgpt_japan_usage_2026",
-      "first_seen": "2026-12-12T17:35:25+00:00",
-      "image": "https://storage.googleapis.com/ledge-ai-prd-public-bucket/media/2026in_chatgpt_jp_c6a9647859/2026in_chatgpt_jp_c6a9647859.jpg"
-    },
-    {
-      "site_id": "ledge-ai",
-      "site_name": "Ledge.ai（AIニュース）",
-      "title": "Anthropicの数学者、Claudeを使い「ABC予想」で結果を得たと投稿 証明原稿の公開は未確認のサムネイル画像",
-      "url": "https://ledge.ai/articles/anthropic_claude_abc_conjecture_claim",
-      "first_seen": "2026-12-12T17:35:25+00:00",
-      "image": "https://storage.googleapis.com/ledge-ai-prd-public-bucket/media/162effe6_14b5_4978_9b78_00ef4e03ca10_3320e0c8f9/162effe6_14b5_4978_9b78_00ef4e03ca10_3320e0c8f9.jpg"
-    },
-    {
       "site_id": "cjnavi",
       "site_name": "シティ情報ふくしま（新着記事）",
       "title": "ライフ AD 東京電力福島第一原子力発電所の廃炉に向けたプロセスがわかる広報紙「廃… 「廃炉を知る」Vol.38",
@@ -1180,14 +1308,6 @@
       "url": "https://www.cjnavi.co.jp/gourmet/20261211kitakata-100year-food/",
       "first_seen": "2026-12-11T18:54:26+00:00",
       "image": "https://www.cjnavi.co.jp/assets/uploads/2026/12/344e0861d203feaba4deefbcf67e2e6b-350x263.jpg"
-    },
-    {
-      "site_id": "ledge-ai",
-      "site_name": "Ledge.ai（AIニュース）",
-      "title": "Niantic Spatial、フィジカルAI向け基盤モデル「Vega」を発表 映像や画像から実世界の3D再構築とロボットの測位に対応のサムネイル画像",
-      "url": "https://ledge.ai/articles/niantic_spatial_vega_physical_ai",
-      "first_seen": "2026-12-11T18:54:26+00:00",
-      "image": "https://storage.googleapis.com/ledge-ai-prd-public-bucket/media/7_2dc5cb1b0b/7_2dc5cb1b0b.jpg"
     },
     {
       "site_id": "cjnavi",
@@ -1316,126 +1436,6 @@
       "url": "https://www.cjnavi.co.jp/event/20261201fukushima-nourinkikakuka/",
       "first_seen": "2026-12-01T20:13:34+00:00",
       "image": "https://www.cjnavi.co.jp/assets/uploads/2026/12/c956f5369cfa849439fae0c53ce68b60-350x263.jpg"
-    },
-    {
-      "site_id": "cjnavi",
-      "site_name": "シティ情報ふくしま（新着記事）",
-      "title": "ライフ お歳暮・冬ギフトにおすすめの『モンモ良品』お取り寄せグルメ6選 地元編集者が厳選する良品を集めた福島県産品の通販サイト「Monmo良品」。日頃お世話になって...",
-      "url": "https://www.cjnavi.co.jp/life/20261201monmoryouhin/",
-      "first_seen": "2026-12-01T20:13:34+00:00",
-      "image": "https://www.cjnavi.co.jp/assets/uploads/2022/10/d5ae8b5eb103475146909987cda47b91-350x263.jpg"
-    },
-    {
-      "site_id": "cjnavi",
-      "site_name": "シティ情報ふくしま（新着記事）",
-      "title": "グルメ 土鍋炊きごはんで握る、心ほどけるおむすび。福島市南沢又に『福むすび』… 福むすび",
-      "url": "https://www.cjnavi.co.jp/gourmet/20261130newopen-fukumusubi/",
-      "first_seen": "2026-11-30T12:44:42+00:00",
-      "image": "https://www.cjnavi.co.jp/assets/uploads/2026/11/531522da3b9884be080b9b9d956eefe8-350x263.jpg"
-    },
-    {
-      "site_id": "cjnavi",
-      "site_name": "シティ情報ふくしま（新着記事）",
-      "title": "グルメ 伝統ある喜多方ラーメンを未来へ！素材の競演が奏でる重層的なうま味に味… 第12回「ラーメン うめ八」",
-      "url": "https://www.cjnavi.co.jp/gourmet/20261129fukushima-ramen12/",
-      "first_seen": "2026-11-29T11:18:41+00:00",
-      "image": "https://www.cjnavi.co.jp/assets/uploads/2026/11/97864b9c389e3a2dbd54cc042f4808a3-350x263.jpg"
-    },
-    {
-      "site_id": "cjnavi",
-      "site_name": "シティ情報ふくしま（新着記事）",
-      "title": "イベント 色とりどりの幡を大空にひるがえしながら縦走する、二本松市の初冬の風物詩 木幡の幡祭り 2026年12月6日（日）",
-      "url": "https://www.cjnavi.co.jp/event/20261129kohata-hatamatsuri/",
-      "first_seen": "2026-11-29T11:18:41+00:00",
-      "image": "https://www.cjnavi.co.jp/assets/uploads/2026/11/482c0db78882c4e3534ce7c9594d3ce8-350x263.jpg"
-    },
-    {
-      "site_id": "cjnavi",
-      "site_name": "シティ情報ふくしま（新着記事）",
-      "title": "おでかけ 福島駅前のにぎわい創出へ！福島市本町に複合施設「ふくしまひらいビル」… ふくしまひらいビル",
-      "url": "https://www.cjnavi.co.jp/trip/20261128newopen-hirai-building/",
-      "first_seen": "2026-11-28T11:13:07+00:00",
-      "image": "https://www.cjnavi.co.jp/assets/uploads/2026/11/8627aea6a3fb7bf7c734eedcb6800ef8-350x263.jpg"
-    },
-    {
-      "site_id": "cjnavi",
-      "site_name": "シティ情報ふくしま（新着記事）",
-      "title": "イベント 伊達市保原町・陣屋通りのケヤキ並木がイルミネーションで光り輝く 2026～未来につなぐ～陣屋通りイルミネーション 2026年12月5日（土）～2027年1月31日（日）",
-      "url": "https://www.cjnavi.co.jp/event/20261128hobara-illumination/",
-      "first_seen": "2026-11-28T11:13:07+00:00",
-      "image": "https://www.cjnavi.co.jp/assets/uploads/2025/11/a48350e0f72c0a92489ca844924ede2e-350x263.jpg"
-    },
-    {
-      "site_id": "cjnavi",
-      "site_name": "シティ情報ふくしま（新着記事）",
-      "title": "イベント 福島市「旧佐久間邸」にハンドメイド雑貨が集まる2日間 はんどめいど雑貨市 SILK CHIFFON 2DAYS SHOP in2026 2026年12月5日（土）・6日（日）",
-      "url": "https://www.cjnavi.co.jp/event/20261128silk-chiffon/",
-      "first_seen": "2026-11-28T11:13:07+00:00",
-      "image": "https://www.cjnavi.co.jp/assets/uploads/2025/11/1d44a87f1fcec5ce23095d13b43e7936-350x263.jpg"
-    },
-    {
-      "site_id": "cjnavi",
-      "site_name": "シティ情報ふくしま（新着記事）",
-      "title": "イベント いわき市「アクアマリンふくしま」で、干支にちなんだシダ植物の世界を楽… 令和9年干支展～未～ あなたの羊歯（シダ）ない世界 2026年12月5日（土）～2027年1月31日（日）",
-      "url": "https://www.cjnavi.co.jp/event/20261128eto-aquamarine-fukushima/",
-      "first_seen": "2026-11-28T11:13:07+00:00",
-      "image": "https://www.cjnavi.co.jp/assets/uploads/2026/11/0421d5bbfd99629aa300dadb78604b2a-350x263.jpg"
-    },
-    {
-      "site_id": "cjnavi",
-      "site_name": "シティ情報ふくしま（新着記事）",
-      "title": "イベント AD 『福島駅西口パワーシティPivot』が生まれ変わる！新店舗が続々オープン 『福島駅西口パワーシティPivot』リニューアルグランドオープン 2026年12月11日（金）",
-      "url": "https://www.cjnavi.co.jp/event/20261127pivotfukushima-grandopen/",
-      "first_seen": "2026-11-27T11:38:38+00:00",
-      "image": "https://www.cjnavi.co.jp/assets/uploads/2026/11/2fafc7e562cb9c43522b3da15d7036b5-350x263.jpg"
-    },
-    {
-      "site_id": "cjnavi",
-      "site_name": "シティ情報ふくしま（新着記事）",
-      "title": "イベント 福島市の駅前と街なかの木々が光のしずくのように輝く 2026光のしずくイルミネーション 2026年12月4日（金）～2027年1月31日（日）",
-      "url": "https://www.cjnavi.co.jp/event/20261127hikarinoshizuku-illumination/",
-      "first_seen": "2026-11-27T11:38:38+00:00",
-      "image": "https://www.cjnavi.co.jp/assets/uploads/2026/11/c2a2eeddd1133bb5d40d975a8a03bad7-350x263.jpg"
-    },
-    {
-      "site_id": "cjnavi",
-      "site_name": "シティ情報ふくしま（新着記事）",
-      "title": "イベント “楽都郡山”冬の風物詩。郡山駅前周辺を鮮やかに彩る ビッグツリーページェント・フェスタ in KORIYAMA 2026 2026年12月4日（金）～2027年2月14日（日）",
-      "url": "https://www.cjnavi.co.jp/event/20261127bigtreepageant-koriyama/",
-      "first_seen": "2026-11-27T11:38:38+00:00",
-      "image": "https://www.cjnavi.co.jp/assets/uploads/2026/11/cceb544aee27a4d7e23d828792ca40c0-350x263.jpg"
-    },
-    {
-      "site_id": "cjnavi",
-      "site_name": "シティ情報ふくしま（新着記事）",
-      "title": "イベント 白河市のレトロな洋館駅舎がロマンチックに光り輝く みんなのヒカリ2026 白河駅前イルミネーション 2026年12月4日（金）～2027年1月31日（日）",
-      "url": "https://www.cjnavi.co.jp/event/20261127shirakawa-illumination/",
-      "first_seen": "2026-11-27T11:38:38+00:00",
-      "image": "https://www.cjnavi.co.jp/assets/uploads/2026/11/c528a2431277cb3efed8c534d735e11b-350x263.jpg"
-    },
-    {
-      "site_id": "cjnavi",
-      "site_name": "シティ情報ふくしま（新着記事）",
-      "title": "おでかけ 福島県最大級『イオンモール伊達』グランドオープン！東北初26店舗、福島… イオンモール伊達",
-      "url": "https://www.cjnavi.co.jp/trip/20261127newopen-aeonmalldate/",
-      "first_seen": "2026-11-27T11:38:38+00:00",
-      "image": "https://www.cjnavi.co.jp/assets/uploads/2026/11/c10b550ddbd7cdd8c33859e7c3dbb530-350x263.jpg"
-    },
-    {
-      "site_id": "cjnavi",
-      "site_name": "シティ情報ふくしま（新着記事）",
-      "title": "グルメ 福島市豊田町にオープンした『桃のゆきむら』で、旬の果実を贅沢に味わう… 桃のゆきむら",
-      "url": "https://www.cjnavi.co.jp/gourmet/20261126newopen-momonoyukimura/",
-      "first_seen": "2026-11-26T11:45:17+00:00",
-      "image": "https://www.cjnavi.co.jp/assets/uploads/2026/11/472d51f819fce9ce2f34eb202f9c038e-350x263.jpg"
-    },
-    {
-      "site_id": "cjnavi",
-      "site_name": "シティ情報ふくしま（新着記事）",
-      "title": "スペシャル 「CJ Monmo」12月号の特集は『ひとり時間のすすめ！』 月刊CJ Monmo 2026年12月号",
-      "url": "https://www.cjnavi.co.jp/special/20261125cjmonmo-65/",
-      "first_seen": "2026-11-25T11:56:56+00:00",
-      "image": "https://www.cjnavi.co.jp/assets/uploads/2026/11/00ff760192e703a823ae59029bd29f2b-350x263.jpg"
     }
   ]
 }
