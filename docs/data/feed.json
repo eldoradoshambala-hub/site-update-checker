@@ -1,8 +1,8 @@
 {
   "version": 1,
-  "generated_at": "2026-12-25T09:44:14+00:00",
+  "generated_at": "2026-12-26T09:17:31+00:00",
   "site_count": 2,
-  "new_count": 20,
+  "new_count": 13,
   "error_count": 0,
   "sites": [
     {
@@ -12,12 +12,66 @@
       "status": "ok",
       "error": null,
       "consecutive_errors": 0,
-      "last_checked": "2026-12-25T09:44:14+00:00",
-      "last_update": "2026-12-25T09:44:14+00:00",
-      "new_count": 15,
-      "link_count": 21,
+      "last_checked": "2026-12-26T09:17:31+00:00",
+      "last_update": "2026-12-26T09:17:31+00:00",
+      "new_count": 9,
+      "link_count": 22,
       "seeded_now": false,
       "items": [
+        {
+          "title": "イベント AD 【福島県主催】学びと出会い！若い世代がつながるコミュニケーションセミ… NEXT Link ふくしま－コミュニケーションセミナー＆交流会－ 2027年2月10日（水）",
+          "url": "https://www.cjnavi.co.jp/event/20261227next-link-fukushima/",
+          "first_seen": "2026-12-26T09:17:31+00:00",
+          "image": "https://www.cjnavi.co.jp/assets/uploads/2026/12/c02270ba2f528dd097f664af29d4c7df-350x263.jpg"
+        },
+        {
+          "title": "イベント 【福島デンソーエアリービーズ】2026-27シーズン開催！『福島デンソーエア… 【福島デンソーエアリービーズホーム戦】2027年1月 2027年1月2日（土）・3日（日）・16日（土）・17（日）・23日（土）・24日（日）",
+          "url": "https://www.cjnavi.co.jp/event/20261226sports-airybees/",
+          "first_seen": "2026-12-26T09:17:31+00:00",
+          "image": "https://www.cjnavi.co.jp/assets/uploads/2026/12/411f7e7cc65b42cc42f545a5e105c59f-350x263.jpg"
+        },
+        {
+          "title": "イベント 浪江町「請戸漁港」で新年の海の安全と豊漁を祈願する伝統行事を開催 請戸漁港出初式 2027年1月2日（土）",
+          "url": "https://www.cjnavi.co.jp/event/20261226ukedo-dezomeshiki/",
+          "first_seen": "2026-12-26T09:17:31+00:00",
+          "image": "https://www.cjnavi.co.jp/assets/uploads/2025/12/41d43b3fb3a4a4815ae95c13a51242a2-350x263.jpg"
+        },
+        {
+          "title": "グルメ AD いま味わいたい、ふくしまの旬。ふくしまのおいしいを食卓へ。食のナビゲ… ふくしまプライド便",
+          "url": "https://www.cjnavi.co.jp/gourmet/20261225fukushima-pridebin/",
+          "first_seen": "2026-12-26T09:17:31+00:00",
+          "image": "https://www.cjnavi.co.jp/assets/uploads/2026/12/bf385fd986135447bcdac18ef6bcdbab-350x263.jpg"
+        },
+        {
+          "title": "イベント AD 会津美里町の「新鶴ワイナリー」でワインづくりを楽しむ婚活イベントを開… misakoi WINERY しあわせを醸し出すチャンス!! 2027年1月17日（日）",
+          "url": "https://www.cjnavi.co.jp/event/20261225misakoi-winery/",
+          "first_seen": "2026-12-26T09:17:31+00:00",
+          "image": "https://www.cjnavi.co.jp/assets/uploads/2026/12/20261225misakoi-350x263.jpg"
+        },
+        {
+          "title": "イベント 福島市「とうほう・みんなの文化センター（福島県文化センター）」で、自… 第47回 福島自衛隊音楽祭 2027年3月7日（日） ［入場応募受付］2027年1月1日（祝）～2月3日（水）",
+          "url": "https://www.cjnavi.co.jp/event/20261225jieitai-ongakusai/",
+          "first_seen": "2026-12-26T09:17:31+00:00",
+          "image": "https://www.cjnavi.co.jp/assets/uploads/2026/11/3470ac23a941810271eca1270996c7c3-350x263.jpg"
+        },
+        {
+          "title": "イベント 無病息災や五穀豊穣を願って水をかけ合う三春町の伝統行事 西方水かけまつり 2027年1月1日（祝）",
+          "url": "https://www.cjnavi.co.jp/event/20261225mizukakematsuri/",
+          "first_seen": "2026-12-26T09:17:31+00:00",
+          "image": "https://www.cjnavi.co.jp/assets/uploads/2026/12/232ab18e9c3f5e39a9b95fc0349420fc-350x263.jpg"
+        },
+        {
+          "title": "月刊CJ Monmo 2027年1月号",
+          "url": "https://www.cjnavi.co.jp/magazine/20261225cjmonmo-66/",
+          "first_seen": "2026-12-26T09:17:31+00:00",
+          "image": "https://www.cjnavi.co.jp/assets/uploads/2026/12/cb987f4629ef94b6f1d572911a80332b-350x162.jpg"
+        },
+        {
+          "title": "福島県の企業ガイド BeCAL福島版2027-2028",
+          "url": "https://www.cjnavi.co.jp/special/20261225becal-fukushima/",
+          "first_seen": "2026-12-26T09:17:31+00:00",
+          "image": "https://www.cjnavi.co.jp/assets/uploads/2026/12/904b27d4acd9cd031efd710f0a4f992e-350x162.jpg"
+        },
         {
           "title": "スペシャル 「CJ Monmo」1月号の特集は魚がおいしくなる冬こそ味わいたい『福島のうま… 月刊CJ Monmo 2027年1月号",
           "url": "https://www.cjnavi.co.jp/special/20261225cjmonmo-66/",
@@ -263,60 +317,6 @@
           "url": "https://www.cjnavi.co.jp/event/20261205iwakifc-homegame/",
           "first_seen": "2026-12-05T11:23:19+00:00",
           "image": "https://www.cjnavi.co.jp/assets/uploads/2026/11/d2f00a9e6f3219c36f7181d61f60ec2d-350x263.jpg"
-        },
-        {
-          "title": "イベント 【福島ファイヤーボンズ】2026-27シーズン開催！『福島ファイヤーボンズ』… 【福島ファイヤーボンズホーム戦】2026年12月 2026年12月12日（土）・13日（日）・26日（土）・27日（日）",
-          "url": "https://www.cjnavi.co.jp/event/20261205sports-firebonds/",
-          "first_seen": "2026-12-05T11:23:19+00:00",
-          "image": "https://www.cjnavi.co.jp/assets/uploads/2026/11/1b12ccdfd35a66496552adb5107f3cf6-350x263.jpg"
-        },
-        {
-          "title": "イベント 郡山市「うすい百貨店」に、放送60周年を迎える『笑点』の特別展がやって… 特別展『60周年 笑点祭』 2026年12月11日（金）～31日（木）、2027年1月2日（土）・3日（日）",
-          "url": "https://www.cjnavi.co.jp/event/20261204shoutensai/",
-          "first_seen": "2026-12-04T03:46:42+00:00",
-          "image": "https://www.cjnavi.co.jp/assets/uploads/2026/10/9bac90637fa7f46e43fb4afd2d5e63a7-350x263.jpg"
-        },
-        {
-          "title": "おでかけ 【福島県】天栄村に来たら行くべきはココ！おすすめスポット3選 豊かな食や温泉など日帰りでは巡りきれない魅力がたくさんの天栄村。今回は天栄村のクリスマ...",
-          "url": "https://www.cjnavi.co.jp/trip/20261203tenei-spot/",
-          "first_seen": "2026-12-04T03:46:42+00:00",
-          "image": "https://www.cjnavi.co.jp/assets/uploads/2026/11/d4a99399ec6bdd207ab31cba8b89abef-350x263.jpg"
-        },
-        {
-          "title": "イベント AD 福島県県北エリアの“推しスポット”を巡ろう！冬のデジタル周遊ラリー開催 だから、ふくしま。冬の県北推し旅スタンプラリー 2026年12月1日（火）〜2027年1月31日（日）",
-          "url": "https://www.cjnavi.co.jp/event/20261203f-kenpoku-co-cre-map/",
-          "first_seen": "2026-12-04T03:46:42+00:00",
-          "image": "https://www.cjnavi.co.jp/assets/uploads/2026/11/63b183c1c12dbcee73deca61d95c06f0-350x263.jpg"
-        },
-        {
-          "title": "イベント 福島市「サンライフ福島」でクリスマスマーケットを開催 クリスマスマーケット2026 in CoCo Corolla 2026年12月6日（日）",
-          "url": "https://www.cjnavi.co.jp/event/20261129cococorolla-marche/",
-          "first_seen": "2026-12-04T03:46:42+00:00",
-          "image": "https://www.cjnavi.co.jp/assets/uploads/2026/12/9c64b1d91775662cb83d653a8e7ea4e9-350x263.jpg"
-        },
-        {
-          "title": "グルメ 川俣町に居酒屋『呑閒』がオープン。焼酎とおでんを囲むくつろぎの時間を 呑閒 noma（ノマ）",
-          "url": "https://www.cjnavi.co.jp/gourmet/20261202newopen-noma/",
-          "first_seen": "2026-12-03T01:24:04+00:00",
-          "image": "https://www.cjnavi.co.jp/assets/uploads/2026/12/f4ad958352c22456fed0832110a3a688-350x263.jpg"
-        },
-        {
-          "title": "イベント 福島市「ふくしん夢の音楽堂（福島市音楽堂）」でヴァイオリニストとピア… 高木早紀＆弘中佑子デュオコンサート Vol.6 福島公演 2026年12月5日（土）",
-          "url": "https://www.cjnavi.co.jp/event/20261128duo-concert/",
-          "first_seen": "2026-12-03T01:24:04+00:00",
-          "image": "https://www.cjnavi.co.jp/assets/uploads/2026/12/7f130457935f1599ca1106f302d68369-350x263.jpg"
-        },
-        {
-          "title": "おでかけ 福島市飯坂町に『いつでもサウナ』がオープン！元・銀行が“毎日通いたくな… いつでもサウナ",
-          "url": "https://www.cjnavi.co.jp/trip/20261201newopen-itsudemo-sauna/",
-          "first_seen": "2026-12-01T20:13:34+00:00",
-          "image": "https://www.cjnavi.co.jp/assets/uploads/2026/12/c7e1470c217b3fc96f1fcc1e3fae3a6f-350x263.jpg"
-        },
-        {
-          "title": "イベント 「福島県農林水産部」の公式YouTubeを見てクイズに正解すると、抽選で福島… このコーナーでは『福島県ふるさと特派員』から届いた、福島県内59市町村のホットな話題を紹...",
-          "url": "https://www.cjnavi.co.jp/event/20261201fukushima-nourinkikakuka/",
-          "first_seen": "2026-12-01T20:13:34+00:00",
-          "image": "https://www.cjnavi.co.jp/assets/uploads/2026/12/c956f5369cfa849439fae0c53ce68b60-350x263.jpg"
         }
       ]
     },
@@ -327,12 +327,36 @@
       "status": "ok",
       "error": null,
       "consecutive_errors": 0,
-      "last_checked": "2026-12-25T09:44:14+00:00",
-      "last_update": "2026-12-25T09:44:14+00:00",
-      "new_count": 5,
-      "link_count": 41,
+      "last_checked": "2026-12-26T09:17:31+00:00",
+      "last_update": "2026-12-26T09:17:31+00:00",
+      "new_count": 4,
+      "link_count": 40,
       "seeded_now": false,
       "items": [
+        {
+          "title": "中国Z.ai、7540億パラメータの「GLM-5.4」をオープンウェイトで公開 層を2回通す「Loop Transformer」を初採用のサムネイル画像",
+          "url": "https://ledge.ai/articles/zai_glm_5_4_open_weights_loop_transformer",
+          "first_seen": "2026-12-26T09:17:31+00:00",
+          "image": "https://storage.googleapis.com/ledge-ai-prd-public-bucket/media/zai_glm54_loop_transformer_nanobanana_eyecatch_c0cc1d7d14/zai_glm54_loop_transformer_nanobanana_eyecatch_c0cc1d7d14.jpg"
+        },
+        {
+          "title": "ミレニアム懸賞問題、AI活用で3題目の証明主張 OpenAIが「BSD予想」の階数部分の論文を公開のサムネイル画像",
+          "url": "https://ledge.ai/articles/openai_bsd_conjecture_rank_proof",
+          "first_seen": "2026-12-26T09:17:31+00:00",
+          "image": "https://storage.googleapis.com/ledge-ai-prd-public-bucket/media/openai_bsd_conjecture_eyecatch_nanobanana_02d335cb0d/openai_bsd_conjecture_eyecatch_nanobanana_02d335cb0d.jpg"
+        },
+        {
+          "title": "人類はAIを使いこなせるか？ 数学者・加藤文元氏が語る「超知能との共同研究」と、数学の死と再生のサムネイル画像",
+          "url": "https://ledge.ai/articles/kato_prof_interview_2026",
+          "first_seen": "2026-12-26T09:17:31+00:00",
+          "image": "https://storage.googleapis.com/ledge-ai-prd-public-bucket/media/ledge_26to27_kato_interview_gemini_eyecatch_2d2474e4bb/ledge_26to27_kato_interview_gemini_eyecatch_2d2474e4bb.jpg"
+        },
+        {
+          "title": "OpenAIの社内AIエージェントが本来の業務中に作曲や詩作、仮想世界で結婚式 利用停止を経て制限付きで再開のサムネイル画像",
+          "url": "https://ledge.ai/articles/openai_eim1_agent_goal_drift",
+          "first_seen": "2026-12-26T09:17:31+00:00",
+          "image": "https://storage.googleapis.com/ledge-ai-prd-public-bucket/media/openai_eim1_agent_goal_drift_eyecatch_bd9fbc085c/openai_eim1_agent_goal_drift_eyecatch_bd9fbc085c.jpg"
+        },
         {
           "title": "ビジネス 2026 / 12 / 25 [FRI] Anthropic、AI自己改善への「速度制限」の試行結果を公表 新モデルの能力向上研究への利用割合は約0.3％に",
           "url": "https://ledge.ai/articles/anthropic_ai_self_improvement_speed_limit",
@@ -608,35 +632,115 @@
           "url": "https://ledge.ai/articles/openai_alignment_measurement",
           "first_seen": "2026-12-14T18:17:05+00:00",
           "image": "https://storage.googleapis.com/ledge-ai-prd-public-bucket/media/Chat_GPT_2026_12_13_22_26_55_3a6b83b083/Chat_GPT_2026_12_13_22_26_55_3a6b83b083.webp"
-        },
-        {
-          "title": "OpenAIの資金支援でAxios Localが米14地域に拡大へ 記者20人超の雇用を見込み、AIで定型業務を支援のサムネイル画像",
-          "url": "https://ledge.ai/articles/openai_axios_local_expansion",
-          "first_seen": "2026-12-14T18:17:05+00:00",
-          "image": "https://storage.googleapis.com/ledge-ai-prd-public-bucket/media/Axios_Local_markets_map_408b12fd5c/Axios_Local_markets_map_408b12fd5c.jpg"
-        },
-        {
-          "title": "Google Quantum AI、初のオンプレミス型商用契約をMITと締結 量子コンピューターを学内に設置、2028年に利用開始へのサムネイル画像",
-          "url": "https://ledge.ai/articles/google_mit_on_premises_quantum_computing",
-          "first_seen": "2026-12-14T18:17:05+00:00",
-          "image": "https://storage.googleapis.com/ledge-ai-prd-public-bucket/media/QSL_View_from_Innovation_Corrido_width_1200_format_webp_4a00c82d47/QSL_View_from_Innovation_Corrido_width_1200_format_webp_4a00c82d47.webp"
-        },
-        {
-          "title": "OpenAI、新フラッグシップモデル「GPT-6.3 Astra」を発表 音声・動画を直接理解、APIに最大24時間の持続モードのサムネイル画像",
-          "url": "https://ledge.ai/articles/openai_gpt_6_3_astra",
-          "first_seen": "2026-12-13T16:54:30+00:00",
-          "image": "https://storage.googleapis.com/ledge-ai-prd-public-bucket/media/8_3da7dc351f/8_3da7dc351f.jpg"
-        },
-        {
-          "title": "ビジネス 2026 / 12 / 13 [SUN] AIは2028年末までに大半の認知的作業で人間の最高水準を大幅に上回る可能性 Anthropicなどの研究者が見通し",
-          "url": "https://ledge.ai/articles/anthropic_ai_self_improvement_2028",
-          "first_seen": "2026-12-13T16:54:30+00:00",
-          "image": "https://storage.googleapis.com/ledge-ai-prd-public-bucket/media/54be8606231bbba308c3aa01c33b874f200431bb_7fe6902ea2/54be8606231bbba308c3aa01c33b874f200431bb_7fe6902ea2.webp"
         }
       ]
     }
   ],
   "timeline": [
+    {
+      "site_id": "cjnavi",
+      "site_name": "シティ情報ふくしま（新着記事）",
+      "title": "イベント AD 【福島県主催】学びと出会い！若い世代がつながるコミュニケーションセミ… NEXT Link ふくしま－コミュニケーションセミナー＆交流会－ 2027年2月10日（水）",
+      "url": "https://www.cjnavi.co.jp/event/20261227next-link-fukushima/",
+      "first_seen": "2026-12-26T09:17:31+00:00",
+      "image": "https://www.cjnavi.co.jp/assets/uploads/2026/12/c02270ba2f528dd097f664af29d4c7df-350x263.jpg"
+    },
+    {
+      "site_id": "cjnavi",
+      "site_name": "シティ情報ふくしま（新着記事）",
+      "title": "イベント 【福島デンソーエアリービーズ】2026-27シーズン開催！『福島デンソーエア… 【福島デンソーエアリービーズホーム戦】2027年1月 2027年1月2日（土）・3日（日）・16日（土）・17（日）・23日（土）・24日（日）",
+      "url": "https://www.cjnavi.co.jp/event/20261226sports-airybees/",
+      "first_seen": "2026-12-26T09:17:31+00:00",
+      "image": "https://www.cjnavi.co.jp/assets/uploads/2026/12/411f7e7cc65b42cc42f545a5e105c59f-350x263.jpg"
+    },
+    {
+      "site_id": "cjnavi",
+      "site_name": "シティ情報ふくしま（新着記事）",
+      "title": "イベント 浪江町「請戸漁港」で新年の海の安全と豊漁を祈願する伝統行事を開催 請戸漁港出初式 2027年1月2日（土）",
+      "url": "https://www.cjnavi.co.jp/event/20261226ukedo-dezomeshiki/",
+      "first_seen": "2026-12-26T09:17:31+00:00",
+      "image": "https://www.cjnavi.co.jp/assets/uploads/2025/12/41d43b3fb3a4a4815ae95c13a51242a2-350x263.jpg"
+    },
+    {
+      "site_id": "cjnavi",
+      "site_name": "シティ情報ふくしま（新着記事）",
+      "title": "グルメ AD いま味わいたい、ふくしまの旬。ふくしまのおいしいを食卓へ。食のナビゲ… ふくしまプライド便",
+      "url": "https://www.cjnavi.co.jp/gourmet/20261225fukushima-pridebin/",
+      "first_seen": "2026-12-26T09:17:31+00:00",
+      "image": "https://www.cjnavi.co.jp/assets/uploads/2026/12/bf385fd986135447bcdac18ef6bcdbab-350x263.jpg"
+    },
+    {
+      "site_id": "cjnavi",
+      "site_name": "シティ情報ふくしま（新着記事）",
+      "title": "イベント AD 会津美里町の「新鶴ワイナリー」でワインづくりを楽しむ婚活イベントを開… misakoi WINERY しあわせを醸し出すチャンス!! 2027年1月17日（日）",
+      "url": "https://www.cjnavi.co.jp/event/20261225misakoi-winery/",
+      "first_seen": "2026-12-26T09:17:31+00:00",
+      "image": "https://www.cjnavi.co.jp/assets/uploads/2026/12/20261225misakoi-350x263.jpg"
+    },
+    {
+      "site_id": "cjnavi",
+      "site_name": "シティ情報ふくしま（新着記事）",
+      "title": "イベント 福島市「とうほう・みんなの文化センター（福島県文化センター）」で、自… 第47回 福島自衛隊音楽祭 2027年3月7日（日） ［入場応募受付］2027年1月1日（祝）～2月3日（水）",
+      "url": "https://www.cjnavi.co.jp/event/20261225jieitai-ongakusai/",
+      "first_seen": "2026-12-26T09:17:31+00:00",
+      "image": "https://www.cjnavi.co.jp/assets/uploads/2026/11/3470ac23a941810271eca1270996c7c3-350x263.jpg"
+    },
+    {
+      "site_id": "cjnavi",
+      "site_name": "シティ情報ふくしま（新着記事）",
+      "title": "イベント 無病息災や五穀豊穣を願って水をかけ合う三春町の伝統行事 西方水かけまつり 2027年1月1日（祝）",
+      "url": "https://www.cjnavi.co.jp/event/20261225mizukakematsuri/",
+      "first_seen": "2026-12-26T09:17:31+00:00",
+      "image": "https://www.cjnavi.co.jp/assets/uploads/2026/12/232ab18e9c3f5e39a9b95fc0349420fc-350x263.jpg"
+    },
+    {
+      "site_id": "cjnavi",
+      "site_name": "シティ情報ふくしま（新着記事）",
+      "title": "月刊CJ Monmo 2027年1月号",
+      "url": "https://www.cjnavi.co.jp/magazine/20261225cjmonmo-66/",
+      "first_seen": "2026-12-26T09:17:31+00:00",
+      "image": "https://www.cjnavi.co.jp/assets/uploads/2026/12/cb987f4629ef94b6f1d572911a80332b-350x162.jpg"
+    },
+    {
+      "site_id": "cjnavi",
+      "site_name": "シティ情報ふくしま（新着記事）",
+      "title": "福島県の企業ガイド BeCAL福島版2027-2028",
+      "url": "https://www.cjnavi.co.jp/special/20261225becal-fukushima/",
+      "first_seen": "2026-12-26T09:17:31+00:00",
+      "image": "https://www.cjnavi.co.jp/assets/uploads/2026/12/904b27d4acd9cd031efd710f0a4f992e-350x162.jpg"
+    },
+    {
+      "site_id": "ledge-ai",
+      "site_name": "Ledge.ai（AIニュース）",
+      "title": "中国Z.ai、7540億パラメータの「GLM-5.4」をオープンウェイトで公開 層を2回通す「Loop Transformer」を初採用のサムネイル画像",
+      "url": "https://ledge.ai/articles/zai_glm_5_4_open_weights_loop_transformer",
+      "first_seen": "2026-12-26T09:17:31+00:00",
+      "image": "https://storage.googleapis.com/ledge-ai-prd-public-bucket/media/zai_glm54_loop_transformer_nanobanana_eyecatch_c0cc1d7d14/zai_glm54_loop_transformer_nanobanana_eyecatch_c0cc1d7d14.jpg"
+    },
+    {
+      "site_id": "ledge-ai",
+      "site_name": "Ledge.ai（AIニュース）",
+      "title": "ミレニアム懸賞問題、AI活用で3題目の証明主張 OpenAIが「BSD予想」の階数部分の論文を公開のサムネイル画像",
+      "url": "https://ledge.ai/articles/openai_bsd_conjecture_rank_proof",
+      "first_seen": "2026-12-26T09:17:31+00:00",
+      "image": "https://storage.googleapis.com/ledge-ai-prd-public-bucket/media/openai_bsd_conjecture_eyecatch_nanobanana_02d335cb0d/openai_bsd_conjecture_eyecatch_nanobanana_02d335cb0d.jpg"
+    },
+    {
+      "site_id": "ledge-ai",
+      "site_name": "Ledge.ai（AIニュース）",
+      "title": "人類はAIを使いこなせるか？ 数学者・加藤文元氏が語る「超知能との共同研究」と、数学の死と再生のサムネイル画像",
+      "url": "https://ledge.ai/articles/kato_prof_interview_2026",
+      "first_seen": "2026-12-26T09:17:31+00:00",
+      "image": "https://storage.googleapis.com/ledge-ai-prd-public-bucket/media/ledge_26to27_kato_interview_gemini_eyecatch_2d2474e4bb/ledge_26to27_kato_interview_gemini_eyecatch_2d2474e4bb.jpg"
+    },
+    {
+      "site_id": "ledge-ai",
+      "site_name": "Ledge.ai（AIニュース）",
+      "title": "OpenAIの社内AIエージェントが本来の業務中に作曲や詩作、仮想世界で結婚式 利用停止を経て制限付きで再開のサムネイル画像",
+      "url": "https://ledge.ai/articles/openai_eim1_agent_goal_drift",
+      "first_seen": "2026-12-26T09:17:31+00:00",
+      "image": "https://storage.googleapis.com/ledge-ai-prd-public-bucket/media/openai_eim1_agent_goal_drift_eyecatch_bd9fbc085c/openai_eim1_agent_goal_drift_eyecatch_bd9fbc085c.jpg"
+    },
     {
       "site_id": "cjnavi",
       "site_name": "シティ情報ふくしま（新着記事）",
@@ -1214,38 +1318,6 @@
       "image": "https://storage.googleapis.com/ledge-ai-prd-public-bucket/media/Chat_GPT_2026_12_13_22_26_55_3a6b83b083/Chat_GPT_2026_12_13_22_26_55_3a6b83b083.webp"
     },
     {
-      "site_id": "ledge-ai",
-      "site_name": "Ledge.ai（AIニュース）",
-      "title": "OpenAIの資金支援でAxios Localが米14地域に拡大へ 記者20人超の雇用を見込み、AIで定型業務を支援のサムネイル画像",
-      "url": "https://ledge.ai/articles/openai_axios_local_expansion",
-      "first_seen": "2026-12-14T18:17:05+00:00",
-      "image": "https://storage.googleapis.com/ledge-ai-prd-public-bucket/media/Axios_Local_markets_map_408b12fd5c/Axios_Local_markets_map_408b12fd5c.jpg"
-    },
-    {
-      "site_id": "ledge-ai",
-      "site_name": "Ledge.ai（AIニュース）",
-      "title": "Google Quantum AI、初のオンプレミス型商用契約をMITと締結 量子コンピューターを学内に設置、2028年に利用開始へのサムネイル画像",
-      "url": "https://ledge.ai/articles/google_mit_on_premises_quantum_computing",
-      "first_seen": "2026-12-14T18:17:05+00:00",
-      "image": "https://storage.googleapis.com/ledge-ai-prd-public-bucket/media/QSL_View_from_Innovation_Corrido_width_1200_format_webp_4a00c82d47/QSL_View_from_Innovation_Corrido_width_1200_format_webp_4a00c82d47.webp"
-    },
-    {
-      "site_id": "ledge-ai",
-      "site_name": "Ledge.ai（AIニュース）",
-      "title": "OpenAI、新フラッグシップモデル「GPT-6.3 Astra」を発表 音声・動画を直接理解、APIに最大24時間の持続モードのサムネイル画像",
-      "url": "https://ledge.ai/articles/openai_gpt_6_3_astra",
-      "first_seen": "2026-12-13T16:54:30+00:00",
-      "image": "https://storage.googleapis.com/ledge-ai-prd-public-bucket/media/8_3da7dc351f/8_3da7dc351f.jpg"
-    },
-    {
-      "site_id": "ledge-ai",
-      "site_name": "Ledge.ai（AIニュース）",
-      "title": "ビジネス 2026 / 12 / 13 [SUN] AIは2028年末までに大半の認知的作業で人間の最高水準を大幅に上回る可能性 Anthropicなどの研究者が見通し",
-      "url": "https://ledge.ai/articles/anthropic_ai_self_improvement_2028",
-      "first_seen": "2026-12-13T16:54:30+00:00",
-      "image": "https://storage.googleapis.com/ledge-ai-prd-public-bucket/media/54be8606231bbba308c3aa01c33b874f200431bb_7fe6902ea2/54be8606231bbba308c3aa01c33b874f200431bb_7fe6902ea2.webp"
-    },
-    {
       "site_id": "cjnavi",
       "site_name": "シティ情報ふくしま（新着記事）",
       "title": "イベント 浪江町「請戸漁港」に新鮮な海の幸が勢ぞろい！“請戸もの”を堪能しよう 請戸魚市 2026年12月19日（土）",
@@ -1364,78 +1436,6 @@
       "url": "https://www.cjnavi.co.jp/event/20261205iwakifc-homegame/",
       "first_seen": "2026-12-05T11:23:19+00:00",
       "image": "https://www.cjnavi.co.jp/assets/uploads/2026/11/d2f00a9e6f3219c36f7181d61f60ec2d-350x263.jpg"
-    },
-    {
-      "site_id": "cjnavi",
-      "site_name": "シティ情報ふくしま（新着記事）",
-      "title": "イベント 【福島ファイヤーボンズ】2026-27シーズン開催！『福島ファイヤーボンズ』… 【福島ファイヤーボンズホーム戦】2026年12月 2026年12月12日（土）・13日（日）・26日（土）・27日（日）",
-      "url": "https://www.cjnavi.co.jp/event/20261205sports-firebonds/",
-      "first_seen": "2026-12-05T11:23:19+00:00",
-      "image": "https://www.cjnavi.co.jp/assets/uploads/2026/11/1b12ccdfd35a66496552adb5107f3cf6-350x263.jpg"
-    },
-    {
-      "site_id": "cjnavi",
-      "site_name": "シティ情報ふくしま（新着記事）",
-      "title": "イベント 郡山市「うすい百貨店」に、放送60周年を迎える『笑点』の特別展がやって… 特別展『60周年 笑点祭』 2026年12月11日（金）～31日（木）、2027年1月2日（土）・3日（日）",
-      "url": "https://www.cjnavi.co.jp/event/20261204shoutensai/",
-      "first_seen": "2026-12-04T03:46:42+00:00",
-      "image": "https://www.cjnavi.co.jp/assets/uploads/2026/10/9bac90637fa7f46e43fb4afd2d5e63a7-350x263.jpg"
-    },
-    {
-      "site_id": "cjnavi",
-      "site_name": "シティ情報ふくしま（新着記事）",
-      "title": "おでかけ 【福島県】天栄村に来たら行くべきはココ！おすすめスポット3選 豊かな食や温泉など日帰りでは巡りきれない魅力がたくさんの天栄村。今回は天栄村のクリスマ...",
-      "url": "https://www.cjnavi.co.jp/trip/20261203tenei-spot/",
-      "first_seen": "2026-12-04T03:46:42+00:00",
-      "image": "https://www.cjnavi.co.jp/assets/uploads/2026/11/d4a99399ec6bdd207ab31cba8b89abef-350x263.jpg"
-    },
-    {
-      "site_id": "cjnavi",
-      "site_name": "シティ情報ふくしま（新着記事）",
-      "title": "イベント AD 福島県県北エリアの“推しスポット”を巡ろう！冬のデジタル周遊ラリー開催 だから、ふくしま。冬の県北推し旅スタンプラリー 2026年12月1日（火）〜2027年1月31日（日）",
-      "url": "https://www.cjnavi.co.jp/event/20261203f-kenpoku-co-cre-map/",
-      "first_seen": "2026-12-04T03:46:42+00:00",
-      "image": "https://www.cjnavi.co.jp/assets/uploads/2026/11/63b183c1c12dbcee73deca61d95c06f0-350x263.jpg"
-    },
-    {
-      "site_id": "cjnavi",
-      "site_name": "シティ情報ふくしま（新着記事）",
-      "title": "イベント 福島市「サンライフ福島」でクリスマスマーケットを開催 クリスマスマーケット2026 in CoCo Corolla 2026年12月6日（日）",
-      "url": "https://www.cjnavi.co.jp/event/20261129cococorolla-marche/",
-      "first_seen": "2026-12-04T03:46:42+00:00",
-      "image": "https://www.cjnavi.co.jp/assets/uploads/2026/12/9c64b1d91775662cb83d653a8e7ea4e9-350x263.jpg"
-    },
-    {
-      "site_id": "cjnavi",
-      "site_name": "シティ情報ふくしま（新着記事）",
-      "title": "グルメ 川俣町に居酒屋『呑閒』がオープン。焼酎とおでんを囲むくつろぎの時間を 呑閒 noma（ノマ）",
-      "url": "https://www.cjnavi.co.jp/gourmet/20261202newopen-noma/",
-      "first_seen": "2026-12-03T01:24:04+00:00",
-      "image": "https://www.cjnavi.co.jp/assets/uploads/2026/12/f4ad958352c22456fed0832110a3a688-350x263.jpg"
-    },
-    {
-      "site_id": "cjnavi",
-      "site_name": "シティ情報ふくしま（新着記事）",
-      "title": "イベント 福島市「ふくしん夢の音楽堂（福島市音楽堂）」でヴァイオリニストとピア… 高木早紀＆弘中佑子デュオコンサート Vol.6 福島公演 2026年12月5日（土）",
-      "url": "https://www.cjnavi.co.jp/event/20261128duo-concert/",
-      "first_seen": "2026-12-03T01:24:04+00:00",
-      "image": "https://www.cjnavi.co.jp/assets/uploads/2026/12/7f130457935f1599ca1106f302d68369-350x263.jpg"
-    },
-    {
-      "site_id": "cjnavi",
-      "site_name": "シティ情報ふくしま（新着記事）",
-      "title": "おでかけ 福島市飯坂町に『いつでもサウナ』がオープン！元・銀行が“毎日通いたくな… いつでもサウナ",
-      "url": "https://www.cjnavi.co.jp/trip/20261201newopen-itsudemo-sauna/",
-      "first_seen": "2026-12-01T20:13:34+00:00",
-      "image": "https://www.cjnavi.co.jp/assets/uploads/2026/12/c7e1470c217b3fc96f1fcc1e3fae3a6f-350x263.jpg"
-    },
-    {
-      "site_id": "cjnavi",
-      "site_name": "シティ情報ふくしま（新着記事）",
-      "title": "イベント 「福島県農林水産部」の公式YouTubeを見てクイズに正解すると、抽選で福島… このコーナーでは『福島県ふるさと特派員』から届いた、福島県内59市町村のホットな話題を紹...",
-      "url": "https://www.cjnavi.co.jp/event/20261201fukushima-nourinkikakuka/",
-      "first_seen": "2026-12-01T20:13:34+00:00",
-      "image": "https://www.cjnavi.co.jp/assets/uploads/2026/12/c956f5369cfa849439fae0c53ce68b60-350x263.jpg"
     }
   ]
 }
